@@ -32,6 +32,10 @@ const STATUS_ALIASES = {
   'not submitted': 'Not Submitted',
 };
 
+function cellStr(v) {
+  return String(v ?? '').trim();
+}
+
 function normalizeStatus(raw) {
   if (!raw || !String(raw).trim()) return 'Not Submitted';
   const key = String(raw).trim().toLowerCase().replace(/\s+/g, ' ');
@@ -365,7 +369,7 @@ export function buildSite(input) {
   const tags = input.tags;
 
   const games = gameRows.map((r) => {
-    const id = r.ID?.trim();
+    const id = cellStr(r.ID);
     const itchUrls = splitUrls(r['itch.io / build link']);
     const otherUrls = splitUrls(r['Other links']);
     return {
@@ -378,12 +382,12 @@ export function buildSite(input) {
       madeByRaw: r['Made by'],
       itchAccount: stripPrivateText(r['Developer / itch account']),
       status: normalizeStatus(r.Status),
-      onOfficialList: /^yes$/i.test(String(r['On official list?'] || '').trim()),
-      statusUpdatedRaw: r['Status updated']?.trim() || null,
-      stageDateRaw: r['Stage date or last update']?.trim() || null,
+      onOfficialList: /^yes$/i.test(cellStr(r['On official list?'])),
+      statusUpdatedRaw: cellStr(r['Status updated']) || null,
+      stageDateRaw: cellStr(r['Stage date or last update']) || null,
       teamsPostedBy: normalizePerson(r['Teams posted by']),
-      teamsFirstPosted: r['Teams first posted']?.trim() || null,
-      repoPath: r['Repo or folder']?.trim() || null,
+      teamsFirstPosted: cellStr(r['Teams first posted']) || null,
+      repoPath: cellStr(r['Repo or folder']) || null,
       testNotes: stripPrivateText(r['Test result or KPI notes']),
       nextStep: stripPrivateText(r['Next step']),
       notes: stripPrivateText(r['Notes/source']),
@@ -414,9 +418,9 @@ export function buildSite(input) {
 
   const links = [];
   for (const row of linkRows) {
-    const gameId = (row['Matched game ID'] || '').trim();
+    const gameId = cellStr(row['Matched game ID']);
     const notGame = !gameId || /^not a game$/i.test(gameId);
-    const url = (row.URL || '').trim();
+    const url = cellStr(row.URL);
     const category = stripPrivateText(row.Category);
     const labelOnly = notGame;
     let href = null;
@@ -431,7 +435,7 @@ export function buildSite(input) {
       gameId: notGame ? null : gameId,
       gameName: stripPrivateText(row['Game name']),
       postedBy: normalizePerson(row['Posted by']),
-      date: row.Date?.trim() || null,
+      date: cellStr(row.Date) || null,
       buildType: href ? buildTypeFromUrl(href) : null,
       labelOnly,
     });

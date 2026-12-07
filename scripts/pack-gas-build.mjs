@@ -13,24 +13,8 @@ lib = lib.replace(/^export\s+/gm, '');
 lib = lib.replace(/^import\s+.*\n/gm, '');
 const wrapper = `/**
  * Generated from scripts/build-site-lib.mjs — run: node scripts/pack-gas-build.mjs
- * Apps Script paste-ready (no import/export).
+ * Apps Script paste-ready (no import/export). sheetToObjects_ lives in SheetConfig.gs.
  */
-function sheetToObjects_(sheet) {
-  var values = sheet.getDataRange().getValues();
-  if (values.length < 2) return [];
-  var headers = values[0];
-  var out = [];
-  for (var i = 1; i < values.length; i++) {
-    var row = {};
-    var empty = true;
-    for (var j = 0; j < headers.length; j++) {
-      row[headers[j]] = values[i][j];
-      if (values[i][j] !== '' && values[i][j] !== null) empty = false;
-    }
-    if (!empty) out.push(row);
-  }
-  return out;
-}
 function fetchJson_(url) {
   var res = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
   if (res.getResponseCode() >= 400) throw new Error('Fetch failed ' + url);

@@ -21,7 +21,7 @@ function headerRow_(sheet) {
     .getRange(1, 1, 1, sheet.getLastColumn())
     .getValues()[0]
     .map(function (h) {
-      return String(h || '').trim();
+      return cellToString_(h).trim();
     })
     .filter(Boolean);
 }
@@ -35,7 +35,7 @@ function readListColumn_(tab, col, startRow, endRow) {
   var sh = getSpreadsheet_().getSheetByName(tab);
   if (!sh) return [];
   var vals = sh.getRange(startRow, col, endRow - startRow + 1, 1).getValues();
-  return vals.map(function (r) { return String(r[0] || '').trim(); }).filter(Boolean);
+  return vals.map(function (r) { return cellToString_(r[0]).trim(); }).filter(Boolean);
 }
 
 function findRowById_(sheet, id) {
@@ -108,11 +108,14 @@ function saveGameRow(payload) {
       row[c] = newVal;
     }
     if (String(row[0]).trim() === '') row[0] = id;
+    var writtenRow = rowNum;
     if (rowNum > 0) {
       sh.getRange(rowNum, 1, 1, headers.length).setValues([row]);
     } else {
       sh.appendRow(row);
+      writtenRow = sh.getLastRow();
     }
+    formatTextDateColumns_(sh, writtenRow, headers);
     invalidatePublicCache_();
     return { ok: true, id: id };
   } finally {
@@ -193,11 +196,14 @@ function saveLinkRow(payload) {
       logChange_(action, gameId, h, String(oldVal), String(newVal));
       row[c] = newVal;
     }
+    var writtenRow = rowNum;
     if (rowNum > 0) {
       sh.getRange(rowNum, 1, 1, headers.length).setValues([row]);
     } else {
       sh.appendRow(row);
+      writtenRow = sh.getLastRow();
     }
+    formatTextDateColumns_(sh, writtenRow, headers);
     invalidatePublicCache_();
     return { ok: true };
   } finally {
@@ -242,12 +248,12 @@ function getChangeLogRows_(limit) {
   var vals = sh.getRange(start, 1, last, 6).getValues();
   return vals.map(function (r) {
     return {
-      timestamp: r[0],
-      action: r[1],
-      id: r[2],
-      field: r[3],
-      oldValue: r[4],
-      newValue: r[5],
+      timestamp: cellToString_(r[0]),
+      action: cellToString_(r[1]),
+      id: cellToString_(r[2]),
+      field: cellToString_(r[3]),
+      oldValue: cellToString_(r[4]),
+      newValue: cellToString_(r[5]),
     };
   }).reverse();
 }

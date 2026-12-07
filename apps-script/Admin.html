@@ -517,6 +517,11 @@
       }
 
       function initData(d) {
+        if (!d) {
+          setStatus('Admin bootstrap failed — server returned empty data (often Date serialization).');
+          showToast('Could not load admin data. Redeploy SheetConfig + AdminHandlers fixes.', false);
+          return;
+        }
         data = d;
         document.getElementById('list-statuses').value = d.statuses.join('\n');
         document.getElementById('list-people').value = d.people.join('\n');
