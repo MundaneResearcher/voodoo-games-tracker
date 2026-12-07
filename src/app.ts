@@ -44,6 +44,8 @@ function weekKey(dateStr: string): string {
 }
 
 function gameFamilyCount(): number {
+  const statusSum = Object.values(site.statusCounts ?? {}).reduce((a, n) => a + (n || 0), 0);
+  if (statusSum > 0) return statusSum;
   return site.familyCount ?? site.families.length;
 }
 
@@ -208,9 +210,9 @@ function renderDashboard(): string {
   return `<section class="panel">
     <h2>Dashboard</h2>
     <p class="lead">Office tracker for Voodoo mobile game prototypes — organized by dates, status, and review meetings.</p>
-    <p class="small muted">Counts version families (final accepted game), not every sheet row · ${site.gameRowCount ?? site.games.length} rows in data.</p>
+    <p class="small muted">Headline = <strong>version families</strong> (one per game line, final version wins). Sheet has <strong>${site.gameRowCount ?? site.games.length} rows</strong> (${site.families.length} family records in JSON). Live vs snapshot can differ by a row or two until the API matches.</p>
     <div class="stat-grid">
-      <div class="stat"><span class="stat-n" data-count="${total}">${total}</span><span class="stat-l">Games tracked</span></div>
+      <div class="stat"><span class="stat-n" data-count="${total}">${total}</span><span class="stat-l">Version families</span></div>
       <div class="stat"><span class="stat-n" data-count="${official}">${official}</span><span class="stat-l">On official list</span></div>
       <div class="stat"><span class="stat-n" data-count="${green}">${green}</span><span class="stat-l">Green Lit</span></div>
       <div class="stat"><span class="stat-n" data-count="${meetings}">${meetings}</span><span class="stat-l">Review meetings</span></div>

@@ -1,4 +1,10 @@
-/** Run from Apps Script editor: runSheetConvertSmoke_() — throws on failure. */
+/** Run from editor function dropdown (owner session). */
+function runSheetConvertSmoke() {
+  assertAdmin_();
+  runSheetConvertSmoke_();
+  return jsonReturn_({ ok: true, message: 'runSheetConvertSmoke passed' });
+}
+
 function runSheetConvertSmoke_() {
   var noon = new Date('2026-10-13T07:21:00Z');
   var midnight = new Date('2026-12-06T19:00:00Z');

@@ -511,18 +511,49 @@
         setStatus('Error: ' + (e.message || e));
       }
 
+      function parseRpc(raw, onOk) {
+        if (raw == null || raw === '') {
+          setStatus('Server returned empty response');
+          showToast('Empty RPC response', false);
+          return;
+        }
+        var d;
+        try {
+          d = typeof raw === 'string' ? JSON.parse(raw) : raw;
+        } catch (e) {
+          setStatus('JSON parse failed: ' + e.message);
+          showToast(String(e.message), false);
+          return;
+        }
+        if (d && d.error) {
+          setStatus(d.error);
+          showToast(d.error, false);
+          return;
+        }
+        onOk(d);
+      }
+
+      function gameRows() {
+        return data.gamesLean || data.games || [];
+      }
+
+      function linkRows() {
+        return data.linksLean || data.links || [];
+      }
+
       function reload() {
         setStatus('Loading…');
-        google.script.run.withSuccessHandler(initData).withFailureHandler(runFail).getAdminBootstrap();
+        google.script.run
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, initData);
+          })
+          .withFailureHandler(runFail)
+          .getAdminBootstrap();
       }
 
       function initData(d) {
-        if (!d) {
-          setStatus('Admin bootstrap failed — server returned empty data (often Date serialization).');
-          showToast('Could not load admin data. Redeploy SheetConfig + AdminHandlers fixes.', false);
-          return;
-        }
         data = d;
+        data.gameCache = data.gameCache || {};
         document.getElementById('list-statuses').value = d.statuses.join('\n');
         document.getElementById('list-people').value = d.people.join('\n');
         const sf = document.getElementById('status-filter');
@@ -532,7 +563,15 @@
         renderGames();
         renderLinks();
         renderLog();
-        setStatus('Ready · ' + d.games.length + ' rows · next ID ' + d.nextGameId);
+        var n = gameRows().length;
+        setStatus(
+          'Ready · ' +
+            n +
+            ' rows' +
+            (d.gamesFull ? ' (full)' : ' (lean — editor loads row on demand)') +
+            ' · next ID ' +
+            d.nextGameId,
+        );
       }
 
       function showTab(name) {
@@ -545,7 +584,7 @@
       function filteredGames() {
         const q = document.getElementById('game-search').value.toLowerCase();
         const st = document.getElementById('status-filter').value;
-        return data.games.filter((g) => {
+        return gameRows().filter((g) => {
           const name = String(g['Game name'] || '').toLowerCase();
           const id = String(g.ID || '').toLowerCase();
           if (st && g.Status !== st) return false;
@@ -846,23 +885,57 @@
         document.getElementById('unsaved-modal-wrap').classList.remove('hidden');
       }
 
-      function openGameEditor(id) {
-        if (editorDirty) {
-          requestCloseEditor(() => openGameEditor(id));
-          return;
-        }
-        const isNew = id === '__new__';
-        const record = isNew
-          ? { ID: data.nextGameId, Status: data.statuses[0] || 'New Proposal', 'On official list?': 'No' }
-          : Object.assign({}, data.games.find((x) => x.ID === id));
-        if (!record && !isNew) return;
-        editingGameId = isNew ? null : id;
+      function showGameRecord(record, isNew) {
+        editingGameId = isNew ? null : record.ID;
         editorBaseline = JSON.parse(JSON.stringify(record));
         editorDirty = false;
         document.getElementById('drawer-title').textContent = isNew ? 'Add game' : 'Edit game';
-        document.getElementById('drawer-sub').textContent = isNew ? 'New row · ID ' + record.ID : record.ID + ' · ' + record['Game name'];
+        document.getElementById('drawer-sub').textContent = isNew
+          ? 'New row · ID ' + record.ID
+          : record.ID + ' · ' + record['Game name'];
         buildGameForm(record);
         document.getElementById('game-drawer-wrap').classList.remove('hidden');
+      }
+
+      function openGameEditor(id) {
+        if (editorDirty) {
+          requestCloseEditor(function () {
+            openGameEditor(id);
+          });
+          return;
+        }
+        if (id === '__new__') {
+          showGameRecord(
+            { ID: data.nextGameId, Status: data.statuses[0] || 'New Proposal', 'On official list?': 'No' },
+            true,
+          );
+          return;
+        }
+        if (data.gameCache[id]) {
+          showGameRecord(Object.assign({}, data.gameCache[id]), false);
+          return;
+        }
+        if (data.gamesFull && data.games) {
+          var cached = data.games.find(function (x) {
+            return x.ID === id;
+          });
+          if (cached) {
+            showGameRecord(Object.assign({}, cached), false);
+            return;
+          }
+        }
+        setStatus('Loading game ' + id + '…');
+        google.script.run
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function (payload) {
+              data.gameCache[id] = payload.game;
+              if (payload.gameHeaders) data.gameHeaders = payload.gameHeaders;
+              showGameRecord(Object.assign({}, payload.game), false);
+              setStatus('Ready');
+            });
+          })
+          .withFailureHandler(runFail)
+          .getGameRow(id);
       }
 
       function closeGameEditor(force) {
@@ -885,11 +958,13 @@
         }
         document.getElementById('btn-save-game').disabled = true;
         google.script.run
-          .withSuccessHandler(function () {
+          .withSuccessHandler(function (raw) {
             document.getElementById('btn-save-game').disabled = false;
-            showToast('Saved', true);
-            closeGameEditor(true);
-            reload();
+            parseRpc(raw, function () {
+              showToast('Saved', true);
+              closeGameEditor(true);
+              reload();
+            });
           })
           .withFailureHandler(function (e) {
             document.getElementById('btn-save-game').disabled = false;
@@ -899,7 +974,7 @@
       }
 
       function openDeleteModal(id) {
-        const g = data.games.find((x) => x.ID === id);
+        const g = gameRows().find((x) => x.ID === id);
         deleteTargetId = id;
         document.getElementById('delete-msg').textContent =
           'Remove ' + id + ' — ' + (g && g['Game name'] ? g['Game name'] : '') + '? This cannot be undone.';
@@ -909,7 +984,7 @@
       function renderLinks() {
         const tbody = document.getElementById('links-body');
         tbody.innerHTML = '';
-        data.links.forEach((l) => {
+        linkRows().forEach((l) => {
           const tr = document.createElement('tr');
           tr.innerHTML =
             '<td class="mono small">' +
@@ -941,20 +1016,20 @@
           if (type === 'game-id') {
             let opts =
               '<option value="Not a game">Not a game</option>' +
-              data.games.map((g) => {
+              gameRows().map((g) => {
                 const label = g.ID + ' · ' + g['Game name'];
                 return '<option value="' + esc(g.ID) + '"' + (g.ID === val ? ' selected' : '') + '>' + esc(label) + '</option>';
               });
             wrap.innerHTML += '<select name="' + esc(h) + '">' + opts + '</select>';
           } else if (type === 'url') {
             wrap.innerHTML +=
-              '<motion class="url-row"><input name="' +
+              '<div class="url-row"><input name="' +
               esc(h) +
               '" value="' +
               esc(val) +
               '" /><button type="button" class="open-url" data-for="' +
               esc(h) +
-              '">Open</button></motion>';
+              '">Open</button></div>';
           } else if (type === 'textarea') {
             wrap.innerHTML += '<textarea name="' + esc(h) + '">' + esc(val) + '</textarea>';
           } else {
@@ -975,13 +1050,36 @@
         });
       }
 
-      function openLinkEditor(url) {
-        const isNew = url === '__new__';
-        const record = isNew ? { URL: '', 'Matched game ID': 'Not a game', Category: 'Team prototype' } : Object.assign({}, data.links.find((x) => x.URL === url));
+      function showLinkRecord(record) {
         linkBaseline = JSON.parse(JSON.stringify(record));
         linkDirty = false;
         buildLinkForm(record);
         document.getElementById('link-drawer-wrap').classList.remove('hidden');
+      }
+
+      function openLinkEditor(url) {
+        const isNew = url === '__new__';
+        if (isNew) {
+          showLinkRecord({ URL: '', 'Matched game ID': 'Not a game', Category: 'Team prototype' });
+          return;
+        }
+        if (data.links) {
+          const cached = data.links.find((x) => x.URL === url);
+          if (cached) {
+            showLinkRecord(Object.assign({}, cached));
+            return;
+          }
+        }
+        setStatus('Loading link…');
+        google.script.run
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function (payload) {
+              showLinkRecord(Object.assign({}, payload.link));
+              setStatus('Ready');
+            });
+          })
+          .withFailureHandler(runFail)
+          .getLinkRow(url);
       }
 
       function collectLinkPayload() {
@@ -996,11 +1094,13 @@
 
       function saveLinkEditor() {
         google.script.run
-          .withSuccessHandler(function () {
-            showToast('Link saved', true);
-            document.getElementById('link-drawer-wrap').classList.add('hidden');
-            linkDirty = false;
-            reload();
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function () {
+              showToast('Link saved', true);
+              document.getElementById('link-drawer-wrap').classList.add('hidden');
+              linkDirty = false;
+              reload();
+            });
           })
           .withFailureHandler(runFail)
           .saveLinkRow(collectLinkPayload());
@@ -1094,11 +1194,13 @@
         const ids = selectedIds();
         const status = document.getElementById('bulk-status').value;
         google.script.run
-          .withSuccessHandler(function () {
-            document.getElementById('bulk-modal-wrap').classList.add('hidden');
-            toggleBulkMode(false);
-            showToast('Bulk status updated', true);
-            reload();
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function () {
+              document.getElementById('bulk-modal-wrap').classList.add('hidden');
+              toggleBulkMode(false);
+              showToast('Bulk status updated', true);
+              reload();
+            });
           })
           .withFailureHandler(runFail)
           .bulkSetStatus(ids, status);
@@ -1119,9 +1221,11 @@
         const id = deleteTargetId;
         document.getElementById('delete-modal-wrap').classList.add('hidden');
         google.script.run
-          .withSuccessHandler(function () {
-            showToast('Deleted', true);
-            reload();
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function () {
+              showToast('Deleted', true);
+              reload();
+            });
           })
           .withFailureHandler(runFail)
           .deleteGameById(id);
@@ -1147,11 +1251,18 @@
           .map((s) => s.trim())
           .filter(Boolean);
         google.script.run
-          .withSuccessHandler(function () {
-            google.script.run.withSuccessHandler(function () {
-              showToast('Lists saved', true);
-              reload();
-            }).updateListValues('people', people);
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function () {
+              google.script.run
+                .withSuccessHandler(function (raw2) {
+                  parseRpc(raw2, function () {
+                    showToast('Lists saved', true);
+                    reload();
+                  });
+                })
+                .withFailureHandler(runFail)
+                .updateListValues('people', people);
+            });
           })
           .withFailureHandler(runFail)
           .updateListValues('status', statuses);

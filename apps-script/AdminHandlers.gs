@@ -1,18 +1,67 @@
 function getAdminBootstrap() {
   assertAdmin_();
-  var ss = getSpreadsheet_();
-  var gameSh = ss.getSheetByName(TAB_GAMES);
-  var linkSh = ss.getSheetByName(TAB_LINKS);
-  return {
-    games: sheetToObjects_(gameSh),
-    links: sheetToObjects_(linkSh),
-    gameHeaders: headerRow_(gameSh),
-    linkHeaders: headerRow_(linkSh),
-    statuses: readListColumn_(TAB_LISTS, 1, 2, 11),
-    people: readListColumn_(TAB_LISTS, 7, 2, 24),
-    changeLog: getChangeLogRows_(50),
-    nextGameId: nextGameId_(),
-  };
+  try {
+    var ss = getSpreadsheet_();
+    var gameSh = ss.getSheetByName(TAB_GAMES);
+    var linkSh = ss.getSheetByName(TAB_LINKS);
+    var gamesAll = sheetToObjects_(gameSh);
+    var linksAll = sheetToObjects_(linkSh);
+    var payload = {
+      gamesLean: gamesAll.map(leanGameRow_),
+      linksLean: linksAll.map(leanLinkRow_),
+      gameHeaders: headerRow_(gameSh),
+      linkHeaders: headerRow_(linkSh),
+      statuses: readListColumn_(TAB_LISTS, 1, 2, 11),
+      people: readListColumn_(TAB_LISTS, 7, 2, 24),
+      changeLog: getChangeLogRows_(50),
+      nextGameId: nextGameId_(),
+      gamesFull: false,
+    };
+    var withFull = JSON.parse(JSON.stringify(payload));
+    withFull.games = gamesAll;
+    withFull.links = linksAll;
+    withFull.gamesFull = true;
+    if (JSON.stringify(withFull).length <= BOOTSTRAP_JSON_LIMIT_) {
+      return jsonReturn_(withFull);
+    }
+    return jsonReturn_(payload);
+  } catch (e) {
+    return adminErrorReturn_(e);
+  }
+}
+
+function getGameRow(id) {
+  assertAdmin_();
+  try {
+    var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
+    var rows = sheetToObjects_(sh);
+    var want = String(id || '').trim();
+    for (var i = 0; i < rows.length; i++) {
+      if (String(rows[i].ID).trim() === want) {
+        return jsonReturn_({ game: rows[i], gameHeaders: headerRow_(sh) });
+      }
+    }
+    return jsonReturn_({ error: 'Game not found: ' + want });
+  } catch (e) {
+    return adminErrorReturn_(e);
+  }
+}
+
+function getLinkRow(url) {
+  assertAdmin_();
+  try {
+    var sh = getSpreadsheet_().getSheetByName(TAB_LINKS);
+    var rows = sheetToObjects_(sh);
+    var want = String(url || '').trim();
+    for (var i = 0; i < rows.length; i++) {
+      if (String(rows[i].URL).trim() === want) {
+        return jsonReturn_({ link: rows[i], linkHeaders: headerRow_(sh) });
+      }
+    }
+    return jsonReturn_({ error: 'Link not found' });
+  } catch (e) {
+    return adminErrorReturn_(e);
+  }
 }
 
 function headerRow_(sheet) {
@@ -62,6 +111,15 @@ function saveGameRow(payload) {
   var lock = LockService.getDocumentLock();
   lock.waitLock(30000);
   try {
+    return saveGameRow_(payload);
+  } catch (e) {
+    return adminErrorReturn_(e);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function saveGameRow_(payload) {
     var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
     var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
     var id = String(payload.ID || payload.id || '').trim();
@@ -74,7 +132,7 @@ function saveGameRow(payload) {
     var rowNum = findRowById_(sh, id);
     var row;
     if (rowNum > 0) {
-      row = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0];
+      row = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0].map(cellToString_);
     } else {
       row = headers.map(function () {
         return '';
@@ -117,31 +175,42 @@ function saveGameRow(payload) {
     }
     formatTextDateColumns_(sh, writtenRow, headers);
     invalidatePublicCache_();
-    return { ok: true, id: id };
-  } finally {
-    lock.releaseLock();
-  }
+    return jsonReturn_({ ok: true, id: id });
 }
 
 function deleteGameById(id) {
   assertAdmin_();
-  var lock = LockService.getDocumentLock();
-  lock.waitLock(30000);
   try {
-    var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
-    var rowNum = findRowById_(sh, id);
-    if (rowNum < 0) throw new Error('Game not found: ' + id);
-    var old = sh.getRange(rowNum, 1, 1, sh.getLastColumn()).getValues()[0];
-    sh.deleteRow(rowNum);
-    logChange_('delete', id, 'row', JSON.stringify(old), '');
-    invalidatePublicCache_();
-    return { ok: true };
-  } finally {
-    lock.releaseLock();
+    var lock = LockService.getDocumentLock();
+    lock.waitLock(30000);
+    try {
+      var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
+      var rowNum = findRowById_(sh, id);
+      if (rowNum < 0) throw new Error('Game not found: ' + id);
+      var old = sh.getRange(rowNum, 1, 1, sh.getLastColumn()).getValues()[0].map(cellToString_);
+      sh.deleteRow(rowNum);
+      logChange_('delete', id, 'row', old.join('|'), '');
+      invalidatePublicCache_();
+      return jsonReturn_({ ok: true });
+    } finally {
+      lock.releaseLock();
+    }
+  } catch (e) {
+    return adminErrorReturn_(e);
   }
 }
 
 function bulkSetStatus(ids, status) {
+  assertAdmin_();
+  try {
+    bulkSetStatus_(ids, status);
+    return jsonReturn_({ ok: true });
+  } catch (e) {
+    return adminErrorReturn_(e);
+  }
+}
+
+function bulkSetStatus_(ids, status) {
   assertAdmin_();
   ids.forEach(function (id) {
     var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
@@ -155,7 +224,6 @@ function bulkSetStatus(ids, status) {
     logChange_('bulk_status', id, 'Status', String(old), String(status));
   });
   invalidatePublicCache_();
-  return { ok: true };
 }
 
 function saveLinkRow(payload) {
@@ -163,6 +231,15 @@ function saveLinkRow(payload) {
   var lock = LockService.getDocumentLock();
   lock.waitLock(30000);
   try {
+    return saveLinkRow_(payload);
+  } catch (e) {
+    return adminErrorReturn_(e);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function saveLinkRow_(payload) {
     var sh = getSpreadsheet_().getSheetByName(TAB_LINKS);
     var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
     var url = String(payload.URL || '').trim();
@@ -179,7 +256,7 @@ function saveLinkRow(payload) {
     var isNew = rowNum < 1;
     var row;
     if (rowNum > 0) {
-      row = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0];
+      row = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0].map(cellToString_);
     } else {
       row = headers.map(function () {
         return '';
@@ -205,13 +282,20 @@ function saveLinkRow(payload) {
     }
     formatTextDateColumns_(sh, writtenRow, headers);
     invalidatePublicCache_();
-    return { ok: true };
-  } finally {
-    lock.releaseLock();
-  }
+    return jsonReturn_({ ok: true });
 }
 
 function deleteLinkByUrl(url) {
+  assertAdmin_();
+  try {
+    deleteLinkByUrl_(url);
+    return jsonReturn_({ ok: true });
+  } catch (e) {
+    return adminErrorReturn_(e);
+  }
+}
+
+function deleteLinkByUrl_(url) {
   assertAdmin_();
   var sh = getSpreadsheet_().getSheetByName(TAB_LINKS);
   var urls = sh.getRange('A:A').getValues();
@@ -228,6 +312,16 @@ function deleteLinkByUrl(url) {
 
 function updateListValues(kind, values) {
   assertAdmin_();
+  try {
+    updateListValues_(kind, values);
+    return jsonReturn_({ ok: true });
+  } catch (e) {
+    return adminErrorReturn_(e);
+  }
+}
+
+function updateListValues_(kind, values) {
+  assertAdmin_();
   var sh = getSpreadsheet_().getSheetByName(TAB_LISTS);
   var col = kind === 'people' ? 7 : 1;
   var start = 2;
@@ -236,7 +330,6 @@ function updateListValues(kind, values) {
   if (rows.length) sh.getRange(start, col, start + rows.length - 1, 1).setValues(rows);
   logChange_('update_list', kind, 'values', '', values.join('|'));
   invalidatePublicCache_();
-  return { ok: true };
 }
 
 function getChangeLogRows_(limit) {
@@ -278,5 +371,9 @@ function logChange_(action, id, field, oldVal, newVal) {
 /** Client-callable change log (google.script.run cannot rely on trailing underscore). */
 function getChangeLog(limit) {
   assertAdmin_();
-  return getChangeLogRows_(limit || 50);
+  try {
+    return jsonReturn_({ changeLog: getChangeLogRows_(limit || 50) });
+  } catch (e) {
+    return adminErrorReturn_(e);
+  }
 }
