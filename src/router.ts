@@ -17,6 +17,7 @@ const DEFAULT: AppState = {
   q: '',
   meetingReplay: null,
   replayStep: null,
+  goodPotentialOnly: false,
 };
 
 const VIEWS: ViewId[] = [
@@ -65,6 +66,7 @@ function parseHash(): Partial<AppState> {
   const rs = params.get('replayStep');
   if (mr != null && mr !== '') out.meetingReplay = Number(mr);
   if (rs != null && rs !== '') out.replayStep = Number(rs);
+  if (params.get('goodPotential') === '1') out.goodPotentialOnly = true;
   return out;
 }
 
@@ -90,6 +92,7 @@ export function syncState(state: AppState): void {
   if (state.q) params.set('q', state.q);
   if (state.meetingReplay != null) params.set('meetingReplay', String(state.meetingReplay));
   if (state.replayStep != null) params.set('replayStep', String(state.replayStep));
+  if (state.goodPotentialOnly) params.set('goodPotential', '1');
   const next = params.toString();
   const hash = `#${next}`;
   if (window.location.hash !== hash) {

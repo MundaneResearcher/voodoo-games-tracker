@@ -23,6 +23,7 @@ function leanGameRow_(row) {
     'Stage date or last update',
     'Previous version IDs',
     'Next version IDs',
+    'Good potential',
   ];
   var o = {};
   keys.forEach(function (k) {

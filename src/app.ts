@@ -58,6 +58,7 @@ function filterFamilies(): Family[] {
   if (state.mechanic) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.mechanic === state.mechanic));
   if (state.buildType) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.buildTypes.includes(state.buildType!)));
   if (state.family) list = list.filter((f) => f.familyKey === state.family);
+  if (state.goodPotentialOnly) list = list.filter((f) => f.goodPotential);
   return list;
 }
 
@@ -69,6 +70,7 @@ function filterGames(): Game[] {
   if (state.mechanic) list = list.filter((g) => g.mechanic === state.mechanic);
   if (state.buildType) list = list.filter((g) => g.buildTypes.includes(state.buildType!));
   if (state.family) list = list.filter((g) => g.familyKey === state.family);
+  if (state.goodPotentialOnly) list = list.filter((g) => g.goodPotential);
   if (state.q && state.view === 'search') {
     const q = state.q.toLowerCase();
     list = list.filter(
@@ -95,7 +97,8 @@ function timelineEventsFiltered(): TimelineEvent[] {
     state.genre ||
     state.mechanic ||
     state.buildType ||
-    state.family
+    state.family ||
+    state.goodPotentialOnly
   ) {
     ev = ev.filter((e) => (e.familyKey ? familyKeys.has(e.familyKey) : familyKeys.has(gameById[e.gameId]?.familyKey ?? '')));
   }
@@ -115,11 +118,15 @@ function timelineRow(e: TimelineEvent): string {
   const openTarget = e.familyKey
     ? `data-nav='${JSON.stringify({ view: 'families', family: e.familyKey })}'`
     : `data-game="${e.gameId}"`;
+  const famGp =
+    e.familyKey && site.families.find((f) => f.familyKey === e.familyKey)?.goodPotential;
+  const showGp = Boolean(gameById[e.gameId]?.goodPotential || famGp);
   return `<div class="row-item timeline-row${e.familyKey ? ' timeline-family' : ''}">
     <time class="mono muted">${esc(e.date)}</time>
     <div class="timeline-main">
       <button type="button" class="linkish" ${openTarget}>${esc(e.gameName)}</button>
       ${e.status ? statusPill(e.status) : ''}
+      ${goodPotentialBadge(showGp)}
       <span class="tag">${esc(e.type)}</span>
     </div>
     <p class="timeline-label muted small">${esc(e.label)}</p>
@@ -161,12 +168,18 @@ function statusPill(status: string): string {
   return `<span class="pill" style="--pill:${c}">${esc(status)}</span>`;
 }
 
+function goodPotentialBadge(show: boolean): string {
+  if (!show) return '';
+  return `<span class="potential-badge" title="Team flagged good potential">★ Good potential</span>`;
+}
+
 function gameCard(g: Game, extraClass = ''): string {
   const green = g.status === 'Green Lit' ? ' green-lit-glow' : '';
   return `<button type="button" class="game-card kanban-card${green} ${extraClass}" data-game="${g.id}" data-kanban-id="${g.id}">
     <div class="game-card-top">
       <span class="mono muted">${esc(g.id)}</span>
       ${statusPill(g.status)}
+      ${goodPotentialBadge(Boolean(g.goodPotential))}
     </div>
     <strong>${esc(g.name)}</strong>
     <p class="muted small">${esc(g.pitch || g.genre)}</p>
@@ -185,6 +198,7 @@ function familyCard(f: Family): string {
     <div class="game-card-top">
       <span class="mono muted">${esc(rep?.id || f.representativeId)}</span>
       ${statusPill(f.status)}
+      ${goodPotentialBadge(Boolean(f.goodPotential))}
       ${badge}
     </div>
     <strong>${esc(f.familyKey)}</strong>
@@ -203,6 +217,7 @@ function renderDashboard(): string {
   const total = gameFamilyCount();
   const official = site.families.filter((f) => f.onOfficialList).length;
   const green = site.statusCounts['Green Lit'] || 0;
+  const goodPot = site.goodPotentialFamilyCount ?? site.families.filter((f) => f.goodPotential).length;
   const meetings = site.meetings.length;
   const recent = site.recentTimeline?.length
     ? normalizeTimelineList(site.recentTimeline)
@@ -216,8 +231,12 @@ function renderDashboard(): string {
       <div class="stat"><span class="stat-n" data-count="${total}">${total}</span><span class="stat-l">Version families</span></div>
       <div class="stat"><span class="stat-n" data-count="${official}">${official}</span><span class="stat-l">On official list</span></div>
       <div class="stat"><span class="stat-n" data-count="${green}">${green}</span><span class="stat-l">Green Lit</span></div>
+      <div class="stat"><span class="stat-n" data-count="${goodPot}">${goodPot}</span><span class="stat-l">Good potential</span></div>
       <div class="stat"><span class="stat-n" data-count="${meetings}">${meetings}</span><span class="stat-l">Review meetings</span></div>
     </div>
+    <p class="toolbar" style="margin-top:0.75rem">
+      <button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: state.view })}'>★ ${state.goodPotentialOnly ? 'Showing good potential only' : 'Filter: good potential only'}</button>
+    </p>
     ${
       dc
         ? `<p class="small muted">Date coverage in data: <strong>${dc.withRealDate}</strong> families with a meaningful activity date, <strong>${dc.exportDateOnly}</strong> with only sheet-export metadata.</p>`
@@ -295,6 +314,7 @@ function renderPipeline(): string {
     <h2>Status pipeline</h2>
     <p class="muted">Kanban by status — click a column header to filter.</p>
     ${state.status ? `<p>Filter: ${statusPill(state.status)} <button type="button" class="linkish" data-nav='${JSON.stringify({ status: null })}'>Show all columns</button></p>` : ''}
+    <p class="toolbar"><button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'pipeline' })}'>★ Good potential only</button></p>
     <div class="kanban-board">${columns.join('')}</div>
   </section>`;
 }
@@ -619,7 +639,7 @@ function renderDrawer(): string {
   return `<aside class="drawer open" role="dialog" aria-label="Game detail">
     <div class="drawer-inner">
       <header class="drawer-head">
-        <div><span class="mono muted">${esc(g.id)}</span><h2>${esc(g.name)}</h2>${statusPill(g.status)}</div>
+        <div><span class="mono muted">${esc(g.id)}</span><h2>${esc(g.name)}</h2>${statusPill(g.status)} ${goodPotentialBadge(Boolean(g.goodPotential))}</div>
         <button type="button" class="icon-btn" id="drawer-close" aria-label="Close">×</button>
       </header>
       <p>${esc(g.pitch)}</p>

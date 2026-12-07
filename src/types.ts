@@ -3,6 +3,7 @@ export interface SiteData {
   sourceSheet: string;
   statuses: string[];
   statusCounts: Record<string, number>;
+  goodPotentialFamilyCount?: number;
   familyCount?: number;
   gameRowCount?: number;
   dateCoverage: {
@@ -37,6 +38,7 @@ export interface Game {
   madeByRaw: string;
   status: string;
   onOfficialList: boolean;
+  goodPotential?: boolean;
   statusUpdated: string | null;
   stageDate: string | null;
   stageReason?: string;
@@ -126,6 +128,7 @@ export interface Family {
   versionCount: number;
   madeBy: string[];
   onOfficialList: boolean;
+  goodPotential?: boolean;
   pitch?: string;
   daysInStatus?: number | null;
   statusSince?: string | null;
@@ -191,4 +194,5 @@ export interface AppState {
   q: string;
   meetingReplay: number | null;
   replayStep: number | null;
+  goodPotentialOnly: boolean;
 }

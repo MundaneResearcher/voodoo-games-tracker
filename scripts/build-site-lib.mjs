@@ -49,6 +49,12 @@ function cellStr(v) {
   return String(v ?? '').trim();
 }
 
+function parseGoodPotential(raw) {
+  if (raw === true) return true;
+  if (raw === false) return false;
+  return /^true$/i.test(cellStr(raw));
+}
+
 function normalizeStatus(raw) {
   if (!raw || !String(raw).trim()) return 'Not Submitted';
   const key = String(raw).trim().toLowerCase().replace(/\s+/g, ' ');
@@ -330,6 +336,7 @@ function finalizeFamilies(families, gameById) {
     f.versionCount = f.gameIds.length;
     f.madeBy = [...new Set(versionGames.flatMap((g) => g.madeBy))];
     f.onOfficialList = Boolean(rep.onOfficialList);
+    f.goodPotential = versionGames.some((g) => g.goodPotential);
     f.pitch = rep.pitch || rep.genre || '';
     f.daysInStatus = rep.daysInStatus ?? null;
     f.statusSince = rep.statusSince ?? null;
@@ -478,6 +485,7 @@ export function buildSite(input) {
       itchAccount: stripPrivateText(r['Developer / itch account']),
       status: normalizeStatus(r.Status),
       onOfficialList: /^yes$/i.test(cellStr(r['On official list?'])),
+      goodPotential: parseGoodPotential(r['Good potential']),
       statusUpdatedRaw: cellStr(r['Status updated']) || null,
       stageDateRaw: cellStr(r['Stage date or last update']) || null,
       teamsPostedBy: normalizePerson(r['Teams posted by']),
@@ -796,12 +804,15 @@ export function buildSite(input) {
   const statusCounts = Object.fromEntries(statusOrder.map((s) => [s, 0]));
   for (const f of familyList) statusCounts[f.status] = (statusCounts[f.status] || 0) + 1;
 
+  const goodPotentialFamilyCount = familyList.filter((f) => f.goodPotential).length;
+
   const site = {
     generatedAt: new Date().toISOString(),
     sourceSheet:
       'https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit',
     statuses: statusOrder,
     statusCounts,
+    goodPotentialFamilyCount,
     familyCount: familyList.length,
     gameRowCount: games.length,
     games,

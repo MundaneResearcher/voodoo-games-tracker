@@ -543,6 +543,24 @@ select,
   margin-left: 0.25rem;
 }
 
+.potential-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #b45309;
+  background: color-mix(in srgb, #fbbf24 22%, transparent);
+  border: 1px solid color-mix(in srgb, #fbbf24 45%, var(--border));
+  border-radius: 999px;
+  padding: 0.1rem 0.45rem;
+  white-space: nowrap;
+}
+
+[data-theme='dark'] .potential-badge {
+  color: #fcd34d;
+}
+
 .version-tag {
   display: inline-block;
   font-size: 0.72rem;

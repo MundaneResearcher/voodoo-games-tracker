@@ -354,6 +354,10 @@
         overflow: hidden;
         text-overflow: ellipsis;
       }
+      .gp-star {
+        color: #ca8a04;
+        font-weight: 700;
+      }
     </style>
   </head>
   <body>
@@ -381,6 +385,7 @@
             <option value="">All statuses</option>
           </select>
           <label><input type="checkbox" id="group-families" /> Group version families</label>
+          <label><input type="checkbox" id="filter-good-potential" /> Good potential only</label>
           <label class="bulk-only hidden"><input type="checkbox" id="select-all-games" /> Select all</label>
           <button type="button" class="primary" id="btn-add-game">Add game</button>
           <button type="button" id="btn-bulk-status">Bulk status…</button>
@@ -538,7 +543,7 @@
       const SECTION_MAP = {
         Basics: ['ID', 'Game name', 'One-line pitch', 'Description', 'Genre', 'Core mechanic'],
         People: ['Made by', 'Developer / itch account', 'Teams posted by'],
-        Status: ['Status', 'On official list?', 'Status updated', 'Stage date or last update'],
+        Status: ['Status', 'On official list?', 'Good potential', 'Status updated', 'Stage date or last update'],
         Links: ['itch.io / build link', 'Other links', 'Repo or folder'],
         Notes: ['Test result or KPI notes', 'Next step', 'Notes/source'],
       };
@@ -548,6 +553,10 @@
           .replace(/&/g, '&amp;')
           .replace(/</g, '&lt;')
           .replace(/"/g, '&quot;');
+      }
+
+      function isGoodPotentialCell(raw) {
+        return raw === true || /^true$/i.test(String(raw || '').trim());
       }
 
       function familyKey(name) {
@@ -656,10 +665,12 @@
       function filteredGames() {
         const q = document.getElementById('game-search').value.toLowerCase();
         const st = document.getElementById('status-filter').value;
+        const gpOnly = document.getElementById('filter-good-potential').checked;
         return gameRows().filter((g) => {
           const name = String(g['Game name'] || '').toLowerCase();
           const id = String(g.ID || '').toLowerCase();
           if (st && g.Status !== st) return false;
+          if (gpOnly && !isGoodPotentialCell(g['Good potential'])) return false;
           if (q && !name.includes(q) && !id.includes(q)) return false;
           return true;
         });
@@ -697,6 +708,7 @@
             '" /></td><td class="mono">' +
             esc(g.ID) +
             '</td><td>' +
+            (isGoodPotentialCell(g['Good potential']) ? '<span class="gp-star" title="Good potential">★</span> ' : '') +
             esc(g['Game name']) +
             '</td><td><span class="pill">' +
             esc(g.Status) +
@@ -750,6 +762,7 @@
         if (header === 'Made by') return 'people-multi';
         if (header === 'Teams posted by' || header === 'Posted by') return 'people';
         if (header === 'On official list?') return 'yesno';
+        if (header === 'Good potential') return 'checkbox';
         if (header === 'Stage date or last update') return 'stage';
         if (header === 'Status updated' || header === 'Teams first posted' || header === 'Date') return 'datetime';
         if (header.indexOf('itch.io') >= 0 || header === 'Other links' || header === 'URL' || header === 'Repo or folder')
@@ -1056,6 +1069,14 @@
                 '<option value="__custom">Type other…</option></select><input name="' +
                 esc(h) +
                 '_custom" style="margin-top:0.35rem;display:none" />';
+            } else if (type === 'checkbox') {
+              const on = val === true || /^true$/i.test(String(val));
+              control =
+                '<label class="yesno"><input type="checkbox" name="' +
+                esc(h) +
+                '" value="TRUE"' +
+                (on ? ' checked' : '') +
+                ' /> Good potential (team flag, independent of status)</label>';
             } else if (type === 'yesno') {
               const yes = /^yes$/i.test(String(val));
               control =
@@ -1149,6 +1170,11 @@
             const custom = form.querySelector('[name="' + h + '_custom"]');
             if (sel && sel.value === '__custom' && custom) payload[h] = custom.value.trim();
             else if (sel) payload[h] = sel.value;
+            return;
+          }
+          if (type === 'checkbox') {
+            const el = form.querySelector('[name="' + h + '"]');
+            payload[h] = el && el.checked ? 'TRUE' : 'FALSE';
             return;
           }
           if (type === 'yesno') {
@@ -1475,6 +1501,7 @@
       document.getElementById('game-search').addEventListener('input', renderGames);
       document.getElementById('status-filter').addEventListener('change', renderGames);
       document.getElementById('group-families').addEventListener('change', renderGames);
+      document.getElementById('filter-good-potential').addEventListener('change', renderGames);
       document.getElementById('games-table').addEventListener('click', (ev) => {
         const th = ev.target.closest('th[data-sort]');
         if (th) {
