@@ -33,6 +33,8 @@ function buildSiteJson_() {
     meetingsRaw: meetingsRaw,
     historyRaw: historyRaw,
     tags: tags,
+    listStatuses: readStatusList_(),
+    listPeople: readPeopleList_(),
   });
 }
 `;

@@ -11,8 +11,8 @@ function getAdminBootstrap() {
       linksLean: linksAll.map(leanLinkRow_),
       gameHeaders: headerRow_(gameSh),
       linkHeaders: headerRow_(linkSh),
-      statuses: readListColumn_(TAB_LISTS, 1, 2, 11),
-      people: readListColumn_(TAB_LISTS, 7, 2, 24),
+      statuses: readStatusList_(),
+      people: readPeopleList_(),
       changeLog: getChangeLogRows_(50),
       nextGameId: nextGameId_(),
       gamesFull: false,
@@ -78,13 +78,6 @@ function headerRow_(sheet) {
 function previewNextGameId() {
   assertAdmin_();
   return nextGameId_();
-}
-
-function readListColumn_(tab, col, startRow, endRow) {
-  var sh = getSpreadsheet_().getSheetByName(tab);
-  if (!sh) return [];
-  var vals = sh.getRange(startRow, col, endRow - startRow + 1, 1).getValues();
-  return vals.map(function (r) { return cellToString_(r[0]).trim(); }).filter(Boolean);
 }
 
 function findRowById_(sheet, id) {
@@ -325,9 +318,12 @@ function updateListValues_(kind, values) {
   var sh = getSpreadsheet_().getSheetByName(TAB_LISTS);
   var col = kind === 'people' ? 7 : 1;
   var start = 2;
-  sh.getRange(start, col, 50, 1).clearContent();
-  var rows = values.map(function (v) { return [v]; });
-  if (rows.length) sh.getRange(start, col, start + rows.length - 1, 1).setValues(rows);
+  var last = Math.max(start, sh.getLastRow());
+  if (last >= start) sh.getRange(start, col, last, col).clearContent();
+  var rows = values.map(function (v) {
+    return [v];
+  });
+  if (rows.length) sh.getRange(start, col, start + rows.length - 1, col).setValues(rows);
   logChange_('update_list', kind, 'values', '', values.join('|'));
   invalidatePublicCache_();
 }

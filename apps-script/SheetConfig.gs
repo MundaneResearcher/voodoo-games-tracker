@@ -65,3 +65,26 @@ function formatTextDateColumns_(sheet, rowNum, headers) {
     }
   }
 }
+
+/** Lists tab column from startRow through last non-empty row. */
+function readListColumnDynamic_(tabName, col, startRow) {
+  var sh = getSpreadsheet_().getSheetByName(tabName);
+  if (!sh) return [];
+  var last = sh.getLastRow();
+  if (last < startRow) return [];
+  var vals = sh.getRange(startRow, col, last, col).getValues();
+  var out = [];
+  for (var i = 0; i < vals.length; i++) {
+    var v = cellToString_(vals[i][0]).trim();
+    if (v) out.push(v);
+  }
+  return out;
+}
+
+function readStatusList_() {
+  return readListColumnDynamic_(TAB_LISTS, 1, 2);
+}
+
+function readPeopleList_() {
+  return readListColumnDynamic_(TAB_LISTS, 7, 2);
+}

@@ -2,7 +2,7 @@
 
 Bound spreadsheet: [Voodoo Games Tracker](https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit)
 
-Required tabs: **Games**, **All Links**, **Lists** (Status `A2:A11`, People `G2:G24`). Do not write to formula tabs (Dashboard, By Teammate, By Status, By Posted By).
+Required tabs: **Games**, **All Links**, **Lists** (Status column A from row 2, People column G from row 2 — through last non-empty cell). Do not write to formula tabs (Dashboard, By Teammate, By Status, By Posted By).
 
 ## 1. Attach the script (copy order)
 

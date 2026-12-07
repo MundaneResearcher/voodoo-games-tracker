@@ -20,6 +20,8 @@ function buildSiteJson_() {
     meetingsRaw: meetingsRaw,
     historyRaw: historyRaw,
     tags: tags,
+    listStatuses: readStatusList_(),
+    listPeople: readPeopleList_(),
   });
 }
 
@@ -31,9 +33,11 @@ function buildSiteJson_() {
 const STATUSES = [
   'New Proposal',
   'To Validate',
+  'Submitted',
   'Green Lit',
   'Iterate',
   'Shelved',
+  'Rejected',
   'Not Submitted',
   'In development',
   'Prototype ready',
@@ -51,6 +55,8 @@ const STATUS_ALIASES = {
   'in qa': 'In QA',
   'new proposal': 'New Proposal',
   'to validate': 'To Validate',
+  submitted: 'Submitted',
+  rejected: 'Rejected',
   shelved: 'Shelved',
   iterate: 'Iterate',
   'not submitted': 'Not Submitted',
@@ -238,16 +244,19 @@ function versionFamilyKey(name) {
 }
 
 /** Highest rank among all versions becomes the family status (not “latest row wins” unless tied low). */
+/** Family rollup: highest precedence among versions wins (success/active beats terminal Rejected). */
 const STATUS_PRECEDENCE = {
   'Green Lit': 100,
   'In QA': 90,
   'Prototype ready': 85,
   'In development': 80,
+  Submitted: 75,
   'To Validate': 70,
   Iterate: 60,
   'On hold': 50,
   'New Proposal': 40,
   Shelved: 30,
+  Rejected: 28,
   'Not Submitted': 10,
 };
 
@@ -382,7 +391,34 @@ function deriveGenreMechanic(game, overrides) {
 }
 
 function submittedStatuses() {
-  return new Set(['Green Lit', 'Iterate', 'Shelved', 'To Validate', 'In development', 'Prototype ready', 'In QA', 'On hold']);
+  return new Set([
+    'Green Lit',
+    'Submitted',
+    'Iterate',
+    'Shelved',
+    'Rejected',
+    'To Validate',
+    'In development',
+    'Prototype ready',
+    'In QA',
+    'On hold',
+  ]);
+}
+
+function buildStatusOrder(input, games) {
+  const sheetList = (input.listStatuses || [])
+    .map((s) => normalizeStatus(cellStr(s)))
+    .filter(Boolean);
+  const order = sheetList.length ? [...sheetList] : [...STATUSES];
+  const inOrder = new Set(order);
+  for (const g of games) {
+    const s = normalizeStatus(g.status);
+    if (!inOrder.has(s)) {
+      order.push(s);
+      inOrder.add(s);
+    }
+  }
+  return order;
 }
 
 function buildSiteCore_(input) {
@@ -439,6 +475,7 @@ function buildSiteCore_(input) {
   }
 
   const gameById = Object.fromEntries(games.map((g) => [g.id, g]));
+  const statusOrder = buildStatusOrder(input, games);
 
   const links = [];
   for (const row of linkRows) {
@@ -687,7 +724,7 @@ function buildSiteCore_(input) {
           name: person,
           familyKeys: [],
           gameIds: [],
-          statusCounts: Object.fromEntries(STATUSES.map((s) => [s, 0])),
+          statusCounts: Object.fromEntries(statusOrder.map((s) => [s, 0])),
           submitted: 0,
           greenLit: 0,
         };
@@ -729,14 +766,14 @@ function buildSiteCore_(input) {
     .sort((a, b) => b.date.localeCompare(a.date))
     .slice(0, 12);
 
-  const statusCounts = Object.fromEntries(STATUSES.map((s) => [s, 0]));
+  const statusCounts = Object.fromEntries(statusOrder.map((s) => [s, 0]));
   for (const f of familyList) statusCounts[f.status] = (statusCounts[f.status] || 0) + 1;
 
   const site = {
     generatedAt: new Date().toISOString(),
     sourceSheet:
       'https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit',
-    statuses: STATUSES,
+    statuses: statusOrder,
     statusCounts,
     familyCount: familyList.length,
     gameRowCount: games.length,
