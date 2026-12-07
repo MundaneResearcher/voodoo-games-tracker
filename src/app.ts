@@ -20,6 +20,7 @@ let site: SiteData;
 let state: AppState;
 let themeDark = false;
 let siteConfig: SiteConfig = { readApiUrl: '', adminPanelUrl: '' };
+let searchDebounceTimer: ReturnType<typeof setTimeout> | undefined;
 
 function esc(s: string | null | undefined): string {
   return String(s ?? '')
@@ -490,8 +491,9 @@ function renderBuilds(): string {
   </section>`;
 }
 
-function renderSearch(): string {
-  const q = state.q;
+function renderSearchResultsHtml(q: string): string {
+  const savedQ = state.q;
+  state.q = q;
   const games = filterGames();
   const people = site.people.filter((p) => q && p.name.toLowerCase().includes(q.toLowerCase()));
   const meetingHits = site.meetings.flatMap((m) =>
@@ -507,15 +509,51 @@ function renderSearch(): string {
         l.label.toLowerCase().includes(q.toLowerCase()) ||
         l.gameName.toLowerCase().includes(q.toLowerCase()),
     );
-  return `<section class="panel">
-    <h2>Search</h2>
-    <p class="muted">Press <kbd>/</kbd> or <kbd>Ctrl+K</kbd> anywhere. Query: <strong>${esc(q || '(empty)')}</strong></p>
-    <input type="search" id="global-search" class="search-input" placeholder="Games, people, links, meeting notes…" value="${esc(q)}" autofocus />
-    ${q ? `<h3>Games (${games.length})</h3><div class="card-grid">${games.slice(0, 24).map(gameCard).join('')}</div>
+  state.q = savedQ;
+  if (!q) return '<p class="muted">Type to search games, people, links, and meeting notes.</p>';
+  return `${`<h3>Games (${games.length})</h3><div class="card-grid">${games.slice(0, 24).map(gameCard).join('')}</div>`}
     ${people.length ? `<h3>People</h3><div class="chip-row">${people.map((p) => `<button type="button" class="chip" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>${esc(p.name)}</button>`).join('')}</div>` : ''}
     ${meetingHits.length ? `<h3>Meeting notes</h3><ul>${meetingHits.slice(0, 10).map(({ m, d }) => `<li class="reason">${esc(m.date)} — <button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button>: ${esc(d.reason)}</li>`).join('')}</ul>` : ''}
-    ${linkHits && linkHits.length ? `<h3>Links</h3><ul>${linkHits.slice(0, 12).map((l) => `<li>${l.gameId ? `<button type="button" class="linkish" data-game="${l.gameId}">${esc(l.gameName)}</button>` : esc(l.label)} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a>` : ''}</li>`).join('')}</ul>` : ''}` : ''}
+    ${linkHits && linkHits.length ? `<h3>Links</h3><ul>${linkHits.slice(0, 12).map((l) => `<li>${l.gameId ? `<button type="button" class="linkish" data-game="${l.gameId}">${esc(l.gameName)}</button>` : esc(l.label)} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a>` : ''}</li>`).join('')}</ul>` : ''}`;
+}
+
+function renderSearch(): string {
+  const q = state.q;
+  return `<section class="panel">
+    <h2>Search</h2>
+    <p class="muted">Press <kbd>/</kbd> or <kbd>Ctrl+K</kbd> anywhere. <span id="search-query-label">Query: <strong>${esc(q || '(empty)')}</strong></span></p>
+    <input type="search" id="global-search" class="search-input" placeholder="Games, people, links, meeting notes…" autocomplete="off" spellcheck="false" />
+    <div id="search-results">${renderSearchResultsHtml(q)}</div>
   </section>`;
+}
+
+function updateSearchResultsOnly(): void {
+  const label = document.getElementById('search-query-label');
+  if (label) {
+    label.innerHTML = `Query: <strong>${esc(state.q || '(empty)')}</strong>`;
+  }
+  const results = document.getElementById('search-results');
+  if (results) {
+    results.innerHTML = renderSearchResultsHtml(state.q);
+    bindInteractive(results);
+  }
+}
+
+function setupSearchInput(): void {
+  const input = document.getElementById('global-search') as HTMLInputElement | null;
+  if (!input) return;
+  if (document.activeElement !== input) {
+    input.value = state.q || '';
+  }
+  if (input.dataset.vgtSearchBound === '1') return;
+  input.dataset.vgtSearchBound = '1';
+  input.addEventListener('input', () => {
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => {
+      state = navigate({ q: input.value, view: 'search' }, state);
+      updateSearchResultsOnly();
+    }, 150);
+  });
 }
 
 function renderDrawer(): string {
@@ -686,8 +724,10 @@ function safeRenderDrawer(): string {
   }
 }
 
-function bindEvents(): void {
-  document.querySelectorAll('[data-nav]').forEach((el) => {
+function bindInteractive(root: ParentNode = document): void {
+  root.querySelectorAll('[data-nav]').forEach((el) => {
+    if ((el as HTMLElement).dataset.vgtNavBound === '1') return;
+    (el as HTMLElement).dataset.vgtNavBound = '1';
     el.addEventListener('click', (ev) => {
       ev.stopPropagation();
       if (state.view === 'pipeline') snapshotKanbanPositions();
@@ -699,7 +739,9 @@ function bindEvents(): void {
       render();
     });
   });
-  document.querySelectorAll('[data-game]').forEach((el) => {
+  root.querySelectorAll('[data-game]').forEach((el) => {
+    if ((el as HTMLElement).dataset.vgtGameBound === '1') return;
+    (el as HTMLElement).dataset.vgtGameBound = '1';
     const open = () => {
       const id = (el as HTMLElement).dataset.game || null;
       const g = id ? site.games.find((x) => x.id === id) : null;
@@ -716,6 +758,10 @@ function bindEvents(): void {
       }
     });
   });
+}
+
+function bindEvents(): void {
+  bindInteractive(document);
   document.getElementById('replay-next')?.addEventListener('click', () => {
     const mi = state.meetingReplay ?? 0;
     const m = site.meetings[mi];
@@ -775,12 +821,7 @@ function bindEvents(): void {
     render();
   });
 
-  const searchInput = document.getElementById('global-search') as HTMLInputElement | null;
-  searchInput?.addEventListener('input', () => {
-    state = navigate({ q: searchInput.value, view: 'search' }, state);
-    render();
-    (document.getElementById('global-search') as HTMLInputElement | null)?.focus();
-  });
+  setupSearchInput();
 }
 
 export async function initApp(): Promise<void> {
