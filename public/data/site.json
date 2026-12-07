@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:34:15.793Z",
+  "generatedAt": "2026-12-07T09:54:43.706Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -958,7 +958,7 @@
       "hasRealDate": true,
       "anchorDate": "2026-11-26",
       "versionDepth": 3,
-      "versionLabel": "V3"
+      "versionLabel": "V2"
     },
     {
       "id": "VD-014",
@@ -1221,7 +1221,7 @@
       "hasRealDate": true,
       "anchorDate": "2026-12-06",
       "versionDepth": 1,
-      "versionLabel": "V1"
+      "versionLabel": "Suitcase Close V3"
     },
     {
       "id": "VD-018",
@@ -3965,7 +3965,7 @@
       "hasRealDate": true,
       "anchorDate": "2026-11-26",
       "versionDepth": 2,
-      "versionLabel": "V2"
+      "versionLabel": "V4"
     },
     {
       "id": "VD-060",
@@ -10146,7 +10146,7 @@
           "name": "Cargo Tetris 3D (Suitcase Close V3)",
           "status": "Iterate",
           "statusSince": "2026-12-06",
-          "versionLabel": "V1",
+          "versionLabel": "Suitcase Close V3",
           "versionDepth": 1,
           "depth": 1
         }
@@ -10289,7 +10289,7 @@
           "name": "Cookie Shift V4",
           "status": "Shelved",
           "statusSince": "2026-12-06",
-          "versionLabel": "V2",
+          "versionLabel": "V4",
           "versionDepth": 2,
           "depth": 2
         },
@@ -10298,7 +10298,7 @@
           "name": "Cookie Shift V2",
           "status": "Green Lit",
           "statusSince": "2026-12-06",
-          "versionLabel": "V3",
+          "versionLabel": "V2",
           "versionDepth": 3,
           "depth": 3
         }

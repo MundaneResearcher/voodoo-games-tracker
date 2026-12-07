@@ -1,6 +1,7 @@
 import confetti from 'canvas-confetti';
 import type { SiteData } from './types';
 import { statusColor } from './statusColors';
+import { setupFamilyDagFit } from './familyView';
 import { motionEnabled } from './motion';
 
 let themeDark = false;
@@ -14,7 +15,10 @@ export function runPostRenderAnimations(view: string, site: SiteData, state: Rec
   if (view === 'dashboard' || view === 'games') animateDashboard();
   if (view === 'pipeline') animateKanbanFlip();
   if (view === 'timeline') observeTimelineGroups();
-  if (view === 'families') animateFamilyPaths();
+  if (view === 'families') {
+    animateFamilyPaths();
+    setupFamilyDagFit();
+  }
   if (view === 'people') setupPeopleFlips();
   if (view === 'meetings') setupMeetingReplay(site, state);
   animateDrawerSpring();

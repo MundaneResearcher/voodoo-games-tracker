@@ -14,6 +14,7 @@ import {
   buildVersionTree,
   gameSortKey,
 } from './version-graph.mjs';
+import { versionLabelFromGameName } from './version-label-lib.mjs';
 
 const STATUSES = [
   'New Proposal',
@@ -328,7 +329,8 @@ function finalizeFamilies(families, gameById) {
     const versionGames = order.map((id) => gameById[id]);
     for (const g of versionGames) {
       g.versionDepth = depths[g.id] ?? 1;
-      g.versionLabel = 'V' + g.versionDepth;
+      g.versionLabel =
+        versionLabelFromGameName(g.name, f.familyKey) ?? 'V' + g.versionDepth;
     }
     f.status = familyStatusForVersions(versionGames);
     const rep = pickRepresentativeGame(versionGames);

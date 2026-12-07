@@ -1,5 +1,6 @@
 import type { Family, Game } from './types';
 import { statusColor } from './statusColors';
+import { displayVersionLabel } from './versionLabel';
 
 export type FamilyRenderCtx = {
   esc: (s: string | null | undefined) => string;
@@ -83,7 +84,9 @@ export function renderVersionStrip(order: string[], gameById: Record<string, Gam
     .map((id) => {
       const g = gameById[id];
       const c = statusColor(g?.status || '', ctx.themeDark);
-      const label = g?.versionLabel || id;
+      const label = g
+        ? displayVersionLabel(g.name, g.familyKey, g.versionLabel, g.versionDepth) || id
+        : id;
       return `<span class="version-dot" style="--dot:${c}" title="${ctx.esc(label)} · ${ctx.esc(g?.status || '')}"></span>`;
     })
     .join('')}</span>`;
@@ -126,10 +129,10 @@ export function layoutFamilyGraph(f: Family, gameById: Record<string, Game>): Gr
     byLayer.get(L)!.push(id);
   }
   const layers = [...byLayer.keys()].sort((a, b) => a - b);
-  const NODE_W = 172;
-  const NODE_H = 78;
-  const GAP_X = 44;
-  const GAP_Y = 10;
+  const NODE_W = 168;
+  const NODE_H = 104;
+  const GAP_X = 32;
+  const GAP_Y = 12;
   let maxRows = 1;
   for (const L of layers) maxRows = Math.max(maxRows, byLayer.get(L)!.length);
   const pos: GraphLayout['pos'] = {};
@@ -161,17 +164,30 @@ export function layoutFamilyGraph(f: Family, gameById: Record<string, Game>): Gr
   return { order, depths, pos, edges, width, height };
 }
 
-function renderNodeCard(id: string, gameById: Record<string, Game>, ctx: FamilyRenderCtx): string {
+function renderNodeCard(
+  id: string,
+  gameById: Record<string, Game>,
+  ctx: FamilyRenderCtx,
+  pos?: { x: number; y: number; w: number; h: number },
+): string {
   const g = gameById[id];
   if (!g) return '';
   const accent = statusColor(g.status, ctx.themeDark);
   const gp = g.goodPotential ? '<span class="gp-star" title="Good potential">★</span>' : '';
   const date = (g.statusUpdated || g.stageDate || g.mainDate || g.teamsFirstPosted || '').toString().slice(0, 10);
-  return `<button type="button" class="family-node-card" data-game="${id}" style="--node-accent:${accent}">
-    <span class="family-node-top"><span class="version-tag">${ctx.esc(g.versionLabel || '')}</span>${gp}</span>
-    <strong class="family-node-name">${ctx.esc(g.name)}</strong>
-    ${ctx.statusPill(g.status)}
-    <span class="small muted family-node-meta">${ctx.esc(g.madeBy.slice(0, 2).join(', '))}${date ? ` · ${ctx.esc(date)}` : ''}</span>
+  const vLabel = displayVersionLabel(g.name, g.familyKey, g.versionLabel, g.versionDepth);
+  const makers = g.madeBy.join(', ');
+  const posStyle = pos
+    ? ` style="--node-accent:${accent};left:${pos.x}px;top:${pos.y}px;width:${pos.w}px;min-height:${pos.h}px"`
+    : ` style="--node-accent:${accent}"`;
+  const posClass = pos ? ' family-node-card-abs' : '';
+  return `<button type="button" class="family-node-card${posClass}" data-game="${id}"${posStyle}>
+    <span class="family-node-top"><span class="version-tag">${ctx.esc(vLabel)}</span>${gp}</span>
+    <span class="family-node-name" title="${ctx.esc(g.name)}">${ctx.esc(g.name)}</span>
+    <span class="family-node-id mono small muted">${ctx.esc(id)}</span>
+    <span class="family-node-status">${ctx.statusPill(g.status)}</span>
+    ${makers ? `<span class="family-node-maker small muted" title="${ctx.esc(makers)}">${ctx.esc(makers)}</span>` : ''}
+    ${date ? `<span class="family-node-date small muted">${ctx.esc(date)}</span>` : ''}
   </button>`;
 }
 
@@ -194,13 +210,82 @@ export function renderFamilyDagSvg(f: Family, gameById: Record<string, Game>, ct
     .map((id) => {
       const p = g.pos[id];
       if (!p) return '';
-      return `<foreignObject x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" class="family-node-fo">${renderNodeCard(id, gameById, ctx)}</foreignObject>`;
+      return renderNodeCard(id, gameById, ctx, p);
     })
     .join('');
-  return `<div class="family-dag-scroll"><svg class="family-dag" viewBox="0 0 ${g.width} ${g.height}" width="${g.width}" height="${g.height}" aria-label="Version graph for ${ctx.esc(f.familyKey)}">
-    <defs><marker id="fam-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="var(--accent)"/></marker></defs>
-    ${paths}${nodes}
-  </svg></div>`;
+  return `<div class="family-dag-host" data-natural-w="${g.width}" data-natural-h="${g.height}" data-fit-default="1" aria-label="Version graph for ${ctx.esc(f.familyKey)}">
+    <div class="family-dag-toolbar">
+      <button type="button" class="btn secondary family-dag-fit-toggle" aria-pressed="true">Fit to width</button>
+      <span class="family-dag-scroll-hint muted small">Scroll horizontally for full graph →</span>
+    </div>
+    <div class="family-dag-scroll">
+      <div class="family-dag-canvas" style="width:${g.width}px;height:${g.height}px">
+        <svg class="family-dag-edges family-dag" viewBox="0 0 ${g.width} ${g.height}" width="${g.width}" height="${g.height}" aria-hidden="true">
+          <defs><marker id="fam-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="var(--accent)"/></marker></defs>
+          ${paths}
+        </svg>
+        <div class="family-dag-nodes">${nodes}</div>
+      </div>
+    </div>
+  </div>`;
+}
+
+export function setupFamilyDagFit(root: ParentNode = document): void {
+  root.querySelectorAll<HTMLElement>('.family-dag-host').forEach((host) => {
+    if (host.dataset.vgtDagBound === '1') {
+      host.dispatchEvent(new CustomEvent('vgt-dag-refit'));
+      return;
+    }
+    host.dataset.vgtDagBound = '1';
+    const scroll = host.querySelector<HTMLElement>('.family-dag-scroll');
+    const canvas = host.querySelector<HTMLElement>('.family-dag-canvas');
+    const hint = host.querySelector<HTMLElement>('.family-dag-scroll-hint');
+    const btn = host.querySelector<HTMLButtonElement>('.family-dag-fit-toggle');
+    const naturalW = Number(host.dataset.naturalW || 0);
+    const naturalH = Number(host.dataset.naturalH || 0);
+    let fitToWidth = host.dataset.fitDefault === '1';
+
+    const apply = () => {
+      if (!scroll || !canvas || naturalW <= 0) return;
+      const avail = scroll.clientWidth;
+      const overflow = naturalW > avail + 4;
+      if (fitToWidth && overflow) {
+        const scale = avail / naturalW;
+        host.classList.add('is-fit');
+        canvas.style.transform = `scale(${scale})`;
+        canvas.style.transformOrigin = 'top left';
+        scroll.style.height = `${Math.ceil(naturalH * scale) + 4}px`;
+        if (hint) hint.hidden = true;
+        if (btn) {
+          btn.textContent = 'Actual size';
+          btn.setAttribute('aria-pressed', 'true');
+          btn.disabled = false;
+        }
+      } else {
+        host.classList.remove('is-fit');
+        canvas.style.transform = '';
+        canvas.style.transformOrigin = '';
+        scroll.style.height = '';
+        if (hint) hint.hidden = !overflow;
+        if (btn) {
+          btn.textContent = 'Fit to width';
+          btn.setAttribute('aria-pressed', 'false');
+          btn.disabled = !overflow;
+        }
+      }
+    };
+
+    btn?.addEventListener('click', () => {
+      fitToWidth = !fitToWidth;
+      apply();
+    });
+    host.addEventListener('vgt-dag-refit', apply);
+    apply();
+    if (typeof ResizeObserver !== 'undefined' && scroll) {
+      const ro = new ResizeObserver(() => apply());
+      ro.observe(scroll);
+    }
+  });
 }
 
 export function renderFamilyOverviewCard(
