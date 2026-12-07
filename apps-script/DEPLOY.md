@@ -52,7 +52,7 @@ This deployment:
 - Returns **“Not authorized”** for `?view=admin` unless a signed-in user’s email matches `OWNER_EMAIL` (anonymous and other Google accounts cannot open the admin UI).
 - Blocks writes via `google.script.run`: every admin RPC starts with `assertAdmin_()` so only the owner’s signed-in session can mutate the Sheet (anonymous visitors have an empty active user; other Google users do not match `OWNER_EMAIL`).
 
-Responses are cached **60 seconds** (`CacheService`). Privacy stripping matches `scripts/build-data.mjs`. Meetings/history/tags load from GitHub `main` `data/*.json` until you add Sheet tabs.
+Responses are cached **60 seconds** (`CacheService`; large JSON is split into ~90KB chunks because each key is limited to 100KB). Privacy stripping matches `scripts/build-data.mjs`. Meetings/history/tags load from GitHub `main` `data/*.json` until you add Sheet tabs.
 
 ## 4. Admin panel (owner only)
 

@@ -6,9 +6,15 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 let lib = fs.readFileSync(path.join(root, 'scripts/build-site-lib.mjs'), 'utf8');
-lib = lib.replace(/^\/\/#!.*\n/, '');
-lib = lib.replace(/export function buildSite\(input\)/, 'function buildSiteCore_(input)');
-const wrapper = `
+lib = lib.replace(/^\/\/#!.*\n/m, '');
+lib = lib.replace(/^\/\/#\/usr\/bin\/env node\n/m, '');
+lib = lib.replace(/export function buildSite\(input\)/g, 'function buildSiteCore_(input)');
+lib = lib.replace(/^export\s+/gm, '');
+lib = lib.replace(/^import\s+.*\n/gm, '');
+const wrapper = `/**
+ * Generated from scripts/build-site-lib.mjs — run: node scripts/pack-gas-build.mjs
+ * Apps Script paste-ready (no import/export).
+ */
 function sheetToObjects_(sheet) {
   var values = sheet.getDataRange().getValues();
   if (values.length < 2) return [];

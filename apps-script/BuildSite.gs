@@ -1,4 +1,7 @@
-
+/**
+ * Generated from scripts/build-site-lib.mjs — run: node scripts/pack-gas-build.mjs
+ * Apps Script paste-ready (no import/export).
+ */
 function sheetToObjects_(sheet) {
   var values = sheet.getDataRange().getValues();
   if (values.length < 2) return [];
@@ -36,7 +39,6 @@ function buildSiteJson_() {
   });
 }
 
-//#/usr/bin/env node
 /**
  * Transforms raw tracker CSV/JSON into public/data/site.json for the static site.
  * Strips private fields (emails, meet links, payment terms, etc.) at build time.

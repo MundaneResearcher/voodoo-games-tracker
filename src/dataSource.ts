@@ -54,6 +54,9 @@ export async function loadSiteData(base: string, config: SiteConfig): Promise<Si
 
   try {
     const live = hydrate(await fetchJson<SiteData>(config.readApiUrl, 5000));
+    if (!Array.isArray(live.games) || live.games.length === 0) {
+      throw new Error('Live API returned invalid or empty games');
+    }
     const ageHeader = live.generatedAt ? new Date(live.generatedAt).getTime() : Date.now();
     meta = {
       mode: 'live',

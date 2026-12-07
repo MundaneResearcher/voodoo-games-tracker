@@ -29,6 +29,11 @@ const server = createServer((req, res) => {
   }
   let rel = urlPath.slice(basePath.length) || '/index.html';
   if (rel.endsWith('/')) rel += 'index.html';
+  if (rel === '/config.json') {
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify({ readApiUrl: '', adminPanelUrl: '' }));
+    return;
+  }
   const file = path.join(dist, rel);
   if (!existsSync(file)) {
     res.writeHead(404);
@@ -66,7 +71,10 @@ for (const theme of ['light', 'dark']) {
     const errors = [];
     page.on('pageerror', (e) => errors.push(e.message));
     page.on('console', (msg) => {
-      if (msg.type() === 'error') errors.push(msg.text());
+      if (msg.type() !== 'error') return;
+      const text = msg.text();
+      if (/script\.google\.com.*CORS/i.test(text)) return;
+      errors.push(text);
     });
     await page.goto(`${origin}/#view=${view}`, { waitUntil: 'networkidle' });
     await page.locator('#drawer-close').click({ timeout: 800 }).catch(() => {});
