@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:56:26.269Z",
+  "generatedAt": "2026-12-07T04:57:37.207Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -13770,124 +13770,124 @@
   ],
   "recentTimeline": [
     {
-      "date": "2026-12-06",
-      "gameId": "VD-115",
-      "gameName": "Avalanche Ridge",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "date": "2026-12-04",
+      "gameId": "VD-012",
+      "gameName": "Cookie Shift",
+      "status": null,
+      "label": "Link · Drive artifact",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
     },
     {
-      "date": "2026-12-06",
-      "gameId": "VD-030",
-      "gameName": "Balloon Garden",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "date": "2026-12-04",
+      "gameId": "VD-050",
+      "gameName": "Cookie Shift V5 (APK)",
+      "status": null,
+      "label": "Link · Drive artifact",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
     },
     {
-      "date": "2026-12-06",
-      "gameId": "VD-068",
-      "gameName": "Bead Break",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "date": "2026-12-03",
+      "gameId": "VD-012",
+      "gameName": "Cookie Shift",
+      "status": null,
+      "label": "Link · Drive artifact",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
     },
     {
-      "date": "2026-12-06",
-      "gameId": "VD-119",
-      "gameName": "Blast and Deliver",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-018",
-      "gameName": "Bloom Guard",
+      "date": "2026-12-03",
+      "gameId": "VD-050",
+      "gameName": "Cookie Shift V5 (APK)",
       "status": "Green Lit",
-      "label": "Status: Green Lit",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
-      "date": "2026-12-06",
-      "gameId": "VD-009",
-      "gameName": "Breeze Pop",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "date": "2026-12-03",
+      "gameId": "VD-055",
+      "gameName": "Hop Hop V2",
+      "status": "Shelved",
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
-      "date": "2026-12-06",
-      "gameId": "VD-033",
-      "gameName": "Busted",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "date": "2026-12-03",
+      "gameId": "VD-053",
+      "gameName": "Infinity (Popfinity)",
+      "status": "Green Lit",
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
-      "date": "2026-12-06",
-      "gameId": "VD-017",
-      "gameName": "Cargo Tetris 3D (Suitcase Close V3)",
+      "date": "2026-12-03",
+      "gameId": "VD-051",
+      "gameName": "Petal Turn V2",
+      "status": "Green Lit",
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
+    },
+    {
+      "date": "2026-12-03",
+      "gameId": "VD-067",
+      "gameName": "Puzzle Fit",
+      "status": null,
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
+    },
+    {
+      "date": "2026-12-03",
+      "gameId": "VD-052",
+      "gameName": "Siren Rush",
+      "status": "Green Lit",
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
+    },
+    {
+      "date": "2026-12-03",
+      "gameId": "VD-094",
+      "gameName": "Slide Fit",
+      "status": null,
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
+    },
+    {
+      "date": "2026-12-03",
+      "gameId": "VD-054",
+      "gameName": "Snacky Zoo V2",
       "status": "Iterate",
-      "label": "Status: Iterate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
-      "date": "2026-12-06",
-      "gameId": "VD-023",
-      "gameName": "Clockwork Lock",
-      "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-118",
-      "gameName": "Cookie Shift (Fahad itch)",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-069",
-      "gameName": "Cookie Shift Classic",
-      "status": "To Validate",
-      "label": "Status: To Validate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-070",
-      "gameName": "Cookie Shift Saturated",
-      "status": "To Validate",
-      "label": "Status: To Validate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "date": "2026-12-03",
+      "gameId": "VD-061",
+      "gameName": "Sum Snap",
+      "status": "Shelved",
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     }
   ],
   "dateCoverage": {

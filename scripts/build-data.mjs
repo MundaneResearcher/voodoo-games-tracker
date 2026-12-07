@@ -547,7 +547,11 @@ function main() {
 
   const timelineDisplay = dropExportNoiseWhenBetterExists(timelineForCoverage);
   const timelineEvents = timelineDisplay;
-  const recentTimeline = timelineDisplay.slice(0, 12);
+  const recentSorted = [
+    ...timelineDisplay.filter((e) => !e.isExportNoise),
+    ...timelineDisplay.filter((e) => e.isExportNoise),
+  ];
+  const recentTimeline = recentSorted.slice(0, 12);
 
   const statusCounts = Object.fromEntries(STATUSES.map((s) => [s, 0]));
   for (const g of games) statusCounts[g.status] = (statusCounts[g.status] || 0) + 1;
