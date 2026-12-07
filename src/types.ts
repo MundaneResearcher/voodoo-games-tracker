@@ -51,6 +51,12 @@ export interface Game {
   links: LinkRow[];
   buildTypes: string[];
   familyKey: string;
+  nameFamilyKey?: string;
+  previousVersionIds?: string[];
+  nextVersionIds?: string[];
+  versionDepth?: number;
+  versionLabel?: string;
+  explicitVersionGraph?: boolean;
   history: HistoryEvent[];
   daysInStatus: number | null;
   statusSince: string | null;
@@ -103,7 +109,18 @@ export interface ReasonTheme {
 export interface Family {
   familyKey: string;
   gameIds: string[];
-  statuses: { id: string; name: string; status: string; statusSince: string | null }[];
+  versionOrder?: string[];
+  versionRoots?: string[];
+  versionChildren?: Record<string, string[]>;
+  statuses: {
+    id: string;
+    name: string;
+    status: string;
+    statusSince: string | null;
+    versionLabel?: string;
+    versionDepth?: number;
+    depth?: number;
+  }[];
   status: string;
   representativeId: string;
   versionCount: number;

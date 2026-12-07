@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:13:41.993Z",
+  "generatedAt": "2026-12-07T07:37:10.819Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -55,6 +55,8 @@
         "https://mundaneresearcher67.itch.io/food-truck-stack"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -62,6 +64,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Spatula Stack",
       "familyKey": "Spatula Stack",
       "stageDate": "2026-10-27",
       "stageReason": "public itch publish requested around this period",
@@ -93,7 +96,9 @@
       "daysInStatus": 42,
       "statusSince": "2026-10-27",
       "hasRealDate": true,
-      "anchorDate": "2026-10-26"
+      "anchorDate": "2026-10-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-002",
@@ -118,6 +123,8 @@
         "https://mundaneresearcher67.itch.io/wax-pop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -125,6 +132,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Wax Pop",
       "familyKey": "Wax Pop",
       "stageDate": "2026-10-27",
       "stageReason": "rework handed to Developer 26 Oct; public itch publish requested 27 Oct",
@@ -149,7 +157,9 @@
       "daysInStatus": 42,
       "statusSince": "2026-10-27",
       "hasRealDate": true,
-      "anchorDate": "2026-10-27"
+      "anchorDate": "2026-10-27",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-003",
@@ -174,6 +184,8 @@
         "https://mundaneresearcher67.itch.io/lantern-cut"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Pumpkin carving (as described on the itch page).",
       "genreDerived": true,
@@ -181,6 +193,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Lantern Cut",
       "familyKey": "Lantern Cut",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -205,7 +218,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-004",
@@ -230,6 +245,8 @@
         "https://mundaneresearcher67.itch.io/trick-or-treat-run"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -237,6 +254,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Trick-or-Treat Run",
       "familyKey": "Trick-or-Treat Run",
       "stageDate": "2026-10-27",
       "stageReason": "rework / build stream; public itch publish requested 27 Oct",
@@ -261,7 +279,9 @@
       "daysInStatus": 42,
       "statusSince": "2026-10-27",
       "hasRealDate": true,
-      "anchorDate": "2026-10-27"
+      "anchorDate": "2026-10-27",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-005",
@@ -286,6 +306,8 @@
         "https://mundaneresearcher67.itch.io/ice-crush-harbor"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -293,6 +315,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Ice Crush Harbor",
       "familyKey": "Ice Crush Harbor",
       "stageDate": "2026-10-26",
       "stageReason": "Developer: Ice Crush Harbor v6 is live",
@@ -317,7 +340,9 @@
       "daysInStatus": 43,
       "statusSince": "2026-10-26",
       "hasRealDate": true,
-      "anchorDate": "2026-10-26"
+      "anchorDate": "2026-10-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-006",
@@ -342,6 +367,8 @@
         "https://mundaneresearcher67.itch.io/porch-lights"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -349,6 +376,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Porch Lights",
       "familyKey": "Porch Lights",
       "stageDate": "2026-10-27",
       "stageReason": "built after Ice Crush Harbor v6; public itch publish requested 27 Oct",
@@ -380,7 +408,9 @@
       "daysInStatus": 42,
       "statusSince": "2026-10-27",
       "hasRealDate": true,
-      "anchorDate": "2026-10-26"
+      "anchorDate": "2026-10-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-007",
@@ -405,6 +435,8 @@
         "https://mundaneresearcher67.itch.io/package-line"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Managing and sorting packages in a delivery warehouse (Package Line brief); later rework focused on packing boxes (rules were called confusing on 3 Nov 2026).",
       "genreDerived": true,
@@ -412,6 +444,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Pack & Ship",
       "familyKey": "Pack & Ship",
       "stageDate": "2026-11-03",
       "stageReason": "selected with Lantern Cut to send to Voodoo; rework / new specs approved that day",
@@ -443,7 +476,9 @@
       "daysInStatus": 35,
       "statusSince": "2026-11-03",
       "hasRealDate": true,
-      "anchorDate": "2026-10-26"
+      "anchorDate": "2026-10-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-008",
@@ -468,6 +503,8 @@
         "https://mundaneresearcher67.itch.io/lane-lock"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Parking-spot / first-floor / elevator layout (from Zaigham's 27 Oct 2026 visual-confusion note).",
       "genreDerived": true,
@@ -475,6 +512,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Lane Lock",
       "familyKey": "Lane Lock",
       "stageDate": "2026-10-27",
       "stageReason": "visual confusion feedback; public itch publish requested 27 Oct",
@@ -506,7 +544,9 @@
       "daysInStatus": 42,
       "statusSince": "2026-10-27",
       "hasRealDate": true,
-      "anchorDate": "2026-10-26"
+      "anchorDate": "2026-10-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-009",
@@ -531,6 +571,8 @@
         "https://mundaneresearcher67.itch.io/breeze-pop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Bubbles fall under gravity and are steered into hoops with fans; fans should be clearly visible (2.5D with wind streaks); place a fan anywhere by dragging; a fan remover was requested; balloon/bubble path was not to be shown.",
       "genreDerived": true,
@@ -538,6 +580,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Breeze Pop",
       "familyKey": "Breeze Pop",
       "stageDate": "2026-10-27",
       "stageReason": "v3 declared final and published to itch",
@@ -562,7 +605,9 @@
       "daysInStatus": 42,
       "statusSince": "2026-10-27",
       "hasRealDate": true,
-      "anchorDate": "2026-10-27"
+      "anchorDate": "2026-10-27",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-010",
@@ -587,6 +632,8 @@
         "https://mundaneresearcher67.itch.io/suitcase-close"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle / packing",
       "mechanic": "Tetris-style packing with glass and cushion constraints; pack so the lid can close.",
       "genreDerived": true,
@@ -594,6 +641,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Suitcase Close",
       "familyKey": "Suitcase Close",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -625,7 +673,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-19"
+      "anchorDate": "2026-11-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-011",
@@ -650,6 +700,8 @@
         "https://mundaneresearcher67.itch.io/suitcase-close-v2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle / packing",
       "mechanic": "Same packing rules as V1, plus a shelf area so placed items can be taken back out of the bag; items should read as hard, soft, or fragile by look.",
       "genreDerived": true,
@@ -657,6 +709,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Suitcase Close",
       "familyKey": "Suitcase Close",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -688,7 +741,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-26"
+      "anchorDate": "2026-11-26",
+      "versionDepth": 2,
+      "versionLabel": "V2"
     },
     {
       "id": "VD-012",
@@ -721,6 +776,8 @@
         "https://drive.google.com/file/d/1UjNVIrSkfYNkLau8Ozu1jqZrv7ctfh8H/view?usp=sharing",
         "https://drive.google.com/file/d/1x5UVpldR2EFrjlv6kXfr4dI2vTYCmyVJ/view?usp=drivesdk"
       ],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Row-and-column shift / match: swipe to make whole lines one colour. Abdul Razaq Ali described it as a simplified Rubik's Cube merged with match-three, solving a single side by swiping rows. After the 20 Nov 2026 meeting, Xuléman wanted staged clears that shrink the grid, breaking the puzzle into smaller parts, and a layout that shuffles on retry.",
       "genreDerived": false,
@@ -729,6 +786,7 @@
         "Zaigham",
         "Mohammad Salman"
       ],
+      "nameFamilyKey": "Cookie Shift",
       "familyKey": "Cookie Shift",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -831,7 +889,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-19"
+      "anchorDate": "2026-11-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-013",
@@ -856,6 +916,8 @@
         "https://mundaneresearcher67.itch.io/cookie-shift-v2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "V1 swipe-to-match lines, plus: rainbow cookie (counts as any colour for a 3+ tile line) introduced at L8; locked cookies (free when an adjacent line clears) at L13; one-directional row/column at L18. Elements are introduced there and sprinkled later, not required in every later level. Blocked swipes shake and cost no move.",
       "genreDerived": true,
@@ -863,6 +925,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Cookie Shift",
       "familyKey": "Cookie Shift",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -894,7 +957,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-26"
+      "anchorDate": "2026-11-26",
+      "versionDepth": 3,
+      "versionLabel": "V3"
     },
     {
       "id": "VD-014",
@@ -921,6 +986,8 @@
       "otherUrls": [
         "https://razzaq94.itch.io/army-breaker"
       ],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Arcade / hybrid-casual (paddle)",
       "mechanic": "Arcade paddle with real physics: army marches at your paddle/shield; bounce the ball back (no catching); balls increase; hitting units and the castle; sawtooth difficulty. Remake of the original at https://razzaq94.itch.io/army-breaker.",
       "genreDerived": true,
@@ -928,6 +995,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Army Breaker",
       "familyKey": "Army Breaker",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -969,7 +1037,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-19"
+      "anchorDate": "2026-11-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-015",
@@ -994,6 +1064,8 @@
         "https://mundaneresearcher67.itch.io/frostworks"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Freeze flowing water into stepping stones; fluid simulation requested for all water; 20-level campaign.",
       "genreDerived": true,
@@ -1001,6 +1073,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Frostworks",
       "familyKey": "Frostworks",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -1025,7 +1098,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-016",
@@ -1050,6 +1125,8 @@
         "https://mundaneresearcher67.itch.io/lily-hop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Sinking lily-pad puzzles; catch flies and find your way home (from the itch tagline only).",
       "genreDerived": true,
@@ -1057,6 +1134,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Lily Hop",
       "familyKey": "Lily Hop",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -1081,7 +1159,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-017",
@@ -1106,6 +1186,8 @@
         "https://mundaneresearcher67.itch.io/cargo-tetris-3d"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle / packing",
       "mechanic": "3D rebuild of Suitcase Close V2 with a cargo-container / truck theme. Hard, soft and fragile box rules; drop from the top (aim, then drop; pieces do not fall on their own). Delivery stops and a balance bar. Only a box with nothing on top can be taken out to the shelf. Balance later set to start at level 11 with its own tutorial; tap-to-turn and double-tap-to-tip added.",
       "genreDerived": true,
@@ -1113,6 +1195,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Cargo Tetris 3D",
       "familyKey": "Cargo Tetris 3D",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -1137,7 +1220,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-018",
@@ -1160,6 +1245,8 @@
       "notes": "Researcher 16 Nov 2026 asked Brainstormer to create files for Bloom Guard as a new Voodoo phase-1 game and deliver them in Brainstormer's own chat. EDITH later noted Brainstormer ran past its Bloom Guard estimate. Listed in Brainstormer's earlier design packages, but not in Developer · Voodoo Dev's list of earlier builds. No mundaneresearcher67 itch page found on 6 Dec 2026 (bloom-guard returned 404). Closest status is Concept approved (files requested / packaged; playable prototype not confirmed). Not on the user's official status list of 6 Dec 2026 PKT (Source B). Previous status from the 6 Dec 2026 tracker inventory (Source A) is kept. Needs an official status from Zaigham if it should be on that list.\nStatus remapped from Concept approved to Green Lit on 2026-12-06 PKT (user: status list reduced to 10 values).",
       "primaryUrls": [],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Packing",
       "genreDerived": true,
@@ -1167,6 +1254,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Bloom Guard",
       "familyKey": "Bloom Guard",
       "stageDate": "2026-11-17",
       "stageReason": "files requested urgently from Brainstormer",
@@ -1178,7 +1266,9 @@
       "daysInStatus": 21,
       "statusSince": "2026-11-17",
       "hasRealDate": true,
-      "anchorDate": "2026-11-17"
+      "anchorDate": "2026-11-17",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-019",
@@ -1201,6 +1291,8 @@
       "notes": "Researcher 2 Dec 2026: mockups of six concepts from an Instagram post, in order: Orbit Escape, Orbit Order, Star Trail, Kaleido Fit, Clockwork Lock, and the post as-is. Generated images, not real gameplay. Orbit Escape was called visually strongest. No build found. Not on the user's official status list of 6 Dec 2026 PKT (Source B). Previous status from the 6 Dec 2026 tracker inventory (Source A) is kept. Needs an official status from Zaigham if it should be on that list.\nStatus remapped from Idea to New Proposal on 2026-12-06 PKT (user: status list reduced to 10 values).",
       "primaryUrls": [],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle (concept)",
       "mechanic": "",
       "genreDerived": true,
@@ -1208,6 +1300,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Orbit Escape",
       "familyKey": "Orbit Escape",
       "stageDate": "2026-12-02",
       "stageReason": "",
@@ -1219,7 +1312,9 @@
       "daysInStatus": 6,
       "statusSince": "2026-12-02",
       "hasRealDate": true,
-      "anchorDate": "2026-12-02"
+      "anchorDate": "2026-12-02",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-020",
@@ -1242,6 +1337,8 @@
       "notes": "Named in the 2 Dec 2026 six-concept mockup set (Researcher · Voodoo RnD). No mechanic write-up preserved in the history summary. Not on the user's official status list of 6 Dec 2026 PKT (Source B). Previous status from the 6 Dec 2026 tracker inventory (Source A) is kept. Needs an official status from Zaigham if it should be on that list.\nStatus remapped from Idea to New Proposal on 2026-12-06 PKT (user: status list reduced to 10 values).",
       "primaryUrls": [],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle (concept)",
       "mechanic": "",
       "genreDerived": true,
@@ -1249,6 +1346,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Orbit Order",
       "familyKey": "Orbit Order",
       "stageDate": "2026-12-02",
       "stageReason": "",
@@ -1260,7 +1358,9 @@
       "daysInStatus": 6,
       "statusSince": "2026-12-02",
       "hasRealDate": true,
-      "anchorDate": "2026-12-02"
+      "anchorDate": "2026-12-02",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-021",
@@ -1283,6 +1383,8 @@
       "notes": "Named in the 2 Dec 2026 six-concept mockup set (Researcher · Voodoo RnD). No mechanic write-up preserved in the history summary. Not on the user's official status list of 6 Dec 2026 PKT (Source B). Previous status from the 6 Dec 2026 tracker inventory (Source A) is kept. Needs an official status from Zaigham if it should be on that list.\nStatus remapped from Idea to New Proposal on 2026-12-06 PKT (user: status list reduced to 10 values).",
       "primaryUrls": [],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle (concept)",
       "mechanic": "",
       "genreDerived": true,
@@ -1290,6 +1392,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Star Trail",
       "familyKey": "Star Trail",
       "stageDate": "2026-12-02",
       "stageReason": "",
@@ -1301,7 +1404,9 @@
       "daysInStatus": 6,
       "statusSince": "2026-12-02",
       "hasRealDate": true,
-      "anchorDate": "2026-12-02"
+      "anchorDate": "2026-12-02",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-022",
@@ -1324,6 +1429,8 @@
       "notes": "Named in the 2 Dec 2026 six-concept mockup set (Researcher · Voodoo RnD). No mechanic write-up preserved in the history summary. Not on the user's official status list of 6 Dec 2026 PKT (Source B). Previous status from the 6 Dec 2026 tracker inventory (Source A) is kept. Needs an official status from Zaigham if it should be on that list.\nStatus remapped from Idea to New Proposal on 2026-12-06 PKT (user: status list reduced to 10 values).",
       "primaryUrls": [],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle (concept)",
       "mechanic": "",
       "genreDerived": true,
@@ -1331,6 +1438,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Kaleido Fit",
       "familyKey": "Kaleido Fit",
       "stageDate": "2026-12-02",
       "stageReason": "",
@@ -1342,7 +1450,9 @@
       "daysInStatus": 6,
       "statusSince": "2026-12-02",
       "hasRealDate": true,
-      "anchorDate": "2026-12-02"
+      "anchorDate": "2026-12-02",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-023",
@@ -1365,6 +1475,8 @@
       "notes": "Named in the 2 Dec 2026 six-concept mockup set (Researcher · Voodoo RnD). No mechanic write-up preserved in the history summary. The sixth item in that set was 'the post as-is' (not a separate named game), so it is not given its own row. Not on the user's official status list of 6 Dec 2026 PKT (Source B). Previous status from the 6 Dec 2026 tracker inventory (Source A) is kept. Needs an official status from Zaigham if it should be on that list.\nStatus remapped from Idea to New Proposal on 2026-12-06 PKT (user: status list reduced to 10 values).",
       "primaryUrls": [],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle (concept)",
       "mechanic": "",
       "genreDerived": true,
@@ -1372,6 +1484,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Clockwork Lock",
       "familyKey": "Clockwork Lock",
       "stageDate": "2026-12-02",
       "stageReason": "",
@@ -1383,7 +1496,9 @@
       "daysInStatus": 6,
       "statusSince": "2026-12-02",
       "hasRealDate": true,
-      "anchorDate": "2026-12-02"
+      "anchorDate": "2026-12-02",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-024",
@@ -1408,6 +1523,8 @@
         "https://osama-ts.itch.io/domino-gap"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -1415,6 +1532,7 @@
       "madeBy": [
         "Osama"
       ],
+      "nameFamilyKey": "Domino Gap",
       "familyKey": "Domino Gap",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -1452,7 +1570,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-22"
+      "anchorDate": "2026-10-22",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-025",
@@ -1477,6 +1597,8 @@
         "https://tecsharjeel.itch.io/shadow-fit"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -1484,6 +1606,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Shadow Fit",
       "familyKey": "Shadow Fit",
       "stageDate": "2026-10-18",
       "stageReason": "sent to Tester with the first office-game batch",
@@ -1508,7 +1631,9 @@
       "daysInStatus": 51,
       "statusSince": "2026-10-18",
       "hasRealDate": true,
-      "anchorDate": "2026-10-18"
+      "anchorDate": "2026-10-18",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-026",
@@ -1533,6 +1658,8 @@
         "https://saad-ts.itch.io/crowd-fold"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -1540,6 +1667,7 @@
       "madeBy": [
         "Saad Aamir"
       ],
+      "nameFamilyKey": "Crowd Fold",
       "familyKey": "Crowd Fold",
       "stageDate": "2026-10-18",
       "stageReason": "sent to Tester with the first office-game batch",
@@ -1564,7 +1692,9 @@
       "daysInStatus": 51,
       "statusSince": "2026-10-18",
       "hasRealDate": true,
-      "anchorDate": "2026-10-18"
+      "anchorDate": "2026-10-18",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-027",
@@ -1589,6 +1719,8 @@
         "https://ahmed-ts.itch.io/shadow"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -1596,6 +1728,7 @@
       "madeBy": [
         "Ahmed"
       ],
+      "nameFamilyKey": "Shadow Fit 3D",
       "familyKey": "Shadow Fit 3D",
       "stageDate": "2026-10-18",
       "stageReason": "sent to Tester with the first office-game batch",
@@ -1620,7 +1753,9 @@
       "daysInStatus": 51,
       "statusSince": "2026-10-18",
       "hasRealDate": true,
-      "anchorDate": "2026-10-18"
+      "anchorDate": "2026-10-18",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-028",
@@ -1645,6 +1780,8 @@
         "https://tecsharjeel.itch.io/perspective-puzzle"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -1652,6 +1789,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Perspective Puzzle",
       "familyKey": "Perspective Puzzle",
       "stageDate": "2026-10-18",
       "stageReason": "sent to Tester with the first office-game batch",
@@ -1676,7 +1814,9 @@
       "daysInStatus": 51,
       "statusSince": "2026-10-18",
       "hasRealDate": true,
-      "anchorDate": "2026-10-18"
+      "anchorDate": "2026-10-18",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-029",
@@ -1701,6 +1841,8 @@
         "https://ahmad-mujahid-hussain.itch.io/pufflink"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -1708,6 +1850,7 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
+      "nameFamilyKey": "Pufflink",
       "familyKey": "Pufflink",
       "stageDate": "2026-10-19",
       "stageReason": "sent to Tester as a new game",
@@ -1732,7 +1875,9 @@
       "daysInStatus": 50,
       "statusSince": "2026-10-19",
       "hasRealDate": true,
-      "anchorDate": "2026-10-19"
+      "anchorDate": "2026-10-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-030",
@@ -1757,6 +1902,8 @@
         "https://hafiz-airash.itch.io/baloongarden"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Hold-to-interact balloons that are large and fill the screen (from Tester's early read).",
       "genreDerived": true,
@@ -1764,6 +1911,7 @@
       "madeBy": [
         "Hafiz Airash"
       ],
+      "nameFamilyKey": "Balloon Garden",
       "familyKey": "Balloon Garden",
       "stageDate": "2026-10-19",
       "stageReason": "sent to Tester as a new game",
@@ -1788,7 +1936,9 @@
       "daysInStatus": 50,
       "statusSince": "2026-10-19",
       "hasRealDate": true,
-      "anchorDate": "2026-10-19"
+      "anchorDate": "2026-10-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-031",
@@ -1813,6 +1963,8 @@
         "https://003zeus.itch.io/cogtune"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -1820,6 +1972,7 @@
       "madeBy": [
         "Sheryar Javed"
       ],
+      "nameFamilyKey": "Cogtune",
       "familyKey": "Cogtune",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -1851,7 +2004,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-19"
+      "anchorDate": "2026-10-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-032",
@@ -1876,6 +2031,8 @@
         "https://003zeus.itch.io/kibimon"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -1883,6 +2040,7 @@
       "madeBy": [
         "Sheryar Javed"
       ],
+      "nameFamilyKey": "Kibimon",
       "familyKey": "Kibimon",
       "stageDate": "2026-10-20",
       "stageReason": "sent to Tester; added to the live playtest report",
@@ -1914,7 +2072,9 @@
       "daysInStatus": 49,
       "statusSince": "2026-10-20",
       "hasRealDate": true,
-      "anchorDate": "2026-10-20"
+      "anchorDate": "2026-10-20",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-033",
@@ -1939,6 +2099,8 @@
         "https://abdussami15.itch.io/busted"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -1946,6 +2108,7 @@
       "madeBy": [
         "Abdus Sami"
       ],
+      "nameFamilyKey": "Busted",
       "familyKey": "Busted",
       "stageDate": "2026-10-23",
       "stageReason": "sent to Tester as a new game",
@@ -1970,7 +2133,9 @@
       "daysInStatus": 46,
       "statusSince": "2026-10-23",
       "hasRealDate": true,
-      "anchorDate": "2026-10-23"
+      "anchorDate": "2026-10-23",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-034",
@@ -1995,6 +2160,8 @@
         "https://abdussami15.itch.io/table-trouble"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2002,6 +2169,7 @@
       "madeBy": [
         "Abdus Sami"
       ],
+      "nameFamilyKey": "Table Trouble",
       "familyKey": "Table Trouble",
       "stageDate": "2026-10-23",
       "stageReason": "sent to Tester as a new game",
@@ -2026,7 +2194,9 @@
       "daysInStatus": 46,
       "statusSince": "2026-10-23",
       "hasRealDate": true,
-      "anchorDate": "2026-10-23"
+      "anchorDate": "2026-10-23",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-035",
@@ -2051,6 +2221,8 @@
         "https://fahadshahbaz.itch.io/loop-cat"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2058,6 +2230,7 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
+      "nameFamilyKey": "Loop Cat",
       "familyKey": "Loop Cat",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2089,7 +2262,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-22"
+      "anchorDate": "2026-10-22",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-036",
@@ -2114,6 +2289,8 @@
         "https://ahmad-mujahid-hussain.itch.io/vibe-drop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Physics / hybrid-casual",
       "mechanic": "Blowing balls with a blower; colour play with physics (Tester first failed it because it felt like skill play; Voodoo still liked the feel at one point, then later rejected the concept).",
       "genreDerived": true,
@@ -2121,6 +2298,7 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
+      "nameFamilyKey": "Vibe Drop",
       "familyKey": "Vibe Drop",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2145,7 +2323,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-037",
@@ -2170,6 +2350,8 @@
         "https://mmustafatecshieldio.itch.io/balloon-pop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Physics / casual",
       "mechanic": "Pool-table-style play with a cue ball (from the 2 Nov 2026 paste).",
       "genreDerived": true,
@@ -2177,6 +2359,7 @@
       "madeBy": [
         "Hassaan Mustafa"
       ],
+      "nameFamilyKey": "Balloon Pop",
       "familyKey": "Balloon Pop",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2208,7 +2391,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-16"
+      "anchorDate": "2026-10-16",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-038",
@@ -2236,6 +2421,8 @@
         "https://razzaq94.itch.io/splashchain",
         "https://claude.ai/artifact/VPkF3Ww6u9QjfcA4iqXE62"
       ],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Packing",
       "genreDerived": true,
@@ -2243,6 +2430,7 @@
       "madeBy": [
         "Nouman Amjad"
       ],
+      "nameFamilyKey": "Splash Chain",
       "familyKey": "Splash Chain",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2295,7 +2483,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-13"
+      "anchorDate": "2026-10-13",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-039",
@@ -2320,6 +2510,8 @@
         "https://raheelts.itch.io/paint-spill"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Spill / colours filling the nearest cell in order; different colours can block each other (from Developer 18 Oct 2026 tutorial notes on a spill game being built to present to Voodoo — likely this title, not independently labelled in that one line).",
       "genreDerived": true,
@@ -2327,6 +2519,7 @@
       "madeBy": [
         "Raheel Javed"
       ],
+      "nameFamilyKey": "Paint Spill",
       "familyKey": "Paint Spill",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2358,7 +2551,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-13"
+      "anchorDate": "2026-10-13",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-040",
@@ -2383,6 +2578,8 @@
         "https://raheelts.itch.io/tuft-it"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2390,6 +2587,7 @@
       "madeBy": [
         "Raheel Javed"
       ],
+      "nameFamilyKey": "Tuft It",
       "familyKey": "Tuft It",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2421,7 +2619,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-13"
+      "anchorDate": "2026-10-13",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-041",
@@ -2446,6 +2646,8 @@
         "https://raheelts.itch.io/stitch-story"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2453,6 +2655,7 @@
       "madeBy": [
         "Raheel Javed"
       ],
+      "nameFamilyKey": "Stitch Story",
       "familyKey": "Stitch Story",
       "stageDate": "2026-10-19",
       "stageReason": "",
@@ -2477,7 +2680,9 @@
       "daysInStatus": 50,
       "statusSince": "2026-10-19",
       "hasRealDate": true,
-      "anchorDate": "2026-10-19"
+      "anchorDate": "2026-10-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-042",
@@ -2502,6 +2707,8 @@
         "https://ahmad-mujahid-hussain.itch.io/rinse-lab"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -2509,6 +2716,7 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
+      "nameFamilyKey": "Rinse Lab",
       "familyKey": "Rinse Lab",
       "stageDate": null,
       "stageReason": "",
@@ -2533,7 +2741,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-043",
@@ -2558,6 +2768,8 @@
         "https://ahmad-mujahid-hussain.itch.io/cannon-car-paint"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -2565,6 +2777,7 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
+      "nameFamilyKey": "Cannon Car Paint",
       "familyKey": "Cannon Car Paint",
       "stageDate": null,
       "stageReason": "",
@@ -2596,7 +2809,9 @@
       "daysInStatus": null,
       "statusSince": null,
       "hasRealDate": true,
-      "anchorDate": "2026-10-15"
+      "anchorDate": "2026-10-15",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-044",
@@ -2621,6 +2836,8 @@
         "https://ammarts.itch.io/sweet-rescue"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2628,6 +2845,7 @@
       "madeBy": [
         "Ammar Ali"
       ],
+      "nameFamilyKey": "Sweet Rescue",
       "familyKey": "Sweet Rescue",
       "stageDate": "2026-11-04",
       "stageReason": "",
@@ -2652,7 +2870,9 @@
       "daysInStatus": 34,
       "statusSince": "2026-11-04",
       "hasRealDate": true,
-      "anchorDate": "2026-11-04"
+      "anchorDate": "2026-11-04",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-045",
@@ -2677,6 +2897,8 @@
         "https://salman-javaid15.itch.io/flipside"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2684,6 +2906,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "FlipSide",
       "familyKey": "FlipSide",
       "stageDate": "2026-11-18",
       "stageReason": "",
@@ -2708,7 +2931,9 @@
       "daysInStatus": 20,
       "statusSince": "2026-11-18",
       "hasRealDate": true,
-      "anchorDate": "2026-11-18"
+      "anchorDate": "2026-11-18",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-046",
@@ -2733,6 +2958,8 @@
         "https://fahadshahbaz.itch.io/timber-spillway"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2740,6 +2967,7 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
+      "nameFamilyKey": "Timber Spillway",
       "familyKey": "Timber Spillway",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2771,7 +2999,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-17"
+      "anchorDate": "2026-11-17",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-047",
@@ -2796,6 +3026,8 @@
         "https://tecsharjeel.itch.io/raft-up"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2803,6 +3035,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Raft Up",
       "familyKey": "Raft Up",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2827,7 +3060,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-048",
@@ -2852,6 +3087,8 @@
         "https://003zeus.itch.io/slice-settle"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2859,6 +3096,7 @@
       "madeBy": [
         "Sheryar Javed"
       ],
+      "nameFamilyKey": "Slice & Settle",
       "familyKey": "Slice & Settle",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2896,7 +3134,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-18"
+      "anchorDate": "2026-11-18",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-049",
@@ -2924,6 +3164,8 @@
         "https://ahmed-ts.itch.io/escape",
         "https://ahmed-ts.itch.io/chamaleon-escape"
       ],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -2931,6 +3173,7 @@
       "madeBy": [
         "Ahmed"
       ],
+      "nameFamilyKey": "Chameleon Escape",
       "familyKey": "Chameleon Escape",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -2988,7 +3231,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-15"
+      "anchorDate": "2026-10-15",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-050",
@@ -3017,6 +3262,8 @@
         "https://drive.google.com/file/d/1tP3ZF0j-NJ5J6_vrMXQmJoDqswfADRkb/view?usp=sharing",
         "https://drive.google.com/file/d/1hcIznZKfS5W3o8kR7UgPt8wdvqKpHdzk/view?usp=sharing"
       ],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -3024,6 +3271,7 @@
       "madeBy": [
         "Zaigham"
       ],
+      "nameFamilyKey": "Cookie Shift V5 (APK)",
       "familyKey": "Cookie Shift V5 (APK)",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3086,7 +3334,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-051",
@@ -3111,6 +3361,8 @@
         "https://hafiz-airash.itch.io/petalturnv2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3118,6 +3370,7 @@
       "madeBy": [
         "Hafiz Airash"
       ],
+      "nameFamilyKey": "Petal Turn",
       "familyKey": "Petal Turn",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3149,7 +3402,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 2,
+      "versionLabel": "V2"
     },
     {
       "id": "VD-052",
@@ -3174,6 +3429,8 @@
         "https://fahadshahbaz.itch.io/siren-rush"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3181,6 +3438,7 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
+      "nameFamilyKey": "Siren Rush",
       "familyKey": "Siren Rush",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3212,7 +3470,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-053",
@@ -3237,6 +3497,8 @@
         "https://hafiz-airash.itch.io/pop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3244,6 +3506,7 @@
       "madeBy": [
         "Hafiz Airash"
       ],
+      "nameFamilyKey": "Popfinity",
       "familyKey": "Popfinity",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3275,7 +3538,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-054",
@@ -3300,6 +3565,8 @@
         "https://mohammadsalman.itch.io/snacky-zoov2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3307,6 +3574,7 @@
       "madeBy": [
         "Muhammad Salman"
       ],
+      "nameFamilyKey": "Snacky Zoo",
       "familyKey": "Snacky Zoo",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3338,7 +3606,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 2,
+      "versionLabel": "V2"
     },
     {
       "id": "VD-055",
@@ -3363,6 +3633,8 @@
         "https://techaris.itch.io/hop-pop-2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Hop / movement",
       "genreDerived": true,
@@ -3370,6 +3642,7 @@
       "madeBy": [
         "Haris Warraich"
       ],
+      "nameFamilyKey": "Hop Hop",
       "familyKey": "Hop Hop",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3407,7 +3680,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-30"
+      "anchorDate": "2026-11-30",
+      "versionDepth": 2,
+      "versionLabel": "V2"
     },
     {
       "id": "VD-056",
@@ -3432,6 +3707,8 @@
         "https://hafiz-airash.itch.io/pictureturnpuzzle"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -3439,6 +3716,7 @@
       "madeBy": [
         "Hafiz Airash"
       ],
+      "nameFamilyKey": "Picture Turn Puzzle",
       "familyKey": "Picture Turn Puzzle",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3470,7 +3748,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-19"
+      "anchorDate": "2026-11-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-057",
@@ -3495,6 +3775,8 @@
         "https://ammarts.itch.io/hex-exit-color-jam"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3502,6 +3784,7 @@
       "madeBy": [
         "Ammar Ali"
       ],
+      "nameFamilyKey": "Hex Exit",
       "familyKey": "Hex Exit",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3539,7 +3822,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-18"
+      "anchorDate": "2026-11-18",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-058",
@@ -3564,6 +3849,8 @@
         "https://salman-javaid15.itch.io/cookie-shifter3"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -3571,6 +3858,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Cookie Shift V3 (Salman itch)",
       "familyKey": "Cookie Shift V3 (Salman itch)",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3602,7 +3890,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-26"
+      "anchorDate": "2026-11-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-059",
@@ -3627,6 +3917,8 @@
         "https://salman-javaid15.itch.io/cookie-shifterv4"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -3634,6 +3926,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Cookie Shift",
       "familyKey": "Cookie Shift",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3671,7 +3964,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-26"
+      "anchorDate": "2026-11-26",
+      "versionDepth": 2,
+      "versionLabel": "V2"
     },
     {
       "id": "VD-060",
@@ -3696,6 +3991,8 @@
         "https://003zeus.itch.io/sumtrail"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3703,6 +4000,7 @@
       "madeBy": [
         "Sheryar Javed"
       ],
+      "nameFamilyKey": "Sum Trail",
       "familyKey": "Sum Trail",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3734,7 +4032,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-061",
@@ -3759,6 +4059,8 @@
         "https://mohsin-zulfiqar.itch.io/chain-pop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3766,6 +4068,7 @@
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
+      "nameFamilyKey": "Sum Snap",
       "familyKey": "Sum Snap",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3797,7 +4100,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-062",
@@ -3822,6 +4127,8 @@
         "https://mohsin-zulfiqar.itch.io/ha"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3829,6 +4136,7 @@
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
+      "nameFamilyKey": "Hachling Eggs",
       "familyKey": "Hachling Eggs",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3853,7 +4161,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-063",
@@ -3878,6 +4188,8 @@
         "https://abdul-whab.itch.io/tangled-lights"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3885,6 +4197,7 @@
       "madeBy": [
         "Abdul Wahab"
       ],
+      "nameFamilyKey": "Tangled Lights",
       "familyKey": "Tangled Lights",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3916,7 +4229,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-10-15"
+      "anchorDate": "2026-10-15",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-064",
@@ -3941,6 +4256,8 @@
         "https://salman-javaid15.itch.io/sugar-drop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -3948,6 +4265,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Sugar Drop",
       "familyKey": "Sugar Drop",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -3972,7 +4290,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-065",
@@ -3997,6 +4317,8 @@
         "https://salman-javaid15.itch.io/gummy-trail"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4004,6 +4326,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Gummy Trail",
       "familyKey": "Gummy Trail",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4028,7 +4351,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-066",
@@ -4053,6 +4378,8 @@
         "https://hafiz-airash.itch.io/stack-down"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4060,6 +4387,7 @@
       "madeBy": [
         "Hafiz Airash"
       ],
+      "nameFamilyKey": "Stack Down",
       "familyKey": "Stack Down",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4084,7 +4412,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-067",
@@ -4109,6 +4439,8 @@
         "https://mohsin-zulfiqar.itch.io/puzzle-fit"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4116,6 +4448,7 @@
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
+      "nameFamilyKey": "Puzzle Fit",
       "familyKey": "Puzzle Fit",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4147,7 +4480,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-068",
@@ -4172,6 +4507,8 @@
         "https://003zeus.itch.io/bead-break"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4179,6 +4516,7 @@
       "madeBy": [
         "Sheryar Javed"
       ],
+      "nameFamilyKey": "Bead Break",
       "familyKey": "Bead Break",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4203,7 +4541,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-069",
@@ -4228,6 +4568,8 @@
         "https://drive.google.com/drive/folders/1-odoLprGUr8Y9NwFgKgYcBWKdxxQHu4i"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -4235,6 +4577,7 @@
       "madeBy": [
         "Unknown"
       ],
+      "nameFamilyKey": "Cookie Shift Classic",
       "familyKey": "Cookie Shift Classic",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4260,7 +4603,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-070",
@@ -4285,6 +4630,8 @@
         "https://drive.google.com/drive/folders/19Wh0tKKEPNibXVexacW4v5pspVUb2VQ9"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -4292,6 +4639,7 @@
       "madeBy": [
         "Unknown"
       ],
+      "nameFamilyKey": "Cookie Shift Saturated",
       "familyKey": "Cookie Shift Saturated",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4317,7 +4665,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-071",
@@ -4342,6 +4692,8 @@
         "https://drive.google.com/drive/folders/1MxKqvI02pTjCD0ePxCxuU8QjdaonsCXA?usp=sharing"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -4349,6 +4701,7 @@
       "madeBy": [
         "Unknown"
       ],
+      "nameFamilyKey": "Cookie Shift Super",
       "familyKey": "Cookie Shift Super",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4374,7 +4727,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-12-06"
+      "anchorDate": "2026-12-06",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-072",
@@ -4401,6 +4756,8 @@
       "otherUrls": [
         "https://techaris.itch.io/hop-pop"
       ],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "Hop / movement",
       "genreDerived": false,
@@ -4408,6 +4765,7 @@
       "madeBy": [
         "Haris Warraich"
       ],
+      "nameFamilyKey": "Hop Hop",
       "familyKey": "Hop Hop",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4455,7 +4813,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-20"
+      "anchorDate": "2026-11-20",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-073",
@@ -4480,6 +4840,8 @@
         "https://hafiz-airash.itch.io/patel-turn"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -4487,6 +4849,7 @@
       "madeBy": [
         "Hafiz Airash"
       ],
+      "nameFamilyKey": "Petal Turn",
       "familyKey": "Petal Turn",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4518,7 +4881,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-26"
+      "anchorDate": "2026-11-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-074",
@@ -4543,6 +4908,8 @@
         "https://mohammadsalman.itch.io/snacky-zoo"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4550,6 +4917,7 @@
       "madeBy": [
         "Muhammad Salman"
       ],
+      "nameFamilyKey": "Snacky Zoo",
       "familyKey": "Snacky Zoo",
       "stageDate": "2026-12-06",
       "stageReason": "",
@@ -4581,7 +4949,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
-      "anchorDate": "2026-11-26"
+      "anchorDate": "2026-11-26",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-075",
@@ -4606,6 +4976,8 @@
         "https://tecsharjeel.itch.io/magnet-lab"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4613,6 +4985,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Magnet Lab",
       "familyKey": "Magnet Lab",
       "stageDate": "2026-10-13",
       "stageReason": "",
@@ -4644,7 +5017,9 @@
       "daysInStatus": 56,
       "statusSince": "2026-10-13",
       "hasRealDate": true,
-      "anchorDate": "2026-10-13"
+      "anchorDate": "2026-10-13",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-076",
@@ -4669,6 +5044,8 @@
         "https://abdul-whab.itch.io/starsling"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4676,6 +5053,7 @@
       "madeBy": [
         "Abdul Wahab"
       ],
+      "nameFamilyKey": "Starsling",
       "familyKey": "Starsling",
       "stageDate": "2026-10-13",
       "stageReason": "",
@@ -4707,7 +5085,9 @@
       "daysInStatus": 56,
       "statusSince": "2026-10-13",
       "hasRealDate": true,
-      "anchorDate": "2026-10-13"
+      "anchorDate": "2026-10-13",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-077",
@@ -4732,6 +5112,8 @@
         "https://salman-javaid15.itch.io/morph-fit"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4739,6 +5121,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Morph and Fit",
       "familyKey": "Morph and Fit",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -4770,7 +5153,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-078",
@@ -4795,6 +5180,8 @@
         "https://salman-javaid15.itch.io/pocket-bloom2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4802,6 +5189,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Pocket Bloom2",
       "familyKey": "Pocket Bloom2",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -4833,7 +5221,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-079",
@@ -4858,6 +5248,8 @@
         "https://salman-javaid15.itch.io/pocket-bloom"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4865,6 +5257,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Pocket Bloom",
       "familyKey": "Pocket Bloom",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -4896,7 +5289,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-080",
@@ -4921,6 +5316,8 @@
         "https://salman-javaid15.itch.io/frost-and-fold"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4928,6 +5325,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Frost and Fold",
       "familyKey": "Frost and Fold",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -4959,7 +5357,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-081",
@@ -4984,6 +5384,8 @@
         "https://salman-javaid15.itch.io/thread-shadow"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -4991,6 +5393,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "THREAD & SHADOW",
       "familyKey": "THREAD & SHADOW",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -5022,7 +5425,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-082",
@@ -5047,6 +5452,8 @@
         "https://salman-javaid15.itch.io/shadow-shift-2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -5054,6 +5461,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Shadow Shift 2",
       "familyKey": "Shadow Shift 2",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -5085,7 +5493,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-083",
@@ -5110,6 +5520,8 @@
         "https://salman-javaid15.itch.io/shadow-shift"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -5117,6 +5529,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Shadow Shift",
       "familyKey": "Shadow Shift",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -5148,7 +5561,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-084",
@@ -5173,6 +5588,8 @@
         "https://salman-javaid15.itch.io/shapes"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5180,6 +5597,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Shapes",
       "familyKey": "Shapes",
       "stageDate": "2026-10-14",
       "stageReason": "",
@@ -5211,7 +5629,9 @@
       "daysInStatus": 55,
       "statusSince": "2026-10-14",
       "hasRealDate": true,
-      "anchorDate": "2026-10-14"
+      "anchorDate": "2026-10-14",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-085",
@@ -5236,6 +5656,8 @@
         "https://003zeus.itch.io/escapement"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5243,6 +5665,7 @@
       "madeBy": [
         "Sheryar Javed"
       ],
+      "nameFamilyKey": "ESCAPEMENT",
       "familyKey": "ESCAPEMENT",
       "stageDate": "2026-10-15",
       "stageReason": "",
@@ -5274,7 +5697,9 @@
       "daysInStatus": 54,
       "statusSince": "2026-10-15",
       "hasRealDate": true,
-      "anchorDate": "2026-10-15"
+      "anchorDate": "2026-10-15",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-086",
@@ -5299,6 +5724,8 @@
         "https://salman-javaid15.itch.io/ripple-f"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5306,6 +5733,7 @@
       "madeBy": [
         "Suleman Javaid"
       ],
+      "nameFamilyKey": "Ripple Rush",
       "familyKey": "Ripple Rush",
       "stageDate": "2026-10-15",
       "stageReason": "",
@@ -5337,7 +5765,9 @@
       "daysInStatus": 54,
       "statusSince": "2026-10-15",
       "hasRealDate": true,
-      "anchorDate": "2026-10-15"
+      "anchorDate": "2026-10-15",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-087",
@@ -5362,6 +5792,8 @@
         "https://tecsharjeel.itch.io/atomix"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5369,6 +5801,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Atomix",
       "familyKey": "Atomix",
       "stageDate": "2026-10-15",
       "stageReason": "",
@@ -5400,7 +5833,9 @@
       "daysInStatus": 54,
       "statusSince": "2026-10-15",
       "hasRealDate": true,
-      "anchorDate": "2026-10-15"
+      "anchorDate": "2026-10-15",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-088",
@@ -5425,6 +5860,8 @@
         "https://tecsharjeel.itch.io/jelly-bounce-bite"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5432,6 +5869,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Jelly bounce bite",
       "familyKey": "Jelly bounce bite",
       "stageDate": "2026-10-15",
       "stageReason": "",
@@ -5463,7 +5901,9 @@
       "daysInStatus": 54,
       "statusSince": "2026-10-15",
       "hasRealDate": true,
-      "anchorDate": "2026-10-15"
+      "anchorDate": "2026-10-15",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-089",
@@ -5488,6 +5928,8 @@
         "https://abdussami15.itch.io/glassloop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5495,6 +5937,7 @@
       "madeBy": [
         "Abdus Sami"
       ],
+      "nameFamilyKey": "Glass Loop",
       "familyKey": "Glass Loop",
       "stageDate": "2026-10-16",
       "stageReason": "",
@@ -5526,7 +5969,9 @@
       "daysInStatus": 53,
       "statusSince": "2026-10-16",
       "hasRealDate": true,
-      "anchorDate": "2026-10-16"
+      "anchorDate": "2026-10-16",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-090",
@@ -5551,6 +5996,8 @@
         "https://noumantec.itch.io/splashchainaqua"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5558,6 +6005,7 @@
       "madeBy": [
         "Nouman Amjad"
       ],
+      "nameFamilyKey": "Splash Chain Aqua",
       "familyKey": "Splash Chain Aqua",
       "stageDate": "2026-11-04",
       "stageReason": "",
@@ -5589,7 +6037,9 @@
       "daysInStatus": 34,
       "statusSince": "2026-11-04",
       "hasRealDate": true,
-      "anchorDate": "2026-11-04"
+      "anchorDate": "2026-11-04",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-091",
@@ -5614,6 +6064,8 @@
         "https://osama-ts.itch.io/domino-gap-v2"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5621,6 +6073,7 @@
       "madeBy": [
         "Osama"
       ],
+      "nameFamilyKey": "Domino Gap",
       "familyKey": "Domino Gap",
       "stageDate": "2026-11-19",
       "stageReason": "",
@@ -5652,7 +6105,9 @@
       "daysInStatus": 19,
       "statusSince": "2026-11-19",
       "hasRealDate": true,
-      "anchorDate": "2026-11-19"
+      "anchorDate": "2026-11-19",
+      "versionDepth": 2,
+      "versionLabel": "V2"
     },
     {
       "id": "VD-092",
@@ -5677,6 +6132,8 @@
         "https://techaris.itch.io/suitcase-story"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Packing",
       "genreDerived": true,
@@ -5684,6 +6141,7 @@
       "madeBy": [
         "Haris Warraich"
       ],
+      "nameFamilyKey": "Suitcase Story",
       "familyKey": "Suitcase Story",
       "stageDate": "2026-11-19",
       "stageReason": "",
@@ -5715,7 +6173,9 @@
       "daysInStatus": 19,
       "statusSince": "2026-11-19",
       "hasRealDate": true,
-      "anchorDate": "2026-11-19"
+      "anchorDate": "2026-11-19",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-093",
@@ -5740,6 +6200,8 @@
         "https://fahadshahbaz.itch.io/switchback-post"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5747,6 +6209,7 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
+      "nameFamilyKey": "Switchback Post",
       "familyKey": "Switchback Post",
       "stageDate": "2026-11-25",
       "stageReason": "",
@@ -5778,7 +6241,9 @@
       "daysInStatus": 13,
       "statusSince": "2026-11-25",
       "hasRealDate": true,
-      "anchorDate": "2026-11-25"
+      "anchorDate": "2026-11-25",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-094",
@@ -5803,6 +6268,8 @@
         "https://fahadshahbaz.itch.io/slide-fit"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5810,6 +6277,7 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
+      "nameFamilyKey": "Slide Fit",
       "familyKey": "Slide Fit",
       "stageDate": "2026-12-03",
       "stageReason": "",
@@ -5841,7 +6309,9 @@
       "daysInStatus": 5,
       "statusSince": "2026-12-03",
       "hasRealDate": true,
-      "anchorDate": "2026-12-03"
+      "anchorDate": "2026-12-03",
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-095",
@@ -5866,6 +6336,8 @@
         "https://noumantec.itch.io/fuse-fiesta"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5873,6 +6345,7 @@
       "madeBy": [
         "Nouman Amjad"
       ],
+      "nameFamilyKey": "Fuse Fiesta",
       "familyKey": "Fuse Fiesta",
       "stageDate": null,
       "stageReason": "",
@@ -5897,7 +6370,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-096",
@@ -5922,6 +6397,8 @@
         "https://ahtasham.itch.io/tinytrafficcontroller"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -5929,6 +6406,7 @@
       "madeBy": [
         "Ahtasham Abid"
       ],
+      "nameFamilyKey": "TinyTrafficController",
       "familyKey": "TinyTrafficController",
       "stageDate": null,
       "stageReason": "",
@@ -5953,7 +6431,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-097",
@@ -5978,6 +6458,8 @@
         "https://hafiz-airash.itch.io/magnet-shape-puzzle"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual puzzle",
       "mechanic": "",
       "genreDerived": true,
@@ -5985,6 +6467,7 @@
       "madeBy": [
         "Hafiz Airash"
       ],
+      "nameFamilyKey": "magnet Shape puzzle",
       "familyKey": "magnet Shape puzzle",
       "stageDate": null,
       "stageReason": "",
@@ -6009,7 +6492,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-098",
@@ -6034,6 +6519,8 @@
         "https://ahmad-mujahid-hussain.itch.io/corner-thief"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6041,6 +6528,7 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
+      "nameFamilyKey": "Corner Thief",
       "familyKey": "Corner Thief",
       "stageDate": null,
       "stageReason": "",
@@ -6065,7 +6553,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-099",
@@ -6090,6 +6580,8 @@
         "https://abdullah-ts.itch.io/magnetic-zen-garden"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6097,6 +6589,7 @@
       "madeBy": [
         "Abdullah"
       ],
+      "nameFamilyKey": "Magnetic Zen Garden",
       "familyKey": "Magnetic Zen Garden",
       "stageDate": null,
       "stageReason": "",
@@ -6121,7 +6614,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-100",
@@ -6146,6 +6641,8 @@
         "https://ahtasham.itch.io/petal-drop"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6153,6 +6650,7 @@
       "madeBy": [
         "Ahtasham Abid"
       ],
+      "nameFamilyKey": "Petal Drop",
       "familyKey": "Petal Drop",
       "stageDate": null,
       "stageReason": "",
@@ -6177,7 +6675,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-101",
@@ -6202,6 +6702,8 @@
         "https://ahmed-ts.itch.io/cover-the-shape"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6209,6 +6711,7 @@
       "madeBy": [
         "Ahmed"
       ],
+      "nameFamilyKey": "Cover The Shape",
       "familyKey": "Cover The Shape",
       "stageDate": null,
       "stageReason": "",
@@ -6233,7 +6736,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-102",
@@ -6258,6 +6763,8 @@
         "https://ahtasham.itch.io/pop-pop-pals"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6265,6 +6772,7 @@
       "madeBy": [
         "Ahtasham Abid"
       ],
+      "nameFamilyKey": "POP POP PALS",
       "familyKey": "POP POP PALS",
       "stageDate": null,
       "stageReason": "",
@@ -6289,7 +6797,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-103",
@@ -6314,6 +6824,8 @@
         "https://tecsharjeel.itch.io/one-stroke"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6321,6 +6833,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "One-Stroke Draw",
       "familyKey": "One-Stroke Draw",
       "stageDate": null,
       "stageReason": "",
@@ -6345,7 +6858,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-104",
@@ -6370,6 +6885,8 @@
         "https://tecsharjeel.itch.io/maze-card"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6377,6 +6894,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Maze Card Path",
       "familyKey": "Maze Card Path",
       "stageDate": null,
       "stageReason": "",
@@ -6401,7 +6919,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-105",
@@ -6426,6 +6946,8 @@
         "https://tecsharjeel.itch.io/dots-boxes"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6433,6 +6955,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Dots And Boxes",
       "familyKey": "Dots And Boxes",
       "stageDate": null,
       "stageReason": "",
@@ -6457,7 +6980,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-106",
@@ -6482,6 +7007,8 @@
         "https://abdussami15.itch.io/stamp-smash"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6489,6 +7016,7 @@
       "madeBy": [
         "Abdus Sami"
       ],
+      "nameFamilyKey": "Stamp Smash",
       "familyKey": "Stamp Smash",
       "stageDate": null,
       "stageReason": "",
@@ -6513,7 +7041,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-107",
@@ -6538,6 +7068,8 @@
         "https://tecsharjeel.itch.io/twin-couriers"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6545,6 +7077,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Twin couriers",
       "familyKey": "Twin couriers",
       "stageDate": null,
       "stageReason": "",
@@ -6569,7 +7102,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-108",
@@ -6594,6 +7129,8 @@
         "https://ahmad-mujahid-hussain.itch.io/ghost-train"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6601,6 +7138,7 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
+      "nameFamilyKey": "Ghost Train",
       "familyKey": "Ghost Train",
       "stageDate": null,
       "stageReason": "",
@@ -6625,7 +7163,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-109",
@@ -6650,6 +7190,8 @@
         "https://noumantec.itch.io/splash-melt"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6657,6 +7199,7 @@
       "madeBy": [
         "Nouman Amjad"
       ],
+      "nameFamilyKey": "Splash Melt",
       "familyKey": "Splash Melt",
       "stageDate": null,
       "stageReason": "",
@@ -6681,7 +7224,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-110",
@@ -6706,6 +7251,8 @@
         "https://tecsharjeel.itch.io/neon-hoop-rush"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6713,6 +7260,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Neon Hoop Rush",
       "familyKey": "Neon Hoop Rush",
       "stageDate": null,
       "stageReason": "",
@@ -6737,7 +7285,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-111",
@@ -6762,6 +7312,8 @@
         "https://tecsharjeel.itch.io/lantern-lighter"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6769,6 +7321,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Lantern Lighter",
       "familyKey": "Lantern Lighter",
       "stageDate": null,
       "stageReason": "",
@@ -6793,7 +7346,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-112",
@@ -6818,6 +7373,8 @@
         "https://tecsharjeel.itch.io/herd-up"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6825,6 +7382,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Herd Up",
       "familyKey": "Herd Up",
       "stageDate": null,
       "stageReason": "",
@@ -6849,7 +7407,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-113",
@@ -6874,6 +7434,8 @@
         "https://tecsharjeel.itch.io/pack-rat"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Packing",
       "genreDerived": true,
@@ -6881,6 +7443,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Pack Rat",
       "familyKey": "Pack Rat",
       "stageDate": null,
       "stageReason": "",
@@ -6905,7 +7468,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-114",
@@ -6930,6 +7495,8 @@
         "https://tecsharjeel.itch.io/dam-breaker"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6937,6 +7504,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Dam Breaker",
       "familyKey": "Dam Breaker",
       "stageDate": null,
       "stageReason": "",
@@ -6961,7 +7529,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-115",
@@ -6986,6 +7556,8 @@
         "https://tecsharjeel.itch.io/avalanche-ridge"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -6993,6 +7565,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Avalanche Ridge",
       "familyKey": "Avalanche Ridge",
       "stageDate": null,
       "stageReason": "",
@@ -7017,7 +7590,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-116",
@@ -7042,6 +7617,8 @@
         "https://ahmad-mujahid-hussain.itch.io/crack-down"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -7049,6 +7626,7 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
+      "nameFamilyKey": "Crack Down",
       "familyKey": "Crack Down",
       "stageDate": null,
       "stageReason": "",
@@ -7073,7 +7651,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-117",
@@ -7098,6 +7678,8 @@
         "https://techaris.itch.io/sand-spin"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -7105,6 +7687,7 @@
       "madeBy": [
         "Haris Warraich"
       ],
+      "nameFamilyKey": "Sand Spin",
       "familyKey": "Sand Spin",
       "stageDate": null,
       "stageReason": "",
@@ -7129,7 +7712,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-118",
@@ -7154,6 +7739,8 @@
         "https://fahadshahbaz.itch.io/cookie-shift"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "Grid shift / match",
       "genreDerived": true,
@@ -7161,6 +7748,7 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
+      "nameFamilyKey": "Cookie Shift (Fahad itch)",
       "familyKey": "Cookie Shift (Fahad itch)",
       "stageDate": null,
       "stageReason": "",
@@ -7185,7 +7773,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-119",
@@ -7210,6 +7800,8 @@
         "https://tecsharjeel.itch.io/blast"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -7217,6 +7809,7 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
+      "nameFamilyKey": "Blast and Deliver",
       "familyKey": "Blast and Deliver",
       "stageDate": null,
       "stageReason": "",
@@ -7241,7 +7834,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     },
     {
       "id": "VD-120",
@@ -7266,6 +7861,8 @@
         "https://ahmed-ts.itch.io/number-tile"
       ],
       "otherUrls": [],
+      "previousVersionIds": [],
+      "nextVersionIds": [],
       "genre": "Casual",
       "mechanic": "",
       "genreDerived": true,
@@ -7273,6 +7870,7 @@
       "madeBy": [
         "Ahmed"
       ],
+      "nameFamilyKey": "number tile",
       "familyKey": "number tile",
       "stageDate": null,
       "stageReason": "",
@@ -7297,7 +7895,9 @@
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": false,
-      "anchorDate": null
+      "anchorDate": null,
+      "versionDepth": 1,
+      "versionLabel": "V1"
     }
   ],
   "links": [
@@ -9183,9 +9783,17 @@
           "id": "VD-014",
           "name": "Army Breaker",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-014"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-014",
       "versionCount": 1,
@@ -9208,9 +9816,17 @@
           "id": "VD-087",
           "name": "Atomix",
           "status": "Not Submitted",
-          "statusSince": "2026-10-15"
+          "statusSince": "2026-10-15",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-087"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-087",
       "versionCount": 1,
@@ -9233,9 +9849,17 @@
           "id": "VD-115",
           "name": "Avalanche Ridge",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-115"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-115",
       "versionCount": 1,
@@ -9258,9 +9882,17 @@
           "id": "VD-030",
           "name": "Balloon Garden",
           "status": "Not Submitted",
-          "statusSince": "2026-10-19"
+          "statusSince": "2026-10-19",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-030"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-030",
       "versionCount": 1,
@@ -9283,9 +9915,17 @@
           "id": "VD-037",
           "name": "Balloon Pop",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-037"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-037",
       "versionCount": 1,
@@ -9308,9 +9948,17 @@
           "id": "VD-068",
           "name": "Bead Break",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-068"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-068",
       "versionCount": 1,
@@ -9333,9 +9981,17 @@
           "id": "VD-119",
           "name": "Blast and Deliver",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-119"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-119",
       "versionCount": 1,
@@ -9358,9 +10014,17 @@
           "id": "VD-018",
           "name": "Bloom Guard",
           "status": "Green Lit",
-          "statusSince": "2026-11-17"
+          "statusSince": "2026-11-17",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-018"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Green Lit",
       "representativeId": "VD-018",
       "versionCount": 1,
@@ -9383,9 +10047,17 @@
           "id": "VD-009",
           "name": "Breeze Pop",
           "status": "Not Submitted",
-          "statusSince": "2026-10-27"
+          "statusSince": "2026-10-27",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-009"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-009",
       "versionCount": 1,
@@ -9408,9 +10080,17 @@
           "id": "VD-033",
           "name": "Busted",
           "status": "Not Submitted",
-          "statusSince": "2026-10-23"
+          "statusSince": "2026-10-23",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-033"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-033",
       "versionCount": 1,
@@ -9433,9 +10113,17 @@
           "id": "VD-043",
           "name": "Cannon Car Paint",
           "status": "Shelved",
-          "statusSince": null
+          "statusSince": null,
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-043"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-043",
       "versionCount": 1,
@@ -9458,9 +10146,17 @@
           "id": "VD-017",
           "name": "Cargo Tetris 3D (Suitcase Close V3)",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-017"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Iterate",
       "representativeId": "VD-017",
       "versionCount": 1,
@@ -9483,9 +10179,17 @@
           "id": "VD-049",
           "name": "Chameleon Escape",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-049"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-049",
       "versionCount": 1,
@@ -9508,9 +10212,17 @@
           "id": "VD-023",
           "name": "Clockwork Lock",
           "status": "New Proposal",
-          "statusSince": "2026-12-02"
+          "statusSince": "2026-12-02",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-023"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "New Proposal",
       "representativeId": "VD-023",
       "versionCount": 1,
@@ -9533,9 +10245,17 @@
           "id": "VD-031",
           "name": "Cogtune",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-031"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-031",
       "versionCount": 1,
@@ -9560,21 +10280,37 @@
           "id": "VD-012",
           "name": "Cookie Shift",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
-        },
-        {
-          "id": "VD-013",
-          "name": "Cookie Shift V2",
-          "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         },
         {
           "id": "VD-059",
           "name": "Cookie Shift V4",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V2",
+          "versionDepth": 2,
+          "depth": 2
+        },
+        {
+          "id": "VD-013",
+          "name": "Cookie Shift V2",
+          "status": "Green Lit",
+          "statusSince": "2026-12-06",
+          "versionLabel": "V3",
+          "versionDepth": 3,
+          "depth": 3
         }
       ],
+      "versionOrder": [
+        "VD-012",
+        "VD-059",
+        "VD-013"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Green Lit",
       "representativeId": "VD-059",
       "versionCount": 3,
@@ -9599,9 +10335,17 @@
           "id": "VD-118",
           "name": "Cookie Shift (Fahad itch)",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-118"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-118",
       "versionCount": 1,
@@ -9624,9 +10368,17 @@
           "id": "VD-069",
           "name": "Cookie Shift Classic",
           "status": "To Validate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-069"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "To Validate",
       "representativeId": "VD-069",
       "versionCount": 1,
@@ -9649,9 +10401,17 @@
           "id": "VD-070",
           "name": "Cookie Shift Saturated",
           "status": "To Validate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-070"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "To Validate",
       "representativeId": "VD-070",
       "versionCount": 1,
@@ -9674,9 +10434,17 @@
           "id": "VD-071",
           "name": "Cookie Shift Super",
           "status": "To Validate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-071"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "To Validate",
       "representativeId": "VD-071",
       "versionCount": 1,
@@ -9699,9 +10467,17 @@
           "id": "VD-058",
           "name": "Cookie Shift V3 (Salman itch)",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-058"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-058",
       "versionCount": 1,
@@ -9724,9 +10500,17 @@
           "id": "VD-050",
           "name": "Cookie Shift V5 (APK)",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-050"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Green Lit",
       "representativeId": "VD-050",
       "versionCount": 1,
@@ -9749,9 +10533,17 @@
           "id": "VD-098",
           "name": "Corner Thief",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-098"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-098",
       "versionCount": 1,
@@ -9774,9 +10566,17 @@
           "id": "VD-101",
           "name": "Cover The Shape",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-101"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-101",
       "versionCount": 1,
@@ -9799,9 +10599,17 @@
           "id": "VD-116",
           "name": "Crack Down",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-116"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-116",
       "versionCount": 1,
@@ -9824,9 +10632,17 @@
           "id": "VD-026",
           "name": "Crowd Fold",
           "status": "Not Submitted",
-          "statusSince": "2026-10-18"
+          "statusSince": "2026-10-18",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-026"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-026",
       "versionCount": 1,
@@ -9849,9 +10665,17 @@
           "id": "VD-114",
           "name": "Dam Breaker",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-114"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-114",
       "versionCount": 1,
@@ -9875,15 +10699,27 @@
           "id": "VD-024",
           "name": "Domino Gap",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         },
         {
           "id": "VD-091",
           "name": "Domino Gap V2",
           "status": "Not Submitted",
-          "statusSince": "2026-11-19"
+          "statusSince": "2026-11-19",
+          "versionLabel": "V2",
+          "versionDepth": 2,
+          "depth": 2
         }
       ],
+      "versionOrder": [
+        "VD-024",
+        "VD-091"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-091",
       "versionCount": 2,
@@ -9906,9 +10742,17 @@
           "id": "VD-105",
           "name": "Dots And Boxes",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-105"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-105",
       "versionCount": 1,
@@ -9931,9 +10775,17 @@
           "id": "VD-085",
           "name": "ESCAPEMENT",
           "status": "Not Submitted",
-          "statusSince": "2026-10-15"
+          "statusSince": "2026-10-15",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-085"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-085",
       "versionCount": 1,
@@ -9956,9 +10808,17 @@
           "id": "VD-045",
           "name": "FlipSide",
           "status": "Not Submitted",
-          "statusSince": "2026-11-18"
+          "statusSince": "2026-11-18",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-045"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-045",
       "versionCount": 1,
@@ -9981,9 +10841,17 @@
           "id": "VD-080",
           "name": "Frost and Fold",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-080"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-080",
       "versionCount": 1,
@@ -10006,9 +10874,17 @@
           "id": "VD-015",
           "name": "Frostworks",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-015"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Iterate",
       "representativeId": "VD-015",
       "versionCount": 1,
@@ -10031,9 +10907,17 @@
           "id": "VD-095",
           "name": "Fuse Fiesta",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-095"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-095",
       "versionCount": 1,
@@ -10056,9 +10940,17 @@
           "id": "VD-108",
           "name": "Ghost Train",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-108"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-108",
       "versionCount": 1,
@@ -10081,9 +10973,17 @@
           "id": "VD-089",
           "name": "Glass Loop",
           "status": "Not Submitted",
-          "statusSince": "2026-10-16"
+          "statusSince": "2026-10-16",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-089"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-089",
       "versionCount": 1,
@@ -10106,9 +11006,17 @@
           "id": "VD-065",
           "name": "Gummy Trail",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-065"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-065",
       "versionCount": 1,
@@ -10131,9 +11039,17 @@
           "id": "VD-062",
           "name": "Hachling Eggs",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-062"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-062",
       "versionCount": 1,
@@ -10156,9 +11072,17 @@
           "id": "VD-112",
           "name": "Herd Up",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-112"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-112",
       "versionCount": 1,
@@ -10181,9 +11105,17 @@
           "id": "VD-057",
           "name": "Hex Exit",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-057"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-057",
       "versionCount": 1,
@@ -10199,23 +11131,35 @@
     {
       "familyKey": "Hop Hop",
       "gameIds": [
-        "VD-072",
-        "VD-055"
+        "VD-055",
+        "VD-072"
       ],
       "statuses": [
         {
           "id": "VD-072",
           "name": "Hop Hop V1",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         },
         {
           "id": "VD-055",
           "name": "Hop Hop V2",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V2",
+          "versionDepth": 2,
+          "depth": 2
         }
       ],
+      "versionOrder": [
+        "VD-072",
+        "VD-055"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Iterate",
       "representativeId": "VD-055",
       "versionCount": 2,
@@ -10238,9 +11182,17 @@
           "id": "VD-005",
           "name": "Ice Crush Harbor",
           "status": "Not Submitted",
-          "statusSince": "2026-10-26"
+          "statusSince": "2026-10-26",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-005"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-005",
       "versionCount": 1,
@@ -10263,9 +11215,17 @@
           "id": "VD-088",
           "name": "Jelly bounce bite",
           "status": "Not Submitted",
-          "statusSince": "2026-10-15"
+          "statusSince": "2026-10-15",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-088"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-088",
       "versionCount": 1,
@@ -10288,9 +11248,17 @@
           "id": "VD-022",
           "name": "Kaleido Fit",
           "status": "New Proposal",
-          "statusSince": "2026-12-02"
+          "statusSince": "2026-12-02",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-022"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "New Proposal",
       "representativeId": "VD-022",
       "versionCount": 1,
@@ -10313,9 +11281,17 @@
           "id": "VD-032",
           "name": "Kibimon",
           "status": "Not Submitted",
-          "statusSince": "2026-10-20"
+          "statusSince": "2026-10-20",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-032"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-032",
       "versionCount": 1,
@@ -10338,9 +11314,17 @@
           "id": "VD-008",
           "name": "Lane Lock",
           "status": "Not Submitted",
-          "statusSince": "2026-10-27"
+          "statusSince": "2026-10-27",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-008"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-008",
       "versionCount": 1,
@@ -10363,9 +11347,17 @@
           "id": "VD-003",
           "name": "Lantern Cut",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-003"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-003",
       "versionCount": 1,
@@ -10388,9 +11380,17 @@
           "id": "VD-111",
           "name": "Lantern Lighter",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-111"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-111",
       "versionCount": 1,
@@ -10413,9 +11413,17 @@
           "id": "VD-016",
           "name": "Lily Hop",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-016"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Iterate",
       "representativeId": "VD-016",
       "versionCount": 1,
@@ -10438,9 +11446,17 @@
           "id": "VD-035",
           "name": "Loop Cat",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-035"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-035",
       "versionCount": 1,
@@ -10463,9 +11479,17 @@
           "id": "VD-075",
           "name": "Magnet Lab",
           "status": "Not Submitted",
-          "statusSince": "2026-10-13"
+          "statusSince": "2026-10-13",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-075"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-075",
       "versionCount": 1,
@@ -10488,9 +11512,17 @@
           "id": "VD-097",
           "name": "magnet Shape puzzle",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-097"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-097",
       "versionCount": 1,
@@ -10513,9 +11545,17 @@
           "id": "VD-099",
           "name": "Magnetic Zen Garden",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-099"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-099",
       "versionCount": 1,
@@ -10538,9 +11578,17 @@
           "id": "VD-104",
           "name": "Maze Card Path",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-104"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-104",
       "versionCount": 1,
@@ -10563,9 +11611,17 @@
           "id": "VD-077",
           "name": "Morph and Fit",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-077"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-077",
       "versionCount": 1,
@@ -10588,9 +11644,17 @@
           "id": "VD-110",
           "name": "Neon Hoop Rush",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-110"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-110",
       "versionCount": 1,
@@ -10613,9 +11677,17 @@
           "id": "VD-120",
           "name": "number tile",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-120"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-120",
       "versionCount": 1,
@@ -10638,9 +11710,17 @@
           "id": "VD-103",
           "name": "One-Stroke Draw",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-103"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-103",
       "versionCount": 1,
@@ -10663,9 +11743,17 @@
           "id": "VD-019",
           "name": "Orbit Escape",
           "status": "New Proposal",
-          "statusSince": "2026-12-02"
+          "statusSince": "2026-12-02",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-019"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "New Proposal",
       "representativeId": "VD-019",
       "versionCount": 1,
@@ -10688,9 +11776,17 @@
           "id": "VD-020",
           "name": "Orbit Order",
           "status": "New Proposal",
-          "statusSince": "2026-12-02"
+          "statusSince": "2026-12-02",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-020"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "New Proposal",
       "representativeId": "VD-020",
       "versionCount": 1,
@@ -10713,9 +11809,17 @@
           "id": "VD-007",
           "name": "Pack & Ship",
           "status": "Not Submitted",
-          "statusSince": "2026-11-03"
+          "statusSince": "2026-11-03",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-007"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-007",
       "versionCount": 1,
@@ -10738,9 +11842,17 @@
           "id": "VD-113",
           "name": "Pack Rat",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-113"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-113",
       "versionCount": 1,
@@ -10763,9 +11875,17 @@
           "id": "VD-039",
           "name": "Paint Spill",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-039"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-039",
       "versionCount": 1,
@@ -10788,9 +11908,17 @@
           "id": "VD-028",
           "name": "Perspective Puzzle",
           "status": "Not Submitted",
-          "statusSince": "2026-10-18"
+          "statusSince": "2026-10-18",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-028"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-028",
       "versionCount": 1,
@@ -10813,9 +11941,17 @@
           "id": "VD-100",
           "name": "Petal Drop",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-100"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-100",
       "versionCount": 1,
@@ -10831,23 +11967,35 @@
     {
       "familyKey": "Petal Turn",
       "gameIds": [
-        "VD-073",
-        "VD-051"
+        "VD-051",
+        "VD-073"
       ],
       "statuses": [
         {
           "id": "VD-073",
           "name": "Petal Turn V1",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         },
         {
           "id": "VD-051",
           "name": "Petal Turn V2",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V2",
+          "versionDepth": 2,
+          "depth": 2
         }
       ],
+      "versionOrder": [
+        "VD-073",
+        "VD-051"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Green Lit",
       "representativeId": "VD-051",
       "versionCount": 2,
@@ -10870,9 +12018,17 @@
           "id": "VD-056",
           "name": "Picture Turn Puzzle",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-056"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-056",
       "versionCount": 1,
@@ -10895,9 +12051,17 @@
           "id": "VD-079",
           "name": "Pocket Bloom",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-079"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-079",
       "versionCount": 1,
@@ -10920,9 +12084,17 @@
           "id": "VD-078",
           "name": "Pocket Bloom2",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-078"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-078",
       "versionCount": 1,
@@ -10945,9 +12117,17 @@
           "id": "VD-102",
           "name": "POP POP PALS",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-102"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-102",
       "versionCount": 1,
@@ -10970,9 +12150,17 @@
           "id": "VD-053",
           "name": "Popfinity",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-053"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Green Lit",
       "representativeId": "VD-053",
       "versionCount": 1,
@@ -10995,9 +12183,17 @@
           "id": "VD-006",
           "name": "Porch Lights",
           "status": "Not Submitted",
-          "statusSince": "2026-10-27"
+          "statusSince": "2026-10-27",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-006"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-006",
       "versionCount": 1,
@@ -11020,9 +12216,17 @@
           "id": "VD-029",
           "name": "Pufflink",
           "status": "Not Submitted",
-          "statusSince": "2026-10-19"
+          "statusSince": "2026-10-19",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-029"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-029",
       "versionCount": 1,
@@ -11045,9 +12249,17 @@
           "id": "VD-067",
           "name": "Puzzle Fit",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-067"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-067",
       "versionCount": 1,
@@ -11070,9 +12282,17 @@
           "id": "VD-047",
           "name": "Raft Up",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-047"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-047",
       "versionCount": 1,
@@ -11095,9 +12315,17 @@
           "id": "VD-042",
           "name": "Rinse Lab",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-042"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-042",
       "versionCount": 1,
@@ -11120,9 +12348,17 @@
           "id": "VD-086",
           "name": "Ripple Rush",
           "status": "Not Submitted",
-          "statusSince": "2026-10-15"
+          "statusSince": "2026-10-15",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-086"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-086",
       "versionCount": 1,
@@ -11145,9 +12381,17 @@
           "id": "VD-117",
           "name": "Sand Spin",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-117"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-117",
       "versionCount": 1,
@@ -11170,9 +12414,17 @@
           "id": "VD-025",
           "name": "Shadow Fit",
           "status": "Not Submitted",
-          "statusSince": "2026-10-18"
+          "statusSince": "2026-10-18",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-025"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-025",
       "versionCount": 1,
@@ -11195,9 +12447,17 @@
           "id": "VD-027",
           "name": "Shadow Fit 3D",
           "status": "Not Submitted",
-          "statusSince": "2026-10-18"
+          "statusSince": "2026-10-18",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-027"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-027",
       "versionCount": 1,
@@ -11220,9 +12480,17 @@
           "id": "VD-083",
           "name": "Shadow Shift",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-083"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-083",
       "versionCount": 1,
@@ -11245,9 +12513,17 @@
           "id": "VD-082",
           "name": "Shadow Shift 2",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-082"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-082",
       "versionCount": 1,
@@ -11270,9 +12546,17 @@
           "id": "VD-084",
           "name": "Shapes",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-084"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-084",
       "versionCount": 1,
@@ -11295,9 +12579,17 @@
           "id": "VD-052",
           "name": "Siren Rush",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-052"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Green Lit",
       "representativeId": "VD-052",
       "versionCount": 1,
@@ -11320,9 +12612,17 @@
           "id": "VD-048",
           "name": "Slice & Settle",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-048"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-048",
       "versionCount": 1,
@@ -11345,9 +12645,17 @@
           "id": "VD-094",
           "name": "Slide Fit",
           "status": "Not Submitted",
-          "statusSince": "2026-12-03"
+          "statusSince": "2026-12-03",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-094"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-094",
       "versionCount": 1,
@@ -11363,23 +12671,35 @@
     {
       "familyKey": "Snacky Zoo",
       "gameIds": [
-        "VD-074",
-        "VD-054"
+        "VD-054",
+        "VD-074"
       ],
       "statuses": [
         {
           "id": "VD-074",
           "name": "Snacky Zoo V1",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         },
         {
           "id": "VD-054",
           "name": "Snacky Zoo V2",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V2",
+          "versionDepth": 2,
+          "depth": 2
         }
       ],
+      "versionOrder": [
+        "VD-074",
+        "VD-054"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Iterate",
       "representativeId": "VD-054",
       "versionCount": 2,
@@ -11402,9 +12722,17 @@
           "id": "VD-001",
           "name": "Spatula Stack",
           "status": "Not Submitted",
-          "statusSince": "2026-10-27"
+          "statusSince": "2026-10-27",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-001"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-001",
       "versionCount": 1,
@@ -11427,9 +12755,17 @@
           "id": "VD-038",
           "name": "Splash Chain",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-038"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-038",
       "versionCount": 1,
@@ -11452,9 +12788,17 @@
           "id": "VD-090",
           "name": "Splash Chain Aqua",
           "status": "Not Submitted",
-          "statusSince": "2026-11-04"
+          "statusSince": "2026-11-04",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-090"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-090",
       "versionCount": 1,
@@ -11477,9 +12821,17 @@
           "id": "VD-109",
           "name": "Splash Melt",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-109"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-109",
       "versionCount": 1,
@@ -11502,9 +12854,17 @@
           "id": "VD-066",
           "name": "Stack Down",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-066"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-066",
       "versionCount": 1,
@@ -11527,9 +12887,17 @@
           "id": "VD-106",
           "name": "Stamp Smash",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-106"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-106",
       "versionCount": 1,
@@ -11552,9 +12920,17 @@
           "id": "VD-021",
           "name": "Star Trail",
           "status": "New Proposal",
-          "statusSince": "2026-12-02"
+          "statusSince": "2026-12-02",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-021"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "New Proposal",
       "representativeId": "VD-021",
       "versionCount": 1,
@@ -11577,9 +12953,17 @@
           "id": "VD-076",
           "name": "Starsling",
           "status": "Not Submitted",
-          "statusSince": "2026-10-13"
+          "statusSince": "2026-10-13",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-076"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-076",
       "versionCount": 1,
@@ -11602,9 +12986,17 @@
           "id": "VD-041",
           "name": "Stitch Story",
           "status": "Not Submitted",
-          "statusSince": "2026-10-19"
+          "statusSince": "2026-10-19",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-041"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-041",
       "versionCount": 1,
@@ -11627,9 +13019,17 @@
           "id": "VD-064",
           "name": "Sugar Drop",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-064"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-064",
       "versionCount": 1,
@@ -11653,15 +13053,27 @@
           "id": "VD-010",
           "name": "Suitcase Close",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         },
         {
           "id": "VD-011",
           "name": "Suitcase Close V2",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V2",
+          "versionDepth": 2,
+          "depth": 2
         }
       ],
+      "versionOrder": [
+        "VD-010",
+        "VD-011"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Iterate",
       "representativeId": "VD-011",
       "versionCount": 2,
@@ -11684,9 +13096,17 @@
           "id": "VD-092",
           "name": "Suitcase Story",
           "status": "Not Submitted",
-          "statusSince": "2026-11-19"
+          "statusSince": "2026-11-19",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-092"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-092",
       "versionCount": 1,
@@ -11709,9 +13129,17 @@
           "id": "VD-061",
           "name": "Sum Snap",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-061"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-061",
       "versionCount": 1,
@@ -11734,9 +13162,17 @@
           "id": "VD-060",
           "name": "Sum Trail",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-060"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-060",
       "versionCount": 1,
@@ -11759,9 +13195,17 @@
           "id": "VD-044",
           "name": "Sweet Rescue",
           "status": "Not Submitted",
-          "statusSince": "2026-11-04"
+          "statusSince": "2026-11-04",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-044"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-044",
       "versionCount": 1,
@@ -11784,9 +13228,17 @@
           "id": "VD-093",
           "name": "Switchback Post",
           "status": "Not Submitted",
-          "statusSince": "2026-11-25"
+          "statusSince": "2026-11-25",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-093"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-093",
       "versionCount": 1,
@@ -11809,9 +13261,17 @@
           "id": "VD-034",
           "name": "Table Trouble",
           "status": "Not Submitted",
-          "statusSince": "2026-10-23"
+          "statusSince": "2026-10-23",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-034"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-034",
       "versionCount": 1,
@@ -11834,9 +13294,17 @@
           "id": "VD-063",
           "name": "Tangled Lights",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-063"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-063",
       "versionCount": 1,
@@ -11859,9 +13327,17 @@
           "id": "VD-081",
           "name": "THREAD & SHADOW",
           "status": "Not Submitted",
-          "statusSince": "2026-10-14"
+          "statusSince": "2026-10-14",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-081"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-081",
       "versionCount": 1,
@@ -11884,9 +13360,17 @@
           "id": "VD-046",
           "name": "Timber Spillway",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-046"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-046",
       "versionCount": 1,
@@ -11909,9 +13393,17 @@
           "id": "VD-096",
           "name": "TinyTrafficController",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-096"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-096",
       "versionCount": 1,
@@ -11934,9 +13426,17 @@
           "id": "VD-004",
           "name": "Trick-or-Treat Run",
           "status": "Not Submitted",
-          "statusSince": "2026-10-27"
+          "statusSince": "2026-10-27",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-004"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-004",
       "versionCount": 1,
@@ -11959,9 +13459,17 @@
           "id": "VD-040",
           "name": "Tuft It",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-040"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-040",
       "versionCount": 1,
@@ -11984,9 +13492,17 @@
           "id": "VD-107",
           "name": "Twin couriers",
           "status": "Not Submitted",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-107"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-107",
       "versionCount": 1,
@@ -12009,9 +13525,17 @@
           "id": "VD-036",
           "name": "Vibe Drop",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-06",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-036"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Shelved",
       "representativeId": "VD-036",
       "versionCount": 1,
@@ -12034,9 +13558,17 @@
           "id": "VD-002",
           "name": "Wax Pop",
           "status": "Not Submitted",
-          "statusSince": "2026-10-27"
+          "statusSince": "2026-10-27",
+          "versionLabel": "V1",
+          "versionDepth": 1,
+          "depth": 1
         }
       ],
+      "versionOrder": [
+        "VD-002"
+      ],
+      "versionRoots": [],
+      "versionChildren": {},
       "status": "Not Submitted",
       "representativeId": "VD-002",
       "versionCount": 1,
@@ -13454,14 +14986,14 @@
           "status": "Green Lit"
         },
         {
-          "id": "VD-013",
-          "name": "Cookie Shift V2",
-          "status": "Green Lit"
-        },
-        {
           "id": "VD-059",
           "name": "Cookie Shift V4",
           "status": "Shelved"
+        },
+        {
+          "id": "VD-013",
+          "name": "Cookie Shift V2",
+          "status": "Green Lit"
         }
       ]
     },

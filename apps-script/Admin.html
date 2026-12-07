@@ -283,6 +283,77 @@
       #toast.err {
         border-color: var(--danger);
       }
+      .version-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        margin: 0.35rem 0;
+      }
+      .version-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        padding: 0.2rem 0.55rem;
+        font-size: 0.82rem;
+        background: var(--surface);
+      }
+      .version-chip button {
+        border: none;
+        background: none;
+        cursor: pointer;
+        color: var(--muted);
+        font-size: 1rem;
+        line-height: 1;
+        padding: 0;
+      }
+      .version-picker {
+        position: relative;
+        margin-top: 0.35rem;
+      }
+      .version-picker input {
+        width: 100%;
+      }
+      .version-picker-dropdown {
+        position: absolute;
+        z-index: 20;
+        left: 0;
+        right: 0;
+        max-height: 180px;
+        overflow: auto;
+        border: 1px solid var(--border);
+        border-radius: 0.5rem;
+        background: var(--surface);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+      }
+      .version-picker-dropdown button {
+        display: block;
+        width: 100%;
+        text-align: left;
+        border: none;
+        background: none;
+        padding: 0.45rem 0.6rem;
+        cursor: pointer;
+        font-size: 0.85rem;
+      }
+      .version-picker-dropdown button:hover {
+        background: var(--surface-muted);
+      }
+      .version-preview {
+        margin-top: 0.75rem;
+        padding: 0.65rem;
+        border: 1px dashed var(--border);
+        border-radius: 0.5rem;
+        font-size: 0.82rem;
+        max-height: 220px;
+        overflow: auto;
+      }
+      .version-preview-line {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
     </style>
   </head>
   <body>
@@ -313,6 +384,7 @@
           <label class="bulk-only hidden"><input type="checkbox" id="select-all-games" /> Select all</label>
           <button type="button" class="primary" id="btn-add-game">Add game</button>
           <button type="button" id="btn-bulk-status">Bulk status…</button>
+          <button type="button" id="btn-seed-versions" title="Linear chains from name families (skips rows with links)">Seed version chains</button>
         </div>
         <div style="overflow: auto; max-height: 62vh">
           <table id="games-table">
@@ -659,7 +731,9 @@
           cols.forEach((c) => used.add(c));
           if (cols.length) sections.push({ title, cols });
         });
-        const other = headers.filter((h) => !used.has(h) && h !== 'ID');
+        const other = headers.filter(
+          (h) => !used.has(h) && h !== 'ID' && h !== 'Previous version IDs' && h !== 'Next version IDs',
+        );
         if (other.length) sections.push({ title: 'Other', cols: other });
         return sections;
       }
@@ -677,7 +751,241 @@
         if (header === 'Description' || header === 'Notes/source' || header === 'Test result or KPI notes' || header === 'Next step')
           return 'textarea';
         if (header === 'Matched game ID') return 'game-id';
+        if (header === 'Previous version IDs' || header === 'Next version IDs') return 'version-ids';
         return 'text';
+      }
+
+      const COL_PREV = 'Previous version IDs';
+      const COL_NEXT = 'Next version IDs';
+      let editorVersionPrev = [];
+      let editorVersionNext = [];
+
+      function parseVersionIdList(raw) {
+        if (!raw) return [];
+        return String(raw)
+          .split(/[,;]+/)
+          .map((x) => x.trim().toUpperCase())
+          .filter((x) => /^VD-\d{3}$/.test(x));
+      }
+
+      function formatVersionIdList(ids) {
+        const uniq = [];
+        const seen = {};
+        ids.forEach((id) => {
+          const n = String(id).trim().toUpperCase();
+          if (!seen[n] && /^VD-\d{3}$/.test(n)) {
+            seen[n] = true;
+            uniq.push(n);
+          }
+        });
+        uniq.sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+        return uniq.join(', ');
+      }
+
+      function allGamesIndex() {
+        const map = {};
+        (data.gamesLean || []).forEach((g) => {
+          map[g.ID] = g;
+        });
+        Object.keys(data.gameCache || {}).forEach((id) => {
+          map[id] = Object.assign(map[id] || {}, data.gameCache[id]);
+        });
+        if (data.gamesFull && data.games) {
+          data.games.forEach((g) => {
+            map[g.ID] = Object.assign(map[g.ID] || {}, g);
+          });
+        }
+        return map;
+      }
+
+      function versionPickerOptions(query, excludeId) {
+        const q = String(query || '').toLowerCase();
+        const map = allGamesIndex();
+        return Object.values(map)
+          .filter((g) => g.ID !== excludeId)
+          .filter((g) => {
+            if (!q) return true;
+            const hay = (g.ID + ' ' + g['Game name'] + ' ' + g.Status).toLowerCase();
+            return hay.indexOf(q) >= 0;
+          })
+          .sort((a, b) => a.ID.localeCompare(b.ID, undefined, { numeric: true }))
+          .slice(0, 12);
+      }
+
+      function buildVersionLinksSection(record) {
+        const form = document.getElementById('game-form');
+        editorVersionPrev = parseVersionIdList(record[COL_PREV]);
+        editorVersionNext = parseVersionIdList(record[COL_NEXT]);
+        const sec = document.createElement('div');
+        sec.className = 'form-section';
+        sec.id = 'version-links-section';
+        sec.innerHTML =
+          '<h3>Versions</h3>' +
+          '<p class="muted" style="font-size:0.85rem;margin:0 0 0.5rem">Explicit DAG links (branching &amp; merges). Previous = older versions; Next = newer.</p>' +
+          '<div class="field" data-header="' +
+          COL_PREV +
+          '"><span class="lbl">Previous versions</span><div id="prev-chips" class="version-chips"></div><div class="version-picker"><input type="search" id="prev-search" placeholder="Add previous: ID · name · status" autocomplete="off" /><div id="prev-dropdown" class="version-picker-dropdown hidden"></div></div><button type="button" class="btn" id="prev-clear">Clear all previous</button></div>' +
+          '<div class="field" data-header="' +
+          COL_NEXT +
+          '"><span class="lbl">Next versions</span><div id="next-chips" class="version-chips"></div><div class="version-picker"><input type="search" id="next-search" placeholder="Add next: ID · name · status" autocomplete="off" /><div id="next-dropdown" class="version-picker-dropdown hidden"></div></div><button type="button" class="btn" id="next-clear">Clear all next</button></div>' +
+          '<div class="version-preview" id="version-graph-preview"></div>' +
+          '<input type="hidden" name="' +
+          COL_PREV +
+          '" id="version-prev-hidden" />' +
+          '<input type="hidden" name="' +
+          COL_NEXT +
+          '" id="version-next-hidden" />';
+        form.appendChild(sec);
+        function renderChips(which) {
+          const list = which === 'prev' ? editorVersionPrev : editorVersionNext;
+          const box = document.getElementById(which + '-chips');
+          const map = allGamesIndex();
+          box.innerHTML = list
+            .map(function (id) {
+              const g = map[id] || { ID: id, 'Game name': id, Status: '' };
+              return (
+                '<span class="version-chip">' +
+                esc(id) +
+                ' · ' +
+                esc(g['Game name']) +
+                ' · ' +
+                esc(g.Status) +
+                ' <button type="button" data-rm="' +
+                which +
+                '" data-id="' +
+                esc(id) +
+                '" title="Remove">×</button></span>'
+              );
+            })
+            .join('');
+          document.getElementById('version-prev-hidden').value = formatVersionIdList(editorVersionPrev);
+          document.getElementById('version-next-hidden').value = formatVersionIdList(editorVersionNext);
+          renderVersionGraphPreview(record.ID);
+          markGameDirty();
+        }
+        function wirePicker(which) {
+          const input = document.getElementById(which + '-search');
+          const drop = document.getElementById(which + '-dropdown');
+          input.addEventListener('input', function () {
+            const opts = versionPickerOptions(input.value, record.ID);
+            drop.innerHTML = opts
+              .map(function (g) {
+                return (
+                  '<button type="button" data-pick="' +
+                  which +
+                  '" data-id="' +
+                  esc(g.ID) +
+                  '">' +
+                  esc(g.ID) +
+                  ' · ' +
+                  esc(g['Game name']) +
+                  ' · ' +
+                  esc(g.Status) +
+                  '</button>'
+                );
+              })
+              .join('');
+            drop.classList.toggle('hidden', !opts.length);
+          });
+          input.addEventListener('focus', function () {
+            input.dispatchEvent(new Event('input'));
+          });
+        }
+        sec.addEventListener('click', function (ev) {
+          const rm = ev.target.closest('button[data-rm]');
+          if (rm) {
+            const which = rm.dataset.rm;
+            const id = rm.dataset.id;
+            if (which === 'prev') editorVersionPrev = editorVersionPrev.filter((x) => x !== id);
+            else editorVersionNext = editorVersionNext.filter((x) => x !== id);
+            renderChips(which);
+            return;
+          }
+          const pick = ev.target.closest('button[data-pick]');
+          if (pick) {
+            const which = pick.dataset.pick;
+            const id = pick.dataset.id;
+            const list = which === 'prev' ? editorVersionPrev : editorVersionNext;
+            if (list.indexOf(id) < 0) list.push(id);
+            document.getElementById(which + '-search').value = '';
+            document.getElementById(which + '-dropdown').classList.add('hidden');
+            renderChips(which);
+          }
+        });
+        document.getElementById('prev-clear').addEventListener('click', function () {
+          editorVersionPrev = [];
+          renderChips('prev');
+        });
+        document.getElementById('next-clear').addEventListener('click', function () {
+          editorVersionNext = [];
+          renderChips('next');
+        });
+        wirePicker('prev');
+        wirePicker('next');
+        renderChips('prev');
+        renderChips('next');
+      }
+
+      function renderVersionGraphPreview(gameId) {
+        const box = document.getElementById('version-graph-preview');
+        if (!box) return;
+        const map = allGamesIndex();
+        const visited = new Set();
+        const stack = [gameId];
+        while (stack.length) {
+          const id = stack.pop();
+          if (!id || visited.has(id)) continue;
+          visited.add(id);
+          const row = map[id];
+          if (!row) continue;
+          parseVersionIdList(row[COL_PREV]).forEach((p) => stack.push(p));
+          parseVersionIdList(row[COL_NEXT]).forEach((n) => stack.push(n));
+          editorVersionPrev.forEach((p) => stack.push(p));
+          editorVersionNext.forEach((n) => stack.push(n));
+        }
+        const ids = [...visited].filter(Boolean).sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+        const edges = [];
+        function addEdges(fromRow, fromId) {
+          parseVersionIdList(fromRow[COL_PREV]).forEach((p) => edges.push([p, fromId]));
+          if (fromId === gameId) {
+            editorVersionPrev.forEach((p) => edges.push([p, fromId]));
+          }
+        }
+        ids.forEach((id) => {
+          const row =
+            id === gameId
+              ? { ID: id, [COL_PREV]: formatVersionIdList(editorVersionPrev), [COL_NEXT]: formatVersionIdList(editorVersionNext) }
+              : map[id];
+          if (row) addEdges(row, id);
+        });
+        const depth = {};
+        ids.forEach((id) => {
+          depth[id] = 1;
+        });
+        for (let pass = 0; pass < ids.length + 2; pass++) {
+          edges.forEach(([p, c]) => {
+            if (depth[p]) depth[c] = Math.max(depth[c] || 1, depth[p] + 1);
+          });
+        }
+        const byDepth = {};
+        ids.forEach((id) => {
+          const d = depth[id] || 1;
+          if (!byDepth[d]) byDepth[d] = [];
+          byDepth[d].push(id);
+        });
+        const lines = Object.keys(byDepth)
+          .sort((a, b) => Number(a) - Number(b))
+          .map(function (d) {
+            return byDepth[d]
+              .map(function (id) {
+                const g = map[id] || { 'Game name': id, Status: '' };
+                return 'V' + d + ' ' + id + ' · ' + g['Game name'] + ' (' + g.Status + ')';
+              })
+              .join('  |  ');
+          });
+        box.innerHTML = lines.length
+          ? '<strong>Family preview</strong><div class="version-preview-line">' + lines.map(esc).join('</div><div class="version-preview-line">') + '</div>'
+          : '<span class="muted">No linked family (this row only).</span>';
       }
 
       function parseStage(raw) {
@@ -703,6 +1011,7 @@
             wrap.innerHTML = '<span class="lbl">' + esc(h) + '</span>';
             const val = record[h] ?? '';
             const type = fieldType(h);
+            if (type === 'version-ids') return;
             let control = '';
             if (type === 'readonly') {
               control = '<input name="' + esc(h) + '" value="' + esc(val) + '" readonly />';
@@ -787,6 +1096,7 @@
           });
           form.appendChild(sec);
         });
+        buildVersionLinksSection(record);
         form.querySelectorAll('select[name="Made by"] + input').forEach(() => {});
         form.querySelectorAll('select').forEach((sel) => {
           if (sel.name === 'Teams posted by' || sel.name === 'Posted by') {
@@ -855,11 +1165,18 @@
             else payload[h] = el.value.replace('T', ' ').slice(0, 16);
             return;
           }
+          if (type === 'version-ids') {
+            const el = form.querySelector('[name="' + h + '"]');
+            if (el) payload[h] = el.value;
+            return;
+          }
           const el = form.querySelector('[name="' + h + '"]');
           if (!el) return;
           if (type === 'status' && el.value === '__custom') return;
           payload[h] = el.value;
         });
+        payload[COL_PREV] = formatVersionIdList(editorVersionPrev);
+        payload[COL_NEXT] = formatVersionIdList(editorVersionNext);
         return payload;
       }
 
@@ -1212,6 +1529,19 @@
       document.getElementById('game-backdrop').addEventListener('click', () => closeGameEditor(false));
       document.getElementById('btn-cancel-game').addEventListener('click', () => closeGameEditor(false));
       document.getElementById('btn-save-game').addEventListener('click', saveGameEditor);
+      document.getElementById('btn-seed-versions').addEventListener('click', function () {
+        if (!confirm('Fill linear Previous/Next chains from name families (date order)? Skips rows that already have links.')) return;
+        setStatus('Seeding version chains…');
+        google.script.run
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function (res) {
+              showToast('Seeded ' + (res.familiesChained || 0) + ' families', true);
+              reload();
+            });
+          })
+          .withFailureHandler(runFail)
+          .seedVersionChainsFromNames();
+      });
       document.getElementById('delete-cancel').addEventListener('click', () => {
         document.getElementById('delete-modal-wrap').classList.add('hidden');
         deleteTargetId = null;

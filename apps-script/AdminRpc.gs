@@ -14,7 +14,16 @@ function adminErrorReturn_(e) {
 }
 
 function leanGameRow_(row) {
-  var keys = ['ID', 'Game name', 'Status', 'Made by', 'Teams first posted', 'Stage date or last update'];
+  var keys = [
+    'ID',
+    'Game name',
+    'Status',
+    'Made by',
+    'Teams first posted',
+    'Stage date or last update',
+    'Previous version IDs',
+    'Next version IDs',
+  ];
   var o = {};
   keys.forEach(function (k) {
     o[k] = row[k] != null ? row[k] : '';

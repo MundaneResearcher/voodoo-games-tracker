@@ -1,6 +1,7 @@
 function getAdminBootstrap() {
   assertAdmin_();
   try {
+    ensureGameVersionColumns_();
     var ss = getSpreadsheet_();
     var gameSh = ss.getSheetByName(TAB_GAMES);
     var linkSh = ss.getSheetByName(TAB_LINKS);
@@ -113,6 +114,7 @@ function saveGameRow(payload) {
 }
 
 function saveGameRow_(payload) {
+    ensureGameVersionColumns_();
     var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
     var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
     var id = String(payload.ID || payload.id || '').trim();
@@ -149,9 +151,12 @@ function saveGameRow_(payload) {
         'yyyy-MM-dd',
       );
     }
+    var versionPrevPayload = payload[COL_PREV_IDS_];
+    var versionNextPayload = payload[COL_NEXT_IDS_];
     for (var c = 0; c < headers.length; c++) {
       var h = String(headers[c] || '').trim();
       if (!h || payload[h] === undefined) continue;
+      if (h === COL_PREV_IDS_ || h === COL_NEXT_IDS_) continue;
       var newVal = payload[h];
       var oldVal = row[c];
       if (String(oldVal) === String(newVal)) continue;
@@ -167,6 +172,12 @@ function saveGameRow_(payload) {
       writtenRow = sh.getLastRow();
     }
     formatTextDateColumns_(sh, writtenRow, headers);
+    if (versionPrevPayload !== undefined || versionNextPayload !== undefined) {
+      var versionPatch = {};
+      if (versionPrevPayload !== undefined) versionPatch[COL_PREV_IDS_] = versionPrevPayload;
+      if (versionNextPayload !== undefined) versionPatch[COL_NEXT_IDS_] = versionNextPayload;
+      applyVersionLinksFromPayload_(versionPatch, id);
+    }
     invalidatePublicCache_();
     return jsonReturn_({ ok: true, id: id });
 }

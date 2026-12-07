@@ -531,6 +531,31 @@ select,
   gap: 0.5rem 1rem;
 }
 
+.family-track-graph {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.family-track-graph .family-step {
+  padding-left: calc((var(--v-depth, 1) - 1) * 1.25rem);
+  border-left: 2px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  margin-left: 0.25rem;
+}
+
+.version-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--muted);
+  min-width: 1.75rem;
+  margin-right: 0.35rem;
+}
+
+.family-step-inline .version-tag {
+  margin-right: 0.25rem;
+}
+
 .people-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
@@ -732,7 +757,7 @@ kbd {
 
 .family-tree {
   width: 100%;
-  max-width: 320px;
+  max-width: 520px;
   margin: 0.5rem 0.75rem;
 }
 

@@ -3,6 +3,17 @@
  * Transforms raw tracker CSV/JSON into public/data/site.json for the static site.
  * Strips private fields (emails, meet links, payment terms, etc.) at build time.
  */
+import {
+  COL_PREV,
+  COL_NEXT,
+  parseIdList,
+  hasExplicitVersionLinks,
+  explicitLinkComponents,
+  topologicalOrder,
+  computeVersionDepths,
+  buildVersionTree,
+  gameSortKey,
+} from './version-graph.mjs';
 
 const STATUSES = [
   'New Proposal',
@@ -268,9 +279,54 @@ function pickRepresentativeGame(versionGames) {
   })[0];
 }
 
+function assignExplicitFamilyKeys(games, gameById) {
+  const graphMembers = new Set();
+  for (const comp of explicitLinkComponents(gameById)) {
+    for (const id of comp) graphMembers.add(id);
+    const rep = [...comp].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))[0];
+    const key = versionFamilyKey(gameById[rep].name);
+    for (const id of comp) {
+      gameById[id].familyKey = key;
+      gameById[id].explicitVersionGraph = true;
+    }
+  }
+  for (const g of games) {
+    if (!graphMembers.has(g.id)) g.familyKey = g.nameFamilyKey;
+  }
+}
+
 function finalizeFamilies(families, gameById) {
   for (const f of Object.values(families)) {
-    const versionGames = f.gameIds.map((id) => gameById[id]);
+    let order = f.gameIds;
+    let depths = {};
+    let children = {};
+    let roots = [];
+    try {
+      if (f.gameIds.length > 1 && f.gameIds.some((id) => hasExplicitVersionLinks(gameById[id]))) {
+        const tree = buildVersionTree(f.gameIds, gameById);
+        order = tree.order;
+        depths = tree.depths;
+        children = tree.children;
+        roots = tree.roots;
+      } else {
+        order = [...f.gameIds].sort((a, b) => {
+          const ga = gameById[a];
+          const gb = gameById[b];
+          return gameSortKey(ga).localeCompare(gameSortKey(gb)) || ga.name.localeCompare(gb.name);
+        });
+        depths = Object.fromEntries(order.map((id, i) => [id, i + 1]));
+      }
+    } catch {
+      order = f.gameIds;
+    }
+    f.versionOrder = order;
+    f.versionRoots = roots;
+    f.versionChildren = children;
+    const versionGames = order.map((id) => gameById[id]);
+    for (const g of versionGames) {
+      g.versionDepth = depths[g.id] ?? 1;
+      g.versionLabel = 'V' + g.versionDepth;
+    }
     f.status = familyStatusForVersions(versionGames);
     const rep = pickRepresentativeGame(versionGames);
     f.representativeId = rep.id;
@@ -282,6 +338,15 @@ function finalizeFamilies(families, gameById) {
     f.statusSince = rep.statusSince ?? null;
     const dates = versionGames.map((g) => g.mainDate || g.anchorDate).filter(Boolean);
     f.firstVersionDate = dates.length ? dates.sort()[0] : null;
+    f.statuses = order.map((id) => ({
+      id,
+      name: gameById[id].name,
+      status: gameById[id].status,
+      statusSince: gameById[id].statusSince,
+      versionLabel: gameById[id].versionLabel,
+      versionDepth: gameById[id].versionDepth,
+      depth: gameById[id].versionDepth,
+    }));
   }
 }
 
@@ -427,6 +492,8 @@ export function buildSite(input) {
       notes: stripPrivateText(r['Notes/source']),
       primaryUrls: itchUrls,
       otherUrls,
+      previousVersionIds: parseIdList(r[COL_PREV]),
+      nextVersionIds: parseIdList(r[COL_NEXT]),
     };
   });
 
@@ -437,7 +504,8 @@ export function buildSite(input) {
     g.genreDerived = tagsInfo.genreDerived;
     g.mechanicDerived = tagsInfo.mechanicDerived;
     g.madeBy = expandMadeBy(g.madeByRaw);
-    g.familyKey = versionFamilyKey(g.name);
+    g.nameFamilyKey = versionFamilyKey(g.name);
+    g.familyKey = g.nameFamilyKey;
   }
 
   for (const g of games) {
@@ -525,25 +593,14 @@ export function buildSite(input) {
     if (g.daysInStatus === undefined) g.daysInStatus = null;
   }
 
+  assignExplicitFamilyKeys(games, gameById);
+
   const families = {};
   for (const g of games) {
     if (!families[g.familyKey]) {
       families[g.familyKey] = { familyKey: g.familyKey, gameIds: [], statuses: [] };
     }
     families[g.familyKey].gameIds.push(g.id);
-  }
-  for (const f of Object.values(families)) {
-    f.gameIds.sort((a, b) => {
-      const ga = gameById[a];
-      const gb = gameById[b];
-      return ga.name.localeCompare(gb.name, undefined, { numeric: true });
-    });
-    f.statuses = f.gameIds.map((id) => ({
-      id,
-      name: gameById[id].name,
-      status: gameById[id].status,
-      statusSince: gameById[id].statusSince,
-    }));
   }
   const familyList = Object.values(families);
 

@@ -8,7 +8,8 @@
     "dev": "npm run build:data && vite",
     "build": "npm run build:data && vite build",
     "preview": "vite preview",
-    "smoke": "npm run build && node scripts/smoke-views.mjs"
+    "smoke": "npm run build && node scripts/smoke-views.mjs",
+    "test:versions": "node scripts/test-version-graph.mjs"
   },
   "devDependencies": {
     "@types/canvas-confetti": "^1.9.0",

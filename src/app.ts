@@ -299,26 +299,78 @@ function renderPipeline(): string {
   </section>`;
 }
 
-function familyTreeSvg(familyKey: string, statuses: { id: string; name: string; status: string }[]): string {
+type TreeStatus = {
+  id: string;
+  name: string;
+  status: string;
+  versionLabel?: string;
+  versionDepth?: number;
+};
+
+function familyTreeSvg(
+  familyKey: string,
+  statuses: TreeStatus[],
+  children: Record<string, string[]> | undefined,
+  roots: string[] | undefined,
+): string {
   if (statuses.length < 2) return '';
-  const h = 48 * statuses.length + 24;
-  const nodes = statuses
-    .map((s, i) => {
-      const y = 36 + i * 48;
+  const byId = Object.fromEntries(statuses.map((s) => [s.id, s]));
+  const childMap = children ?? {};
+  const rootIds =
+    roots && roots.length
+      ? roots
+      : statuses.filter((s) => !statuses.some((o) => (childMap[o.id] || []).includes(s.id))).map((s) => s.id);
+
+  const rowH = 40;
+  const colW = 168;
+  const pos: Record<string, { x: number; y: number; depth: number }> = {};
+  let leafIx = 0;
+  function layout(id: string, depth: number): number {
+    const kids = (childMap[id] || []).filter((k) => byId[k]);
+    if (!kids.length) {
+      const y = leafIx;
+      leafIx += 1;
+      pos[id] = { x: depth * colW, y, depth };
+      return y;
+    }
+    const childYs = kids.map((k) => layout(k, depth + 1));
+    const y = (Math.min(...childYs) + Math.max(...childYs)) / 2;
+    pos[id] = { x: depth * colW, y, depth };
+    return y;
+  }
+  rootIds.filter((id) => byId[id]).forEach((id) => layout(id, 0));
+
+  const h = Math.max(leafIx, 1) * rowH + 32;
+  const w = colW * (Math.max(...Object.values(pos).map((p) => p.depth)) + 1) + 120;
+  const paths: string[] = [];
+  for (const [pid, kids] of Object.entries(childMap)) {
+    if (!pos[pid]) continue;
+    const p = pos[pid];
+    for (const kid of kids) {
+      if (!pos[kid]) continue;
+      const c = pos[kid];
+      const x1 = p.x + 18;
+      const y1 = 20 + p.y * rowH;
+      const x2 = c.x + 6;
+      const y2 = 20 + c.y * rowH;
+      const mid = (x1 + x2) / 2;
+      paths.push(
+        `<path class="draw" d="M${x1} ${y1} H${mid} V${y2} H${x2}" stroke="var(--accent)" stroke-width="2" fill="none"/>`,
+      );
+    }
+  }
+  const nodes = Object.entries(pos)
+    .map(([id, p]) => {
+      const s = byId[id];
+      const cx = p.x + 12;
+      const cy = 20 + p.y * rowH;
       const c = statusColor(s.status, themeDark);
-      return `<circle cx="24" cy="${y}" r="10" fill="${c}" />
-        <text x="44" y="${y + 4}" class="tree-label">${esc(s.name)}</text>`;
+      const label = s.versionLabel ? `${s.versionLabel} · ` : '';
+      return `<circle cx="${cx}" cy="${cy}" r="8" fill="${c}" />
+        <text x="${cx + 14}" y="${cy + 4}" class="tree-label">${esc(label + s.name)}</text>`;
     })
     .join('');
-  const paths = statuses
-    .slice(1)
-    .map((_, i) => {
-      const y1 = 36 + i * 48;
-      const y2 = 36 + (i + 1) * 48;
-      return `<path class="draw" d="M24 ${y1 + 10} V ${y2 - 10}" stroke="var(--accent)" stroke-width="2" fill="none"/>`;
-    })
-    .join('');
-  return `<svg class="family-tree" viewBox="0 0 280 ${h}" height="${Math.min(h, 220)}" aria-label="Version tree for ${esc(familyKey)}">${paths}${nodes}</svg>`;
+  return `<svg class="family-tree" viewBox="0 0 ${w} ${h}" height="${Math.min(h, 260)}" aria-label="Version tree for ${esc(familyKey)}">${paths.join('')}${nodes}</svg>`;
 }
 
 function renderMeetings(): string {
@@ -381,12 +433,12 @@ function renderFamilies(): string {
       <button type="button" class="family-head" data-nav='${JSON.stringify({ family: f.familyKey, view: 'families' })}'>
         <strong>${esc(f.familyKey)}</strong> ${statusPill(f.status)} <span class="muted">${f.gameIds.length} version${f.gameIds.length > 1 ? 's' : ''}</span>
       </button>
-      ${f.statuses.length > 1 ? familyTreeSvg(f.familyKey, f.statuses) : ''}
-      <div class="family-track">
+      ${f.statuses.length > 1 ? familyTreeSvg(f.familyKey, f.statuses, f.versionChildren, f.versionRoots) : ''}
+      <div class="family-track family-track-graph">
         ${f.statuses
           .map(
             (s) =>
-              `<div class="family-step"><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}${s.statusSince ? `<span class="small muted">since ${esc(s.statusSince)}</span>` : ''}</div>`,
+              `<div class="family-step" style="--v-depth:${s.versionDepth ?? 1}"><span class="version-tag">${esc(s.versionLabel || '')}</span><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}${s.statusSince ? `<span class="small muted">since ${esc(s.statusSince)}</span>` : ''}</div>`,
           )
           .join('')}
       </div>
@@ -589,7 +641,7 @@ function renderDrawer(): string {
       <h3>History</h3>
       <ol class="history">${g.history.map((h) => `<li><time>${esc(h.date)}</time> ${h.status ? statusPill(h.status) : ''} <span class="small">${esc(historyLabel(h))}</span></li>`).join('')}</ol>
       ${meetingDecs.length ? `<h3>Meeting decisions</h3>${meetingDecs.map(({ m, d }) => `<div class="row-item"><strong>${esc(m.date)}</strong> ${statusPill(d.newStatus)}<p class="small">${esc(d.reason)}</p></div>`).join('')}` : ''}
-      ${family && family.gameIds.length > 1 ? `<h3>Versions</h3>${family.statuses.map((s) => `<div><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}</div>`).join('')}` : ''}
+      ${family && family.gameIds.length > 1 ? `<h3>Versions</h3>${family.statuses.map((s) => `<div class="family-step-inline"><span class="version-tag">${esc(s.versionLabel || '')}</span><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}</div>`).join('')}` : ''}
       ${g.notes ? `<h3>Notes</h3><p class="small notes">${esc(g.notes)}</p>` : ''}
     </div>
     <button type="button" class="drawer-backdrop" id="drawer-backdrop" aria-label="Close overlay"></button>
