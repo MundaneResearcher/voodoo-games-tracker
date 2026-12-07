@@ -196,4 +196,5 @@ export interface AppState {
   meetingReplay: number | null;
   replayStep: number | null;
   goodPotentialOnly: boolean;
+  latestVersionOnly: boolean;
 }

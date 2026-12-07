@@ -32,6 +32,7 @@ import {
   type FamilyRenderCtx,
 } from './familyView';
 import { renderActiveFiltersBar } from './activeFilters';
+import { buildLatestVersionIdSet } from './latestVersion';
 
 let site: SiteData;
 let state: AppState;
@@ -55,6 +56,20 @@ function esc(s: string | null | undefined): string {
 
 let gameById: Record<string, Game> = {};
 let versionCountByFamily: Record<string, number> = {};
+let latestVersionIdSet = new Set<string>();
+
+function refreshLatestVersionSet(): void {
+  latestVersionIdSet = buildLatestVersionIdSet(site.families, gameById);
+}
+
+function latestVersionToggleButton(view: ViewId): string {
+  return `<button type="button" class="btn secondary${state.latestVersionOnly ? ' active' : ''}" data-nav='${JSON.stringify({ latestVersionOnly: !state.latestVersionOnly, view })}'>Latest version only</button>`;
+}
+
+function filterMeetingDecisions<T extends { gameId: string }>(rows: T[]): T[] {
+  if (!state.latestVersionOnly) return rows;
+  return rows.filter((d) => latestVersionIdSet.has(d.gameId));
+}
 
 function sortedGames(games: Game[], view: string): Game[] {
   return sortGameList(games, loadViewSort(view), site.statuses, versionCountByFamily);
@@ -128,6 +143,11 @@ function gameFeedTotal(): number {
   return site.gameRowCount ?? site.games.length;
 }
 
+function gameListUniverseTotal(): number {
+  if (state.latestVersionOnly) return latestVersionIdSet.size;
+  return gameFeedTotal();
+}
+
 function activeFiltersHtml(view: ViewId): string {
   return renderActiveFiltersBar(view, state, esc);
 }
@@ -188,6 +208,9 @@ function filterGames(): Game[] {
         g.familyKey.toLowerCase().includes(q),
     );
   }
+  if (state.latestVersionOnly) {
+    list = list.filter((g) => latestVersionIdSet.has(g.id));
+  }
   return list;
 }
 
@@ -210,6 +233,9 @@ function timelineEventsFiltered(): TimelineEvent[] {
   }
   if (state.family) {
     ev = ev.filter((e) => e.familyKey === state.family || gameById[e.gameId]?.familyKey === state.family);
+  }
+  if (state.latestVersionOnly) {
+    ev = ev.filter((e) => latestVersionIdSet.has(e.gameId));
   }
   return collapseTimelineEvents(filterExportNoiseWhenBetterExists(ev));
 }
@@ -385,6 +411,7 @@ function renderTimeline(): string {
       </label>
       <button type="button" class="btn secondary" id="tl-clear">Clear dates</button>
     </div>
+    <p class="toolbar">${latestVersionToggleButton('timeline')}</p>
     ${activeFiltersHtml('timeline')}
     ${keys.length === 0 ? '<p class="muted">No events in this range.</p>' : ''}
     ${keys
@@ -409,7 +436,8 @@ function renderGames(): string {
     <input type="search" id="games-search" class="search-input" placeholder="Search ID, name, people, family…" autocomplete="off" spellcheck="false" value="${esc(q)}" />
     ${activeFiltersHtml('games')}
   <p class="toolbar">
-    <span class="muted small">${games.length} shown of ${gameFeedTotal()}</span>
+    <span class="muted small">${games.length} shown of ${gameListUniverseTotal()}</span>
+    ${latestVersionToggleButton('games')}
     <button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'games' })}'>★ Good potential only</button>
   </p>
     <div class="chip-row status-filter-row">
@@ -509,6 +537,8 @@ function renderMeetings(): string {
     : '';
   return `<section class="panel">
     <h2>Meeting log</h2>
+  <p class="toolbar">${latestVersionToggleButton('meetings')}</p>
+    ${activeFiltersHtml('meetings')}
     ${sortToolbarHtml('meetings')}
     ${replay}
     ${site.meetings
@@ -518,7 +548,7 @@ function renderMeetings(): string {
       <p>${linkifyPrivateText(m.summary)}</p>
       ${m.docUrl && isPublicHttpUrl(m.docUrl) ? `<p>${publicLinkAnchor(m.docUrl, 'Meeting notes (Google Doc)')}</p>` : ''}
       <table class="data-table"><thead><tr>${sortableTh('meetings', 'name', 'Game')}${sortableTh('meetings', 'status', 'Decision')}<th>Reason</th></tr></thead><tbody>
-      ${sortRowsByGame(m.decisions, 'meetings')
+      ${sortRowsByGame(filterMeetingDecisions(m.decisions), 'meetings')
         .map(
           (d) => `<tr>
         <td><button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button></td>
@@ -647,7 +677,7 @@ function renderFilters(): string {
     <div class="chip-row">${site.genres.map((g) => `<button type="button" class="chip${state.genre === g ? ' active' : ''}" data-nav='${JSON.stringify({ genre: g, view: 'filters' })}'>${esc(g)}</button>`).join('')}</div>
     <h3>Mechanic</h3>
     <div class="chip-row">${site.mechanics.map((m) => `<button type="button" class="chip${state.mechanic === m ? ' active' : ''}" data-nav='${JSON.stringify({ mechanic: m, view: 'filters' })}'>${esc(m)}</button>`).join('')}</div>
-    ${state.genre || state.mechanic ? `${sortToolbarHtml('filters')}<div class="card-grid">${sortedGames(filterGames(), 'filters').map(gameCard).join('')}</div>` : '<p class="muted">Select a tag to filter.</p>'}
+    ${state.genre || state.mechanic ? `${sortToolbarHtml('filters')}${activeFiltersHtml('filters')}<p class="toolbar">${latestVersionToggleButton('filters')}</p><div class="card-grid">${sortedGames(filterGames(), 'filters').map(gameCard).join('')}</div>` : '<p class="muted">Select a tag to filter.</p>'}
   </section>`;
 }
 
@@ -665,11 +695,17 @@ function renderThemes(): string {
 }
 
 function renderDays(): string {
-  const games = sortedGames([...site.games], 'days');
+  const pool = state.latestVersionOnly ? site.games.filter((g) => latestVersionIdSet.has(g.id)) : [...site.games];
+  const games = sortedGames(pool, 'days');
   return `<section class="panel">
     <h2>Days in current status</h2>
     <p class="muted">From <code>game_history.json</code> — days since the last status change (as of site build).</p>
-    <table class="data-table"><thead><tr>${sortableTh('days', 'name', 'Game')}${sortableTh('days', 'status', 'Status')}${sortableTh('days', 'statusUpdated', 'Since')}${sortableTh('days', 'daysInStatus', 'Days')}</tr></thead><tbody>
+    <p class="toolbar">
+      <span class="muted small">${games.length} shown of ${gameListUniverseTotal()}</span>
+      ${latestVersionToggleButton('days')}
+    </p>
+    ${activeFiltersHtml('days')}
+    <div class="table-scroll"><table class="data-table"><thead><tr>${sortableTh('days', 'name', 'Game')}${sortableTh('days', 'status', 'Status')}${sortableTh('days', 'statusUpdated', 'Since')}${sortableTh('days', 'daysInStatus', 'Days')}</tr></thead><tbody>
     ${games
       .map(
         (g) => `<tr>
@@ -680,7 +716,7 @@ function renderDays(): string {
     </tr>`,
       )
       .join('')}
-    </tbody></table>
+    </tbody></table></div>
   </section>`;
 }
 
@@ -690,7 +726,7 @@ function renderBuilds(): string {
     <p class="muted">Derived from itch, Drive APK, web, and repo links.</p>
     ${activeFiltersHtml('builds')}
     <div class="chip-row">${site.buildTypes.map((b) => `<button type="button" class="chip${state.buildType === b ? ' active' : ''}" data-nav='${JSON.stringify({ buildType: b, view: 'builds' })}'>${esc(b)}</button>`).join('')}</div>
-    ${state.buildType ? `${sortToolbarHtml('builds')}<div class="card-grid">${sortedGames(filterGames(), 'builds').map(gameCard).join('')}</div>` : ''}
+    ${state.buildType ? `${sortToolbarHtml('builds')}${activeFiltersHtml('builds')}<p class="toolbar">${latestVersionToggleButton('builds')}</p><div class="card-grid">${sortedGames(filterGames(), 'builds').map(gameCard).join('')}</div>` : activeFiltersHtml('builds')}
   </section>`;
 }
 
@@ -715,7 +751,8 @@ function renderSearchResultsHtml(q: string): string {
   state.q = savedQ;
   if (!q) return '<p class="muted">Type to search games, people, links, and meeting notes.</p>';
   const ordered = sortGameList(games, loadViewSort('search'), site.statuses, versionCountByFamily);
-  return `${`<h3>Games (${games.length})</h3>${sortToolbarHtml('search')}<div class="card-grid">${ordered.slice(0, 48).map(gameCard).join('')}</div>`}
+  const total = gameListUniverseTotal();
+  return `${`<h3>Games (${games.length}${state.latestVersionOnly ? ` of ${total}` : ''})</h3>${sortToolbarHtml('search')}<div class="card-grid">${ordered.slice(0, 48).map(gameCard).join('')}</div>`}
     ${people.length ? `<h3>People</h3><div class="chip-row">${people.map((p) => `<button type="button" class="chip" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>${esc(p.name)}</button>`).join('')}</div>` : ''}
     ${meetingHits.length ? `<h3>Meeting notes</h3><ul>${meetingHits.slice(0, 10).map(({ m, d }) => `<li class="reason">${esc(m.date)} — <button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button>: ${esc(d.reason)}</li>`).join('')}</ul>` : ''}
     ${linkHits && linkHits.length ? `<h3>Links</h3><ul>${linkHits.slice(0, 12).map((l) => `<li>${l.gameId ? `<button type="button" class="linkish" data-game="${l.gameId}">${esc(l.gameName)}</button>` : esc(l.label)} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a>` : ''}</li>`).join('')}</ul>` : ''}`;
@@ -728,6 +765,7 @@ function renderSearch(): string {
     <p class="muted">Press <kbd>/</kbd> or <kbd>Ctrl+K</kbd> anywhere. <span id="search-query-label">Query: <strong>${esc(q || '(empty)')}</strong></span></p>
     <input type="search" id="global-search" class="search-input" placeholder="Games, people, links, meeting notes…" autocomplete="off" spellcheck="false" />
     ${activeFiltersHtml('search')}
+    <p class="toolbar">${latestVersionToggleButton('search')}</p>
     <div id="search-results">${renderSearchResultsHtml(q)}</div>
   </section>`;
 }
@@ -1134,6 +1172,7 @@ export async function initApp(): Promise<void> {
   siteConfig = await loadConfig(base);
   site = await loadSiteData(base, siteConfig);
   gameById = buildGameById(site.games);
+  refreshLatestVersionSet();
   versionCountByFamily = buildVersionCountMap(site.families);
   state = loadState();
   syncState(state);

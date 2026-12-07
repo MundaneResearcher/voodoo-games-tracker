@@ -19,6 +19,9 @@ function gameListFilterChips(state: AppState, view: ViewId): ActiveFilterChip[] 
   if (state.goodPotentialOnly) {
     chips.push({ key: 'goodPotentialOnly', label: 'Good potential', clear: nav({ goodPotentialOnly: false }) });
   }
+  if (state.latestVersionOnly) {
+    chips.push({ key: 'latestVersionOnly', label: 'Latest version only', clear: nav({ latestVersionOnly: false }) });
+  }
   if (state.q && (view === 'games' || view === 'search')) {
     chips.push({ key: 'q', label: `Search: “${state.q}”`, clear: nav({ q: '' }) });
   }
@@ -97,6 +100,9 @@ export function activeFiltersForView(view: ViewId, state: AppState): ActiveFilte
       return state.person
         ? [{ key: 'person', label: `Person: ${state.person}`, clear: { view: 'people' as ViewId, person: null } }]
         : [];
+    case 'days':
+    case 'meetings':
+      return gameListFilterChips(state, view);
     default:
       return [];
   }
@@ -113,6 +119,7 @@ export function clearAllFiltersForView(view: ViewId): Partial<AppState> {
     family: null,
     theme: null,
     goodPotentialOnly: false,
+    latestVersionOnly: false,
     q: '',
     date: null,
     from: null,
