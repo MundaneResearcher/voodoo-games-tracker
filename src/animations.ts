@@ -114,7 +114,7 @@ function observeTimelineGroups(): void {
 }
 
 function animateFamilyPaths(): void {
-  document.querySelectorAll<SVGElement>('.family-tree path.draw').forEach((path) => {
+  document.querySelectorAll<SVGElement>('.family-tree path.draw, .family-dag path.draw').forEach((path) => {
     const len = (path as SVGPathElement).getTotalLength();
     path.style.strokeDasharray = String(len);
     path.style.strokeDashoffset = String(len);

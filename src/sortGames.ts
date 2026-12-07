@@ -1,3 +1,4 @@
+import { familyLatestActivity } from './familyView';
 import type { Family, Game } from './types';
 
 export type GameSortKey =
@@ -49,12 +50,15 @@ function storageKey(view: string): string {
 export function loadViewSort(view: string): ViewSortState {
   try {
     const raw = localStorage.getItem(storageKey(view));
+    if (!raw && view === 'families') return { key: 'versionCount', dir: -1 };
     if (!raw) return { ...DEFAULT_SORT };
     const p = JSON.parse(raw) as ViewSortState;
-    if (!p?.key || (p.dir !== 1 && p.dir !== -1)) return { ...DEFAULT_SORT };
+    if (!p?.key || (p.dir !== 1 && p.dir !== -1)) {
+      return view === 'families' ? { key: 'versionCount', dir: -1 } : { ...DEFAULT_SORT };
+    }
     return p;
   } catch {
-    return { ...DEFAULT_SORT };
+    return view === 'families' ? { key: 'versionCount', dir: -1 } : { ...DEFAULT_SORT };
   }
 }
 
@@ -168,7 +172,14 @@ export function sortFamilyList(
       familySortValue(fa, sort.key, statusOrder, gameById),
       familySortValue(fb, sort.key, statusOrder, gameById),
     );
-    return cmp * sort.dir;
+    let result = cmp * sort.dir;
+    if (result === 0) {
+      result = compare(familyLatestActivity(fb, gameById), familyLatestActivity(fa, gameById));
+    }
+    if (result === 0) {
+      result = compare(fb.versionCount, fa.versionCount);
+    }
+  return result;
   });
   return list;
 }

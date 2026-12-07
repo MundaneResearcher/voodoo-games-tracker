@@ -843,6 +843,236 @@ kbd {
   }
 }
 
+.family-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.family-overview-grid-standalone {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.families-section-title {
+  margin: 1rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.family-overview-card {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--surface-muted);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.family-overview-card.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.family-overview-card.compact .family-overview-btn {
+  padding: 0.55rem 0.7rem;
+}
+
+.family-overview-btn {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: 0.75rem 0.85rem;
+  cursor: pointer;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.family-overview-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.35rem;
+}
+
+.family-overview-title {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.family-overview-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.killed-marker {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #fecaca;
+  background: color-mix(in srgb, #ef4444 28%, transparent);
+  border: 1px solid color-mix(in srgb, #ef4444 55%, var(--border));
+  border-radius: 999px;
+  padding: 0.12rem 0.45rem;
+}
+
+.version-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+}
+
+.version-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--dot, var(--muted));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--dot) 40%, transparent);
+}
+
+.maker-avatars {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.maker-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 50%;
+  font-size: 0.62rem;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.maker-more {
+  font-size: 0.7rem;
+  color: var(--muted);
+  margin-left: 0.15rem;
+}
+
+.family-detail {
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: var(--surface);
+}
+
+.family-detail-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.family-detail-head h3 {
+  margin: 0 0 0.25rem;
+}
+
+.family-progression {
+  margin: 0.5rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+}
+
+.family-dag-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  padding-bottom: 0.35rem;
+}
+
+.family-dag path.draw {
+  stroke: var(--accent);
+  stroke-width: 2;
+  fill: none;
+}
+
+.family-node-fo {
+  overflow: visible;
+}
+
+.family-node-card {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  text-align: left;
+  border: 2px solid var(--node-accent, var(--border));
+  border-radius: 0.55rem;
+  background: var(--surface-muted);
+  padding: 0.45rem 0.5rem;
+  cursor: pointer;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.family-node-card:hover {
+  filter: brightness(1.03);
+}
+
+.family-node-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.family-node-name {
+  font-size: 0.82rem;
+  line-height: 1.2;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.family-node-meta {
+  line-height: 1.2;
+}
+
+.family-dag-vertical {
+  display: none;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.family-dag-v-row {
+  position: relative;
+  padding-left: 0.75rem;
+  border-left: 2px solid color-mix(in srgb, var(--accent) 40%, transparent);
+}
+
+@media (max-width: 720px) {
+  .family-dag-scroll {
+    display: none;
+  }
+
+  .family-dag-vertical {
+    display: flex;
+  }
+}
+
+.maker-filter-row {
+  margin-bottom: 0.75rem;
+}
+
 .family-tree {
   width: 100%;
   max-width: 520px;

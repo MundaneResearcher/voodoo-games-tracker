@@ -26,6 +26,11 @@ import {
   toggleSort,
   type GameSortKey,
 } from './sortGames';
+import {
+  renderFamilyDetail,
+  renderFamilyOverviewCard,
+  type FamilyRenderCtx,
+} from './familyView';
 
 let site: SiteData;
 let state: AppState;
@@ -33,6 +38,11 @@ let themeDark = false;
 let siteConfig: SiteConfig = { readApiUrl: '', adminPanelUrl: '' };
 let searchDebounceTimer: ReturnType<typeof setTimeout> | undefined;
 let gamesSearchDebounceTimer: ReturnType<typeof setTimeout> | undefined;
+let familiesSearchDebounceTimer: ReturnType<typeof setTimeout> | undefined;
+
+function familyViewCtx(): FamilyRenderCtx {
+  return { esc, statusPill, themeDark };
+}
 
 function esc(s: string | null | undefined): string {
   return String(s ?? '')
@@ -126,8 +136,24 @@ function filterFamilies(): Family[] {
   if (state.genre) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.genre === state.genre));
   if (state.mechanic) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.mechanic === state.mechanic));
   if (state.buildType) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.buildTypes.includes(state.buildType!)));
-  if (state.family) list = list.filter((f) => f.familyKey === state.family);
   if (state.goodPotentialOnly) list = list.filter((f) => f.goodPotential);
+  if (state.q && state.view === 'families') {
+    const q = state.q.toLowerCase();
+    list = list.filter(
+      (f) =>
+        f.familyKey.toLowerCase().includes(q) ||
+        f.madeBy.some((m) => m.toLowerCase().includes(q)) ||
+        f.gameIds.some((id) => {
+          const g = gameById[id];
+          return (
+            g &&
+            (g.name.toLowerCase().includes(q) ||
+              g.id.toLowerCase().includes(q) ||
+              (g.versionLabel || '').toLowerCase().includes(q))
+          );
+        }),
+    );
+  }
   return list;
 }
 
@@ -172,6 +198,9 @@ function timelineEventsFiltered(): TimelineEvent[] {
     state.goodPotentialOnly
   ) {
     ev = ev.filter((e) => (e.familyKey ? familyKeys.has(e.familyKey) : familyKeys.has(gameById[e.gameId]?.familyKey ?? '')));
+  }
+  if (state.family) {
+    ev = ev.filter((e) => e.familyKey === state.family || gameById[e.gameId]?.familyKey === state.family);
   }
   return collapseTimelineEvents(filterExportNoiseWhenBetterExists(ev));
 }
@@ -443,80 +472,6 @@ function renderPipeline(): string {
   </section>`;
 }
 
-type TreeStatus = {
-  id: string;
-  name: string;
-  status: string;
-  versionLabel?: string;
-  versionDepth?: number;
-};
-
-function familyTreeSvg(
-  familyKey: string,
-  statuses: TreeStatus[],
-  children: Record<string, string[]> | undefined,
-  roots: string[] | undefined,
-): string {
-  if (statuses.length < 2) return '';
-  const byId = Object.fromEntries(statuses.map((s) => [s.id, s]));
-  const childMap = children ?? {};
-  const rootIds =
-    roots && roots.length
-      ? roots
-      : statuses.filter((s) => !statuses.some((o) => (childMap[o.id] || []).includes(s.id))).map((s) => s.id);
-
-  const rowH = 40;
-  const colW = 168;
-  const pos: Record<string, { x: number; y: number; depth: number }> = {};
-  let leafIx = 0;
-  function layout(id: string, depth: number): number {
-    const kids = (childMap[id] || []).filter((k) => byId[k]);
-    if (!kids.length) {
-      const y = leafIx;
-      leafIx += 1;
-      pos[id] = { x: depth * colW, y, depth };
-      return y;
-    }
-    const childYs = kids.map((k) => layout(k, depth + 1));
-    const y = (Math.min(...childYs) + Math.max(...childYs)) / 2;
-    pos[id] = { x: depth * colW, y, depth };
-    return y;
-  }
-  rootIds.filter((id) => byId[id]).forEach((id) => layout(id, 0));
-
-  const h = Math.max(leafIx, 1) * rowH + 32;
-  const w = colW * (Math.max(...Object.values(pos).map((p) => p.depth)) + 1) + 120;
-  const paths: string[] = [];
-  for (const [pid, kids] of Object.entries(childMap)) {
-    if (!pos[pid]) continue;
-    const p = pos[pid];
-    for (const kid of kids) {
-      if (!pos[kid]) continue;
-      const c = pos[kid];
-      const x1 = p.x + 18;
-      const y1 = 20 + p.y * rowH;
-      const x2 = c.x + 6;
-      const y2 = 20 + c.y * rowH;
-      const mid = (x1 + x2) / 2;
-      paths.push(
-        `<path class="draw" d="M${x1} ${y1} H${mid} V${y2} H${x2}" stroke="var(--accent)" stroke-width="2" fill="none"/>`,
-      );
-    }
-  }
-  const nodes = Object.entries(pos)
-    .map(([id, p]) => {
-      const s = byId[id];
-      const cx = p.x + 12;
-      const cy = 20 + p.y * rowH;
-      const c = statusColor(s.status, themeDark);
-      const label = s.versionLabel ? `${s.versionLabel} · ` : '';
-      return `<circle cx="${cx}" cy="${cy}" r="8" fill="${c}" />
-        <text x="${cx + 14}" y="${cy + 4}" class="tree-label">${esc(label + s.name)}</text>`;
-    })
-    .join('');
-  return `<svg class="family-tree" viewBox="0 0 ${w} ${h}" height="${Math.min(h, 260)}" aria-label="Version tree for ${esc(familyKey)}">${paths.join('')}${nodes}</svg>`;
-}
-
 function renderMeetings(): string {
   const mi = state.meetingReplay ?? 0;
   const si = state.replayStep ?? 0;
@@ -567,32 +522,63 @@ function renderMeetings(): string {
 }
 
 function renderFamilies(): string {
-  const multi = site.families.filter((f) => f.gameIds.length > 1);
-  const famList = sortedFamilies(site.families, 'families');
-  return `<section class="panel">
+  const ctx = familyViewCtx();
+  const famList = sortedFamilies(filterFamilies(), 'families');
+  const multi = famList.filter((f) => f.versionCount > 1);
+  const standalone = famList.filter((f) => f.versionCount <= 1);
+  const selected = state.family ? site.families.find((f) => f.familyKey === state.family) : null;
+  const makers = [...site.people]
+    .filter((p) => (p.familyKeys?.length ?? p.gameIds.length) > 0)
+    .sort((a, b) => (b.familyKeys?.length ?? b.gameIds.length) - (a.familyKeys?.length ?? a.gameIds.length))
+    .slice(0, 28);
+  const q = state.q || '';
+  const card = (f: Family) =>
+    renderFamilyOverviewCard(f, gameById, ctx, {
+      compact: f.versionCount <= 1,
+      active: state.family === f.familyKey,
+    });
+  return `<section class="panel families-panel">
     <h2>Version families</h2>
-    <p class="muted">${multi.length} families with multiple versions (e.g. Cookie Shift V1–V5).</p>
-    ${sortToolbarHtml('families')}
-    ${famList
-      .map((f) => {
-        const active = state.family === f.familyKey;
-        return `<div class="family-block${active ? ' active' : ''}">
-      <button type="button" class="family-head" data-nav='${JSON.stringify({ family: f.familyKey, view: 'families' })}'>
-        <strong>${esc(f.familyKey)}</strong> ${statusPill(f.status)} <span class="muted">${f.gameIds.length} version${f.gameIds.length > 1 ? 's' : ''}</span>
-      </button>
-      ${f.statuses.length > 1 ? familyTreeSvg(f.familyKey, f.statuses, f.versionChildren, f.versionRoots) : ''}
-      <div class="family-track family-track-graph">
-        ${f.statuses
-          .map(
-            (s) =>
-              `<div class="family-step" style="--v-depth:${s.versionDepth ?? 1}"><span class="version-tag">${esc(s.versionLabel || '')}</span><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}${s.statusSince ? `<span class="small muted">since ${esc(s.statusSince)}</span>` : ''}</div>`,
-          )
-          .join('')}
-      </div>
-    </div>`;
-      })
-      .join('')}
-    ${state.family ? `<h3>Family: ${esc(state.family)}</h3>${sortToolbarHtml('families-detail')}<div class="card-grid">${sortedGames(filterGames(), 'families-detail').map(gameCard).join('')}</div>` : ''}
+    <p class="muted">One card per game line — open a family for the version graph (Previous/Next links).</p>
+    <input type="search" id="families-search" class="search-input" placeholder="Search family, version, maker, ID…" autocomplete="off" spellcheck="false" value="${esc(q)}" />
+    <p class="toolbar">
+      <span class="muted small">${famList.length} shown</span>
+      ${sortToolbarHtml('families')}
+      <button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'families' })}'>★ Good potential only</button>
+      ${state.person ? `<button type="button" class="btn secondary" data-nav='${JSON.stringify({ person: null, view: 'families' })}'>Maker: ${esc(state.person)} ×</button>` : ''}
+    </p>
+    <div class="chip-row status-filter-row">
+      <button type="button" class="chip${!state.status ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'families', status: null })}'>All statuses</button>
+      ${site.statuses
+        .filter((s) => (site.statusCounts[s] || 0) > 0)
+        .map(
+          (s) =>
+            `<button type="button" class="chip${state.status === s ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'families', status: s })}'>${esc(s)}</button>`,
+        )
+        .join('')}
+    </div>
+    <div class="chip-row maker-filter-row">
+      <button type="button" class="chip${!state.person ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'families', person: null })}'>All makers</button>
+      ${makers
+        .map(
+          (p) =>
+            `<button type="button" class="chip${state.person === p.name ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'families', person: p.name })}'>${esc(p.name)}</button>`,
+        )
+        .join('')}
+    </div>
+    ${selected ? renderFamilyDetail(selected, gameById, ctx) : ''}
+    ${
+      multi.length
+        ? `<h3 class="families-section-title">Multi-version families <span class="muted">(${multi.length})</span></h3>
+    <div class="family-overview-grid">${multi.map(card).join('')}</div>`
+        : '<p class="muted">No multi-version families match these filters.</p>'
+    }
+    ${
+      standalone.length
+        ? `<h3 class="families-section-title">Standalone games <span class="muted">(${standalone.length})</span></h3>
+    <div class="family-overview-grid family-overview-grid-standalone">${standalone.map(card).join('')}</div>`
+        : ''
+    }
   </section>`;
 }
 
@@ -753,6 +739,23 @@ function setupGamesSearch(): void {
     clearTimeout(gamesSearchDebounceTimer);
     gamesSearchDebounceTimer = setTimeout(() => {
       state = navigate({ q: input.value, view: 'games' }, state);
+      render();
+    }, 150);
+  });
+}
+
+function setupFamiliesSearch(): void {
+  const input = document.getElementById('families-search') as HTMLInputElement | null;
+  if (!input) return;
+  if (document.activeElement !== input) {
+    input.value = state.q || '';
+  }
+  if (input.dataset.vgtSearchBound === '1') return;
+  input.dataset.vgtSearchBound = '1';
+  input.addEventListener('input', () => {
+    clearTimeout(familiesSearchDebounceTimer);
+    familiesSearchDebounceTimer = setTimeout(() => {
+      state = navigate({ q: input.value, view: 'families' }, state);
       render();
     }, 150);
   });
@@ -1099,6 +1102,7 @@ function bindEvents(): void {
 
   setupSearchInput();
   setupGamesSearch();
+  setupFamiliesSearch();
   bindSortControls();
 }
 

@@ -55,6 +55,7 @@ const views = [
   'pipeline',
   'meetings',
   'families',
+  'families&family=Cookie%20Shift',
   'people',
   'filters',
   'themes',
