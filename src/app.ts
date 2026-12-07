@@ -831,6 +831,7 @@ function renderDrawer(): string {
     .map((u) => `<li>${publicLinkAnchor(u, 'itch.io / build')}</li>`)
     .join('');
   return `<aside class="drawer open" role="dialog" aria-label="Game detail" aria-modal="true">
+    <button type="button" class="drawer-backdrop" id="drawer-backdrop" aria-label="Close overlay"></button>
     <div class="drawer-inner">
       <header class="drawer-head">
         <div><span class="mono muted">${esc(g.id)}</span><h2>${esc(g.name)}</h2>${statusPill(g.status)} ${goodPotentialBadge(Boolean(g.goodPotential))}</div>
@@ -873,7 +874,6 @@ function renderDrawer(): string {
       ${family && family.gameIds.length > 1 ? `<h3>Family versions</h3>${family.statuses.map((s) => `<div class="family-step-inline"><span class="version-tag">${esc(s.versionLabel || '')}</span><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}</div>`).join('')}` : ''}
       ${g.notes ? `<h3>Notes</h3><p class="small notes rich-text">${linkifyPrivateText(g.notes)}</p>` : ''}
     </div>
-    <button type="button" class="drawer-backdrop" id="drawer-backdrop" aria-label="Close overlay"></button>
   </aside>`;
 }
 
@@ -1070,7 +1070,8 @@ function bindEvents(): void {
     state = navigate({ gameId: null }, state);
     render();
   });
-  document.getElementById('drawer-backdrop')?.addEventListener('click', () => {
+  document.getElementById('drawer-backdrop')?.addEventListener('click', (e) => {
+    if (e.target !== e.currentTarget) return;
     state = navigate({ gameId: null }, state);
     render();
   });

@@ -52,28 +52,39 @@ export async function loadSiteData(base: string, config: SiteConfig): Promise<Si
     return snapshot;
   }
 
-  try {
-    const live = hydrate(await fetchJson<SiteData>(config.readApiUrl, 5000));
-    if (!Array.isArray(live.games) || live.games.length === 0) {
-      throw new Error('Live API returned invalid or empty games');
+  const liveAttempts = [
+    { delayMs: 0, timeoutMs: 8000 },
+    { delayMs: 600, timeoutMs: 12000 },
+  ];
+  let lastErr: unknown = null;
+  for (const attempt of liveAttempts) {
+    if (attempt.delayMs > 0) {
+      await new Promise((r) => setTimeout(r, attempt.delayMs));
     }
-    const ageHeader = live.generatedAt ? new Date(live.generatedAt).getTime() : Date.now();
-    meta = {
-      mode: 'live',
-      loadedAt: Date.now(),
-      liveAgeSec: Math.max(0, Math.round((Date.now() - ageHeader) / 1000)),
-      error: null,
-    };
-    return live;
-  } catch (err) {
-    meta = {
-      mode: 'snapshot',
-      loadedAt: Date.now(),
-      liveAgeSec: null,
-      error: err instanceof Error ? err.message : String(err),
-    };
-    return snapshot;
+    try {
+      const live = hydrate(await fetchJson<SiteData>(config.readApiUrl, attempt.timeoutMs));
+      if (!Array.isArray(live.games) || live.games.length === 0) {
+        throw new Error('Live API returned invalid or empty games');
+      }
+      const ageHeader = live.generatedAt ? new Date(live.generatedAt).getTime() : Date.now();
+      meta = {
+        mode: 'live',
+        loadedAt: Date.now(),
+        liveAgeSec: Math.max(0, Math.round((Date.now() - ageHeader) / 1000)),
+        error: null,
+      };
+      return live;
+    } catch (err) {
+      lastErr = err;
+    }
   }
+  meta = {
+    mode: 'snapshot',
+    loadedAt: Date.now(),
+    liveAgeSec: null,
+    error: lastErr instanceof Error ? lastErr.message : String(lastErr ?? 'Live fetch failed'),
+  };
+  return snapshot;
 }
 
 export function buildGameById(games: Game[]): Record<string, Game> {

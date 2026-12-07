@@ -682,6 +682,7 @@ select,
 .drawer-backdrop {
   position: absolute;
   inset: 0;
+  z-index: 0;
   border: none;
   background: rgba(2, 6, 23, 0.55);
   cursor: pointer;
@@ -689,6 +690,7 @@ select,
 
 .drawer-inner {
   position: absolute;
+  z-index: 1;
   right: 0;
   top: 0;
   height: 100%;
@@ -699,6 +701,7 @@ select,
   overflow: auto;
   box-shadow: var(--shadow);
   color: var(--text);
+  pointer-events: auto;
 }
 
 .drawer-head {
