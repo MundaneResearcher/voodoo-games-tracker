@@ -166,6 +166,7 @@ function updateListValues(kind, values) {
 }
 
 function getChangeLogRows_(limit) {
+  assertAdmin_();
   var sh = ensureChangeLogSheet_();
   var last = sh.getLastRow();
   if (last < 2) return [];
@@ -184,6 +185,7 @@ function getChangeLogRows_(limit) {
 }
 
 function ensureChangeLogSheet_() {
+  assertAdmin_();
   var ss = getSpreadsheet_();
   var sh = ss.getSheetByName(TAB_CHANGE_LOG);
   if (!sh) {
@@ -194,11 +196,13 @@ function ensureChangeLogSheet_() {
 }
 
 function logChange_(action, id, field, oldVal, newVal) {
+  assertAdmin_();
   var sh = ensureChangeLogSheet_();
   sh.appendRow([new Date(), action, id, field, oldVal, newVal]);
 }
 
-function assertAdmin_() {
-  var email = Session.getActiveUser().getEmail();
-  if (!email) throw new Error('Sign in with your Google account to use admin.');
+/** Client-callable change log (google.script.run cannot rely on trailing underscore). */
+function getChangeLog(limit) {
+  assertAdmin_();
+  return getChangeLogRows_(limit || 50);
 }

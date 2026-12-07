@@ -1,11 +1,14 @@
 /**
- * Web app entry — use two deployments (see DEPLOY.md):
- * - Public read API: default URL, Anyone, execute as owner → returns JSON only for view=api
- * - Admin panel: second URL with view=admin, Only myself, execute as user
+ * Web app entry — two deployments (see DEPLOY.md).
+ * Public: default doGet → read-only JSON only. view=admin requires owner sign-in or "Not authorized".
+ * Admin UI and google.script.run writes require isAuthorizedAdmin_() (active user === OWNER_EMAIL).
  */
 function doGet(e) {
   var view = (e && e.parameter && e.parameter.view) || 'api';
   if (view === 'admin') {
+    if (!isAuthorizedAdmin_()) {
+      return notAuthorizedHtml_();
+    }
     return HtmlService.createTemplateFromFile('Admin')
       .evaluate()
       .setTitle('Voodoo Games Tracker — Admin')
@@ -14,4 +17,4 @@ function doGet(e) {
   return publicApiResponse_();
 }
 
-/** No doPost on public deployment — writes go through Admin HtmlService (google.script.run). */
+/** No doPost — public deployment must stay read-only via HTTP. */
