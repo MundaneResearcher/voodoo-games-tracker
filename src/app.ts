@@ -1,4 +1,4 @@
-import type { AppState, Family, Game, HistoryEvent, SiteData, TimelineEvent } from './types';
+import type { AppState, Family, Game, HistoryEvent, SiteData, TimelineEvent, ViewId } from './types';
 import { loadState, navigate, syncState } from './router';
 import { statusColor } from './statusColors';
 import {
@@ -31,6 +31,7 @@ import {
   renderFamilyOverviewCard,
   type FamilyRenderCtx,
 } from './familyView';
+import { renderActiveFiltersBar } from './activeFilters';
 
 let site: SiteData;
 let state: AppState;
@@ -121,6 +122,14 @@ function weekKey(dateStr: string): string {
   const monday = new Date(d);
   monday.setUTCDate(d.getUTCDate() - ((day + 6) % 7));
   return monday.toISOString().slice(0, 10);
+}
+
+function gameFeedTotal(): number {
+  return site.gameRowCount ?? site.games.length;
+}
+
+function activeFiltersHtml(view: ViewId): string {
+  return renderActiveFiltersBar(view, state, esc);
 }
 
 function gameFamilyCount(): number {
@@ -326,6 +335,7 @@ function renderDashboard(): string {
       <div class="stat"><span class="stat-n" data-count="${goodPot}">${goodPot}</span><span class="stat-l">Good potential</span></div>
       <div class="stat"><span class="stat-n" data-count="${meetings}">${meetings}</span><span class="stat-l">Review meetings</span></div>
     </div>
+    ${activeFiltersHtml('dashboard')}
     <p class="toolbar" style="margin-top:0.75rem">
       <button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: state.view })}'>★ ${state.goodPotentialOnly ? 'Showing good potential only' : 'Filter: good potential only'}</button>
     </p>
@@ -375,6 +385,7 @@ function renderTimeline(): string {
       </label>
       <button type="button" class="btn secondary" id="tl-clear">Clear dates</button>
     </div>
+    ${activeFiltersHtml('timeline')}
     ${keys.length === 0 ? '<p class="muted">No events in this range.</p>' : ''}
     ${keys
       .map((k) => {
@@ -396,8 +407,9 @@ function renderGames(): string {
     <h2>All games</h2>
     <p class="muted">Every sheet row in the feed (${site.gameRowCount ?? site.games.length} games) — search and filter like the rest of the site.</p>
     <input type="search" id="games-search" class="search-input" placeholder="Search ID, name, people, family…" autocomplete="off" spellcheck="false" value="${esc(q)}" />
+    ${activeFiltersHtml('games')}
   <p class="toolbar">
-    <span class="muted small">${games.length} shown</span>
+    <span class="muted small">${games.length} shown of ${gameFeedTotal()}</span>
     <button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'games' })}'>★ Good potential only</button>
   </p>
     <div class="chip-row status-filter-row">
@@ -466,6 +478,7 @@ function renderPipeline(): string {
   return `<section class="panel">
     <h2>Status pipeline</h2>
     <p class="muted">Kanban by status — click a column header to filter.</p>
+    ${activeFiltersHtml('pipeline')}
     ${state.status ? `<p>Filter: ${statusPill(state.status)} <button type="button" class="linkish" data-nav='${JSON.stringify({ status: null })}'>Show all columns</button></p>` : ''}
     <p class="toolbar">${sortToolbarHtml('pipeline')}<button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'pipeline' })}'>★ Good potential only</button></p>
     <div class="kanban-board">${columns.join('')}</div>
@@ -541,11 +554,11 @@ function renderFamilies(): string {
     <h2>Version families</h2>
     <p class="muted">One card per game line — open a family for the version graph (Previous/Next links).</p>
     <input type="search" id="families-search" class="search-input" placeholder="Search family, version, maker, ID…" autocomplete="off" spellcheck="false" value="${esc(q)}" />
+    ${activeFiltersHtml('families')}
     <p class="toolbar">
-      <span class="muted small">${famList.length} shown</span>
+      <span class="muted small">${famList.length} shown of ${site.families.length}</span>
       ${sortToolbarHtml('families')}
       <button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'families' })}'>★ Good potential only</button>
-      ${state.person ? `<button type="button" class="btn secondary" data-nav='${JSON.stringify({ person: null, view: 'families' })}'>Maker: ${esc(state.person)} ×</button>` : ''}
     </p>
     <div class="chip-row status-filter-row">
       <button type="button" class="chip${!state.status ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'families', status: null })}'>All statuses</button>
@@ -586,6 +599,7 @@ function renderPeople(): string {
   const sel = state.person ? site.people.find((p) => p.name === state.person) : null;
   return `<section class="panel">
     <h2>Teammates</h2>
+    ${activeFiltersHtml('people')}
     <div class="people-grid">
       ${site.people
         .map((p) => {
@@ -628,6 +642,7 @@ function renderFilters(): string {
   return `<section class="panel">
     <h2>Genre &amp; mechanic filters</h2>
     <p class="muted">Tags from the sheet; overrides live in <code>data/tags.json</code>. Derived tags are marked.</p>
+    ${activeFiltersHtml('filters')}
     <h3>Genre</h3>
     <div class="chip-row">${site.genres.map((g) => `<button type="button" class="chip${state.genre === g ? ' active' : ''}" data-nav='${JSON.stringify({ genre: g, view: 'filters' })}'>${esc(g)}</button>`).join('')}</div>
     <h3>Mechanic</h3>
@@ -643,6 +658,7 @@ function renderThemes(): string {
   return `<section class="panel">
     <h2>Reason themes</h2>
     <p class="muted">Grouped from Voodoo review meeting feedback.</p>
+    ${activeFiltersHtml('themes')}
     <div class="chip-row">${site.reasonThemes.map((t) => `<button type="button" class="chip${state.theme === t.label ? ' active' : ''}" data-nav='${JSON.stringify({ theme: t.label, view: 'themes' })}'>${esc(t.label)} (${t.count})</button>`).join('')}</div>
     <ul class="theme-list">${filtered.map((t) => `<li><strong>${esc(t.label)}</strong> — ${t.count} mentions <span class="muted">e.g. ${t.examples.map(esc).join(', ')}</span></li>`).join('')}</ul>
   </section>`;
@@ -672,6 +688,7 @@ function renderBuilds(): string {
   return `<section class="panel">
     <h2>Build types</h2>
     <p class="muted">Derived from itch, Drive APK, web, and repo links.</p>
+    ${activeFiltersHtml('builds')}
     <div class="chip-row">${site.buildTypes.map((b) => `<button type="button" class="chip${state.buildType === b ? ' active' : ''}" data-nav='${JSON.stringify({ buildType: b, view: 'builds' })}'>${esc(b)}</button>`).join('')}</div>
     ${state.buildType ? `${sortToolbarHtml('builds')}<div class="card-grid">${sortedGames(filterGames(), 'builds').map(gameCard).join('')}</div>` : ''}
   </section>`;
@@ -710,6 +727,7 @@ function renderSearch(): string {
     <h2>Search</h2>
     <p class="muted">Press <kbd>/</kbd> or <kbd>Ctrl+K</kbd> anywhere. <span id="search-query-label">Query: <strong>${esc(q || '(empty)')}</strong></span></p>
     <input type="search" id="global-search" class="search-input" placeholder="Games, people, links, meeting notes…" autocomplete="off" spellcheck="false" />
+    ${activeFiltersHtml('search')}
     <div id="search-results">${renderSearchResultsHtml(q)}</div>
   </section>`;
 }
