@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:09:23.879Z",
+  "generatedAt": "2026-12-07T05:23:08.625Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -16,15 +16,17 @@
   "statusCounts": {
     "New Proposal": 5,
     "To Validate": 3,
-    "Green Lit": 7,
-    "Iterate": 9,
-    "Shelved": 20,
-    "Not Submitted": 76,
+    "Green Lit": 6,
+    "Iterate": 6,
+    "Shelved": 18,
+    "Not Submitted": 75,
     "In development": 0,
     "Prototype ready": 0,
     "In QA": 0,
     "On hold": 0
   },
+  "familyCount": 113,
+  "gameRowCount": 120,
   "games": [
     {
       "id": "VD-001",
@@ -10033,7 +10035,18 @@
           "status": "Shelved",
           "statusSince": "2026-11-19"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-014",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": true,
+      "pitch": "Drag to slide the log, bounce the ball into a marching stickman army; every kill bursts out a new ball; smash the castle.",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
+      "firstVersionDate": "2026-11-19"
     },
     {
       "familyKey": "Atomix",
@@ -10047,7 +10060,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-087",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-15"
     },
     {
       "familyKey": "Avalanche Ridge",
@@ -10061,7 +10085,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-115",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Balloon Garden",
@@ -10075,7 +10110,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-030",
+      "versionCount": 1,
+      "madeBy": [
+        "Hafiz Airash"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Balloon Pop",
@@ -10089,7 +10135,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-037",
+      "versionCount": 1,
+      "madeBy": [
+        "Hassaan Mustafa"
+      ],
+      "onOfficialList": true,
+      "pitch": "Mostly a pool-table mechanic with just a cue ball; Voodoo said it was cluttered and had little decision-making.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-16"
     },
     {
       "familyKey": "Bead Break",
@@ -10103,7 +10160,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-068",
+      "versionCount": 1,
+      "madeBy": [
+        "Sheryar Javed"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Blast and Deliver",
@@ -10117,7 +10185,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-119",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Bloom Guard",
@@ -10131,7 +10210,18 @@
           "status": "Green Lit",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Green Lit",
+      "representativeId": "VD-018",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Voodoo phase-1 concept for which Brainstormer was asked to create files (no published build found).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Breeze Pop",
@@ -10145,7 +10235,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-009",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Fan-and-bubble puzzle: steer falling bubbles into hoops with placed fans.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Busted",
@@ -10159,7 +10260,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-033",
+      "versionCount": 1,
+      "madeBy": [
+        "Abdus Sami"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Cannon Car Paint",
@@ -10173,7 +10285,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-043",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Turned down by Voodoo because it was not a puzzle.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-15"
     },
     {
       "familyKey": "Cargo Tetris 3D",
@@ -10187,7 +10310,18 @@
           "status": "Iterate",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Iterate",
+      "representativeId": "VD-017",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": true,
+      "pitch": "Pack the truck: drop crates, mind fragile boxes, keep it balanced.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Chameleon Escape",
@@ -10201,7 +10335,18 @@
           "status": "Shelved",
           "statusSince": "2026-11-19"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-049",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmed"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
+      "firstVersionDate": "2026-10-15"
     },
     {
       "familyKey": "Clockwork Lock",
@@ -10215,7 +10360,18 @@
           "status": "New Proposal",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "New Proposal",
+      "representativeId": "VD-023",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Cogtune",
@@ -10229,7 +10385,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-031",
+      "versionCount": 1,
+      "madeBy": [
+        "Sheryar Javed"
+      ],
+      "onOfficialList": true,
+      "pitch": "Gear / cog puzzle; Voodoo said it was too close to Cogs and played like single-solution guessing.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-19"
     },
     {
       "familyKey": "Cookie Shift",
@@ -10257,7 +10424,20 @@
           "status": "Shelved",
           "statusSince": "2026-11-26"
         }
-      ]
+      ],
+      "status": "Green Lit",
+      "representativeId": "VD-059",
+      "versionCount": 3,
+      "madeBy": [
+        "Zaigham",
+        "Mohammad Salman",
+        "Suleman Javaid"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
+      "firstVersionDate": "2026-11-19"
     },
     {
       "familyKey": "Cookie Shift (Fahad itch)",
@@ -10271,7 +10451,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-118",
+      "versionCount": 1,
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Cookie Shift Classic",
@@ -10285,7 +10476,18 @@
           "status": "To Validate",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "To Validate",
+      "representativeId": "VD-069",
+      "versionCount": 1,
+      "madeBy": [
+        "Unknown"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Cookie Shift Saturated",
@@ -10299,7 +10501,18 @@
           "status": "To Validate",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "To Validate",
+      "representativeId": "VD-070",
+      "versionCount": 1,
+      "madeBy": [
+        "Unknown"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Cookie Shift Super",
@@ -10313,7 +10526,18 @@
           "status": "To Validate",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "To Validate",
+      "representativeId": "VD-071",
+      "versionCount": 1,
+      "madeBy": [
+        "Unknown"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Cookie Shift V3 (Salman itch)",
@@ -10327,7 +10551,18 @@
           "status": "Shelved",
           "statusSince": "2026-11-26"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-058",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": true,
+      "pitch": "Shelved Cookie Shift V3 prototype on Salman Javaid15's itch account (cookie-shifter3). This is not the green-lit APK.",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
+      "firstVersionDate": "2026-11-26"
     },
     {
       "familyKey": "Cookie Shift V5 (APK)",
@@ -10341,7 +10576,18 @@
           "status": "Green Lit",
           "statusSince": "2026-12-03"
         }
-      ]
+      ],
+      "status": "Green Lit",
+      "representativeId": "VD-050",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": true,
+      "pitch": "Green-lit Cookie Shift Unity Android APK build (pasted list called it V3 APK; Notion calls it V5 APK); official link is a Google Drive folder.",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
+      "firstVersionDate": "2026-12-03"
     },
     {
       "familyKey": "Corner Thief",
@@ -10355,7 +10601,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-098",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Cover The Shape",
@@ -10369,7 +10626,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-101",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmed"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Crack Down",
@@ -10383,7 +10651,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-116",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Crowd Fold",
@@ -10397,7 +10676,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-026",
+      "versionCount": 1,
+      "madeBy": [
+        "Saad Aamir"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Dam Breaker",
@@ -10411,7 +10701,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-114",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Domino Gap",
@@ -10432,7 +10733,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-091",
+      "versionCount": 2,
+      "madeBy": [
+        "Osama"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-22"
     },
     {
       "familyKey": "Dots And Boxes",
@@ -10446,7 +10758,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-105",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "ESCAPEMENT",
@@ -10460,7 +10783,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-085",
+      "versionCount": 1,
+      "madeBy": [
+        "Sheryar Javed"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-15"
     },
     {
       "familyKey": "FlipSide",
@@ -10474,7 +10808,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-045",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Frost and Fold",
@@ -10488,7 +10833,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-080",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "Frostworks",
@@ -10502,7 +10858,18 @@
           "status": "Iterate",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Iterate",
+      "representativeId": "VD-015",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": true,
+      "pitch": "Freeze flowing water into stepping stones across 20 puzzle rooms.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Fuse Fiesta",
@@ -10516,7 +10883,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-095",
+      "versionCount": 1,
+      "madeBy": [
+        "Nouman Amjad"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Ghost Train",
@@ -10530,7 +10908,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-108",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Glass Loop",
@@ -10544,7 +10933,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-089",
+      "versionCount": 1,
+      "madeBy": [
+        "Abdus Sami"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-16"
     },
     {
       "familyKey": "Gummy Trail",
@@ -10558,7 +10958,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-065",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Hachling Eggs",
@@ -10572,7 +10983,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-062",
+      "versionCount": 1,
+      "madeBy": [
+        "Mohsin Zulfiqar"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Herd Up",
@@ -10586,7 +11008,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-112",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Swipe the sheepdog and herd the flock into the barn.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Hex Exit",
@@ -10600,7 +11033,18 @@
           "status": "Shelved",
           "statusSince": "2026-11-19"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-057",
+      "versionCount": 1,
+      "madeBy": [
+        "Ammar Ali"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
+      "firstVersionDate": "2026-11-18"
     },
     {
       "familyKey": "Hop Hop",
@@ -10621,7 +11065,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-03"
         }
-      ]
+      ],
+      "status": "Iterate",
+      "representativeId": "VD-055",
+      "versionCount": 2,
+      "madeBy": [
+        "Haris Warraich"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
+      "firstVersionDate": "2026-11-20"
     },
     {
       "familyKey": "Ice Crush Harbor",
@@ -10635,7 +11090,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-005",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle prototype, later rebuilt in a 2.5D Voodoo art style.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Jelly bounce bite",
@@ -10649,7 +11115,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-088",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-15"
     },
     {
       "familyKey": "Kaleido Fit",
@@ -10663,7 +11140,18 @@
           "status": "New Proposal",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "New Proposal",
+      "representativeId": "VD-022",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Kibimon",
@@ -10677,7 +11165,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-032",
+      "versionCount": 1,
+      "madeBy": [
+        "Sheryar Javed"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-20"
     },
     {
       "familyKey": "Lane Lock",
@@ -10691,7 +11190,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-008",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle prototype set around parking / floors / an elevator, later flagged as visually confusing.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-26"
     },
     {
       "familyKey": "Lantern Cut",
@@ -10705,7 +11215,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-003",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": true,
+      "pitch": "Pumpkin-carving puzzle prototype.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Lantern Lighter",
@@ -10719,7 +11240,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-111",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Lily Hop",
@@ -10733,7 +11265,18 @@
           "status": "Iterate",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Iterate",
+      "representativeId": "VD-016",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": true,
+      "pitch": "Catch flies and find your way home across 20 sinking lily-pad puzzles.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Loop Cat",
@@ -10747,7 +11290,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-035",
+      "versionCount": 1,
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-22"
     },
     {
       "familyKey": "Magnet Lab",
@@ -10761,7 +11315,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-075",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-13"
     },
     {
       "familyKey": "magnet Shape puzzle",
@@ -10775,7 +11340,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-097",
+      "versionCount": 1,
+      "madeBy": [
+        "Hafiz Airash"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Magnetic Zen Garden",
@@ -10789,7 +11365,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-099",
+      "versionCount": 1,
+      "madeBy": [
+        "Abdullah"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Maze Card Path",
@@ -10803,7 +11390,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-104",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Morph and Fit",
@@ -10817,7 +11415,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-077",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "Neon Hoop Rush",
@@ -10831,7 +11440,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-110",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "number tile",
@@ -10845,7 +11465,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-120",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmed"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "One-Stroke Draw",
@@ -10859,7 +11490,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-103",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Orbit Escape",
@@ -10873,7 +11515,18 @@
           "status": "New Proposal",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "New Proposal",
+      "representativeId": "VD-019",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "One of six Instagram-inspired concept mockups; called the visually strongest of the set.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Orbit Order",
@@ -10887,7 +11540,18 @@
           "status": "New Proposal",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "New Proposal",
+      "representativeId": "VD-020",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Pack & Ship",
@@ -10901,7 +11565,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-007",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Delivery-warehouse packing / shipping puzzle (current itch title).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-26"
     },
     {
       "familyKey": "Pack Rat",
@@ -10915,7 +11590,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-113",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Grab cheese, stay slim enough for the gaps, haul it home.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Paint Spill",
@@ -10929,7 +11615,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-039",
+      "versionCount": 1,
+      "madeBy": [
+        "Raheel Javed"
+      ],
+      "onOfficialList": true,
+      "pitch": "Colour-spill puzzle; Voodoo shelved it and encouraged a containment or expansion pivot with a different theme and deeper mechanics.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-13"
     },
     {
       "familyKey": "Perspective Puzzle",
@@ -10943,7 +11640,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-028",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Petal Drop",
@@ -10957,7 +11665,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-100",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahtasham Abid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Petal Turn",
@@ -10978,7 +11697,18 @@
           "status": "Green Lit",
           "statusSince": "2026-12-03"
         }
-      ]
+      ],
+      "status": "Green Lit",
+      "representativeId": "VD-051",
+      "versionCount": 2,
+      "madeBy": [
+        "Hafiz Airash"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
+      "firstVersionDate": "2026-11-26"
     },
     {
       "familyKey": "Picture Turn Puzzle",
@@ -10992,7 +11722,18 @@
           "status": "Shelved",
           "statusSince": "2026-11-19"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-056",
+      "versionCount": 1,
+      "madeBy": [
+        "Hafiz Airash"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual puzzle",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
+      "firstVersionDate": "2026-11-19"
     },
     {
       "familyKey": "Pocket Bloom",
@@ -11006,7 +11747,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-079",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "Pocket Bloom2",
@@ -11020,7 +11772,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-078",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "POP POP PALS",
@@ -11034,7 +11797,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-102",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahtasham Abid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Popfinity",
@@ -11048,7 +11822,18 @@
           "status": "Green Lit",
           "statusSince": "2026-12-03"
         }
-      ]
+      ],
+      "status": "Green Lit",
+      "representativeId": "VD-053",
+      "versionCount": 1,
+      "madeBy": [
+        "Hafiz Airash"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
+      "firstVersionDate": "2026-12-03"
     },
     {
       "familyKey": "Porch Lights",
@@ -11062,7 +11847,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-006",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle prototype started after an Ice Crush-like idea needed a distinct mechanic.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-26"
     },
     {
       "familyKey": "Pufflink",
@@ -11076,7 +11872,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-029",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Puzzle Fit",
@@ -11090,7 +11897,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-067",
+      "versionCount": 1,
+      "madeBy": [
+        "Mohsin Zulfiqar"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-03"
     },
     {
       "familyKey": "Raft Up",
@@ -11104,7 +11922,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-047",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Rinse Lab",
@@ -11118,7 +11947,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-042",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Wash-bay game that failed to load in QA; Voodoo later turned it down as not a puzzle.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Ripple Rush",
@@ -11132,7 +11972,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-086",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-15"
     },
     {
       "familyKey": "Sand Spin",
@@ -11146,7 +11997,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-117",
+      "versionCount": 1,
+      "madeBy": [
+        "Haris Warraich"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Shadow Fit",
@@ -11160,7 +12022,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-025",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Shadow Fit 3D",
@@ -11174,7 +12047,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-027",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmed"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Shadow Shift",
@@ -11188,7 +12072,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-083",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "Shadow Shift 2",
@@ -11202,7 +12097,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-082",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "Shapes",
@@ -11216,7 +12122,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-084",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "Siren Rush",
@@ -11230,7 +12147,18 @@
           "status": "Green Lit",
           "statusSince": "2026-12-03"
         }
-      ]
+      ],
+      "status": "Green Lit",
+      "representativeId": "VD-052",
+      "versionCount": 1,
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
+      "firstVersionDate": "2026-12-03"
     },
     {
       "familyKey": "Slice & Settle",
@@ -11244,7 +12172,18 @@
           "status": "Shelved",
           "statusSince": "2026-11-19"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-048",
+      "versionCount": 1,
+      "madeBy": [
+        "Sheryar Javed"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
+      "firstVersionDate": "2026-11-18"
     },
     {
       "familyKey": "Slide Fit",
@@ -11258,7 +12197,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-094",
+      "versionCount": 1,
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-03"
     },
     {
       "familyKey": "Snacky Zoo",
@@ -11279,7 +12229,18 @@
           "status": "Iterate",
           "statusSince": "2026-12-03"
         }
-      ]
+      ],
+      "status": "Iterate",
+      "representativeId": "VD-054",
+      "versionCount": 2,
+      "madeBy": [
+        "Muhammad Salman"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
+      "firstVersionDate": "2026-11-26"
     },
     {
       "familyKey": "Spatula Stack",
@@ -11293,7 +12254,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-001",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle prototype published on Zaigham's itch account (page slug is still food-truck-stack).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-26"
     },
     {
       "familyKey": "Splash Chain",
@@ -11307,7 +12279,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-038",
+      "versionCount": 1,
+      "madeBy": [
+        "Nouman Amjad"
+      ],
+      "onOfficialList": true,
+      "pitch": "Rejected by Voodoo as too complex for a 5-second video, with high CPI and poor playtime in past tests.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-13"
     },
     {
       "familyKey": "Splash Chain Aqua",
@@ -11321,7 +12304,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-090",
+      "versionCount": 1,
+      "madeBy": [
+        "Nouman Amjad"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-11-04"
     },
     {
       "familyKey": "Splash Melt",
@@ -11335,7 +12329,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-109",
+      "versionCount": 1,
+      "madeBy": [
+        "Nouman Amjad"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Stack Down",
@@ -11349,7 +12354,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-066",
+      "versionCount": 1,
+      "madeBy": [
+        "Hafiz Airash"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Stamp Smash",
@@ -11363,7 +12379,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-106",
+      "versionCount": 1,
+      "madeBy": [
+        "Abdus Sami"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Star Trail",
@@ -11377,7 +12404,18 @@
           "status": "New Proposal",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "New Proposal",
+      "representativeId": "VD-021",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Starsling",
@@ -11391,7 +12429,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-076",
+      "versionCount": 1,
+      "madeBy": [
+        "Abdul Wahab"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-13"
     },
     {
       "familyKey": "Stitch Story",
@@ -11405,7 +12454,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-041",
+      "versionCount": 1,
+      "madeBy": [
+        "Raheel Javed"
+      ],
+      "onOfficialList": false,
+      "pitch": "Early QA front-runner among the first 22 office games tested (later official Voodoo decision not found).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Sugar Drop",
@@ -11419,7 +12479,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-064",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Suitcase Close",
@@ -11440,7 +12511,18 @@
           "status": "Iterate",
           "statusSince": "2026-11-26"
         }
-      ]
+      ],
+      "status": "Iterate",
+      "representativeId": "VD-011",
+      "versionCount": 2,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": true,
+      "pitch": "Pack the suitcase and close the lid, now with a shelf to fix mistakes.",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
+      "firstVersionDate": "2026-11-19"
     },
     {
       "familyKey": "Suitcase Story",
@@ -11454,7 +12536,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-092",
+      "versionCount": 1,
+      "madeBy": [
+        "Haris Warraich"
+      ],
+      "onOfficialList": false,
+      "pitch": "Pack smart. Pack everything. Zip it!",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-11-19"
     },
     {
       "familyKey": "Sum Snap",
@@ -11468,7 +12561,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-03"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-061",
+      "versionCount": 1,
+      "madeBy": [
+        "Mohsin Zulfiqar"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
+      "firstVersionDate": "2026-12-03"
     },
     {
       "familyKey": "Sum Trail",
@@ -11482,7 +12586,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-060",
+      "versionCount": 1,
+      "madeBy": [
+        "Sheryar Javed"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-03"
     },
     {
       "familyKey": "Sweet Rescue",
@@ -11496,7 +12611,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-044",
+      "versionCount": 1,
+      "madeBy": [
+        "Ammar Ali"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Switchback Post",
@@ -11510,7 +12636,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-093",
+      "versionCount": 1,
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-11-25"
     },
     {
       "familyKey": "Table Trouble",
@@ -11524,7 +12661,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-034",
+      "versionCount": 1,
+      "madeBy": [
+        "Abdus Sami"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Tangled Lights",
@@ -11538,7 +12686,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-063",
+      "versionCount": 1,
+      "madeBy": [
+        "Abdul Wahab"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-15"
     },
     {
       "familyKey": "THREAD & SHADOW",
@@ -11552,7 +12711,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-081",
+      "versionCount": 1,
+      "madeBy": [
+        "Suleman Javaid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-14"
     },
     {
       "familyKey": "Timber Spillway",
@@ -11566,7 +12736,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-046",
+      "versionCount": 1,
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
+      "onOfficialList": true,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-11-17"
     },
     {
       "familyKey": "TinyTrafficController",
@@ -11580,7 +12761,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-096",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahtasham Abid"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Trick-or-Treat Run",
@@ -11594,7 +12786,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-004",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle prototype from the October / Halloween idea set.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Tuft It",
@@ -11608,7 +12811,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-040",
+      "versionCount": 1,
+      "madeBy": [
+        "Raheel Javed"
+      ],
+      "onOfficialList": true,
+      "pitch": "Early QA lead pitch among the first 22 office games tested (later official Voodoo decision not found).",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-10-13"
     },
     {
       "familyKey": "Twin couriers",
@@ -11622,7 +12836,18 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-107",
+      "versionCount": 1,
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Vibe Drop",
@@ -11636,7 +12861,18 @@
           "status": "Shelved",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Shelved",
+      "representativeId": "VD-036",
+      "versionCount": 1,
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "onOfficialList": true,
+      "pitch": "Physics colour-drop game where a blower moves balls; Voodoo said the physics were unpredictable and favoured luck over strategy.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     },
     {
       "familyKey": "Wax Pop",
@@ -11650,12 +12886,27 @@
           "status": "Not Submitted",
           "statusSince": "2026-12-06"
         }
-      ]
+      ],
+      "status": "Not Submitted",
+      "representativeId": "VD-002",
+      "versionCount": 1,
+      "madeBy": [
+        "Zaigham"
+      ],
+      "onOfficialList": false,
+      "pitch": "Casual puzzle prototype; one of the first Voodoo concepts expanded into a full HTML5 spec.",
+      "daysInStatus": 2,
+      "statusSince": "2026-12-06",
+      "firstVersionDate": "2026-12-06"
     }
   ],
   "people": [
     {
       "name": "Abdul Wahab",
+      "familyKeys": [
+        "Starsling",
+        "Tangled Lights"
+      ],
       "gameIds": [
         "VD-063",
         "VD-076"
@@ -11678,6 +12929,9 @@
     },
     {
       "name": "Abdullah",
+      "familyKeys": [
+        "Magnetic Zen Garden"
+      ],
       "gameIds": [
         "VD-099"
       ],
@@ -11699,6 +12953,12 @@
     },
     {
       "name": "Abdus Sami",
+      "familyKeys": [
+        "Busted",
+        "Glass Loop",
+        "Stamp Smash",
+        "Table Trouble"
+      ],
       "gameIds": [
         "VD-033",
         "VD-034",
@@ -11723,6 +12983,15 @@
     },
     {
       "name": "Ahmad Mujahid Hussain",
+      "familyKeys": [
+        "Cannon Car Paint",
+        "Corner Thief",
+        "Crack Down",
+        "Ghost Train",
+        "Pufflink",
+        "Rinse Lab",
+        "Vibe Drop"
+      ],
       "gameIds": [
         "VD-029",
         "VD-036",
@@ -11750,6 +13019,12 @@
     },
     {
       "name": "Ahmed",
+      "familyKeys": [
+        "Chameleon Escape",
+        "Cover The Shape",
+        "Shadow Fit 3D",
+        "number tile"
+      ],
       "gameIds": [
         "VD-027",
         "VD-049",
@@ -11774,6 +13049,11 @@
     },
     {
       "name": "Ahtasham Abid",
+      "familyKeys": [
+        "POP POP PALS",
+        "Petal Drop",
+        "TinyTrafficController"
+      ],
       "gameIds": [
         "VD-096",
         "VD-100",
@@ -11797,6 +13077,10 @@
     },
     {
       "name": "Ammar Ali",
+      "familyKeys": [
+        "Hex Exit",
+        "Sweet Rescue"
+      ],
       "gameIds": [
         "VD-044",
         "VD-057"
@@ -11819,6 +13103,14 @@
     },
     {
       "name": "Fahad Shahbaz",
+      "familyKeys": [
+        "Cookie Shift (Fahad itch)",
+        "Loop Cat",
+        "Siren Rush",
+        "Slide Fit",
+        "Switchback Post",
+        "Timber Spillway"
+      ],
       "gameIds": [
         "VD-035",
         "VD-046",
@@ -11845,6 +13137,14 @@
     },
     {
       "name": "Hafiz Airash",
+      "familyKeys": [
+        "Balloon Garden",
+        "Petal Turn",
+        "Picture Turn Puzzle",
+        "Popfinity",
+        "Stack Down",
+        "magnet Shape puzzle"
+      ],
       "gameIds": [
         "VD-030",
         "VD-051",
@@ -11858,7 +13158,7 @@
         "New Proposal": 0,
         "To Validate": 0,
         "Green Lit": 2,
-        "Iterate": 1,
+        "Iterate": 0,
         "Shelved": 1,
         "Not Submitted": 3,
         "In development": 0,
@@ -11866,12 +13166,17 @@
         "In QA": 0,
         "On hold": 0
       },
-      "submitted": 4,
+      "submitted": 3,
       "greenLit": 2,
-      "hitRate": 50
+      "hitRate": 66.7
     },
     {
       "name": "Haris Warraich",
+      "familyKeys": [
+        "Hop Hop",
+        "Sand Spin",
+        "Suitcase Story"
+      ],
       "gameIds": [
         "VD-055",
         "VD-072",
@@ -11883,19 +13188,22 @@
         "To Validate": 0,
         "Green Lit": 0,
         "Iterate": 1,
-        "Shelved": 1,
+        "Shelved": 0,
         "Not Submitted": 2,
         "In development": 0,
         "Prototype ready": 0,
         "In QA": 0,
         "On hold": 0
       },
-      "submitted": 2,
+      "submitted": 1,
       "greenLit": 0,
       "hitRate": 0
     },
     {
       "name": "Hassaan Mustafa",
+      "familyKeys": [
+        "Balloon Pop"
+      ],
       "gameIds": [
         "VD-037"
       ],
@@ -11917,8 +13225,13 @@
     },
     {
       "name": "Mohammad Salman",
+      "familyKeys": [
+        "Cookie Shift"
+      ],
       "gameIds": [
-        "VD-012"
+        "VD-012",
+        "VD-013",
+        "VD-059"
       ],
       "statusCounts": {
         "New Proposal": 0,
@@ -11938,6 +13251,11 @@
     },
     {
       "name": "Mohsin Zulfiqar",
+      "familyKeys": [
+        "Hachling Eggs",
+        "Puzzle Fit",
+        "Sum Snap"
+      ],
       "gameIds": [
         "VD-061",
         "VD-062",
@@ -11961,6 +13279,9 @@
     },
     {
       "name": "Muhammad Salman",
+      "familyKeys": [
+        "Snacky Zoo"
+      ],
       "gameIds": [
         "VD-054",
         "VD-074"
@@ -11969,7 +13290,7 @@
         "New Proposal": 0,
         "To Validate": 0,
         "Green Lit": 0,
-        "Iterate": 2,
+        "Iterate": 1,
         "Shelved": 0,
         "Not Submitted": 0,
         "In development": 0,
@@ -11977,12 +13298,18 @@
         "In QA": 0,
         "On hold": 0
       },
-      "submitted": 2,
+      "submitted": 1,
       "greenLit": 0,
       "hitRate": 0
     },
     {
       "name": "Nouman Amjad",
+      "familyKeys": [
+        "Fuse Fiesta",
+        "Splash Chain",
+        "Splash Chain Aqua",
+        "Splash Melt"
+      ],
       "gameIds": [
         "VD-038",
         "VD-090",
@@ -12007,6 +13334,9 @@
     },
     {
       "name": "Osama",
+      "familyKeys": [
+        "Domino Gap"
+      ],
       "gameIds": [
         "VD-024",
         "VD-091"
@@ -12017,18 +13347,23 @@
         "Green Lit": 0,
         "Iterate": 0,
         "Shelved": 1,
-        "Not Submitted": 1,
+        "Not Submitted": 0,
         "In development": 0,
         "Prototype ready": 0,
         "In QA": 0,
         "On hold": 0
       },
-      "submitted": 1,
+      "submitted": 0,
       "greenLit": 0,
-      "hitRate": 0
+      "hitRate": null
     },
     {
       "name": "Raheel Javed",
+      "familyKeys": [
+        "Paint Spill",
+        "Stitch Story",
+        "Tuft It"
+      ],
       "gameIds": [
         "VD-039",
         "VD-040",
@@ -12052,6 +13387,9 @@
     },
     {
       "name": "Saad Aamir",
+      "familyKeys": [
+        "Crowd Fold"
+      ],
       "gameIds": [
         "VD-026"
       ],
@@ -12073,6 +13411,25 @@
     },
     {
       "name": "Sharjeel Hussain",
+      "familyKeys": [
+        "Atomix",
+        "Avalanche Ridge",
+        "Blast and Deliver",
+        "Dam Breaker",
+        "Dots And Boxes",
+        "Herd Up",
+        "Jelly bounce bite",
+        "Lantern Lighter",
+        "Magnet Lab",
+        "Maze Card Path",
+        "Neon Hoop Rush",
+        "One-Stroke Draw",
+        "Pack Rat",
+        "Perspective Puzzle",
+        "Raft Up",
+        "Shadow Fit",
+        "Twin couriers"
+      ],
       "gameIds": [
         "VD-025",
         "VD-028",
@@ -12110,6 +13467,14 @@
     },
     {
       "name": "Sheryar Javed",
+      "familyKeys": [
+        "Bead Break",
+        "Cogtune",
+        "ESCAPEMENT",
+        "Kibimon",
+        "Slice & Settle",
+        "Sum Trail"
+      ],
       "gameIds": [
         "VD-031",
         "VD-032",
@@ -12136,7 +13501,25 @@
     },
     {
       "name": "Suleman Javaid",
+      "familyKeys": [
+        "Cookie Shift",
+        "Cookie Shift V3 (Salman itch)",
+        "FlipSide",
+        "Frost and Fold",
+        "Gummy Trail",
+        "Morph and Fit",
+        "Pocket Bloom",
+        "Pocket Bloom2",
+        "Ripple Rush",
+        "Shadow Shift",
+        "Shadow Shift 2",
+        "Shapes",
+        "Sugar Drop",
+        "THREAD & SHADOW"
+      ],
       "gameIds": [
+        "VD-012",
+        "VD-013",
         "VD-045",
         "VD-058",
         "VD-059",
@@ -12155,9 +13538,9 @@
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
-        "Green Lit": 0,
+        "Green Lit": 1,
         "Iterate": 0,
-        "Shelved": 2,
+        "Shelved": 1,
         "Not Submitted": 12,
         "In development": 0,
         "Prototype ready": 0,
@@ -12165,11 +13548,16 @@
         "On hold": 0
       },
       "submitted": 2,
-      "greenLit": 0,
-      "hitRate": 0
+      "greenLit": 1,
+      "hitRate": 50
     },
     {
       "name": "Unknown",
+      "familyKeys": [
+        "Cookie Shift Classic",
+        "Cookie Shift Saturated",
+        "Cookie Shift Super"
+      ],
       "gameIds": [
         "VD-069",
         "VD-070",
@@ -12193,6 +13581,30 @@
     },
     {
       "name": "Zaigham",
+      "familyKeys": [
+        "Army Breaker",
+        "Bloom Guard",
+        "Breeze Pop",
+        "Cargo Tetris 3D",
+        "Clockwork Lock",
+        "Cookie Shift",
+        "Cookie Shift V5 (APK)",
+        "Frostworks",
+        "Ice Crush Harbor",
+        "Kaleido Fit",
+        "Lane Lock",
+        "Lantern Cut",
+        "Lily Hop",
+        "Orbit Escape",
+        "Orbit Order",
+        "Pack & Ship",
+        "Porch Lights",
+        "Spatula Stack",
+        "Star Trail",
+        "Suitcase Close",
+        "Trick-or-Treat Run",
+        "Wax Pop"
+      ],
       "gameIds": [
         "VD-001",
         "VD-002",
@@ -12217,13 +13629,14 @@
         "VD-021",
         "VD-022",
         "VD-023",
-        "VD-050"
+        "VD-050",
+        "VD-059"
       ],
       "statusCounts": {
         "New Proposal": 5,
         "To Validate": 0,
-        "Green Lit": 4,
-        "Iterate": 5,
+        "Green Lit": 3,
+        "Iterate": 4,
         "Shelved": 1,
         "Not Submitted": 9,
         "In development": 0,
@@ -12231,9 +13644,9 @@
         "In QA": 0,
         "On hold": 0
       },
-      "submitted": 9,
-      "greenLit": 4,
-      "hitRate": 44.4
+      "submitted": 7,
+      "greenLit": 3,
+      "hitRate": 42.9
     }
   ],
   "timelineEvents": [
@@ -12241,1659 +13654,2295 @@
       "date": "2026-12-06",
       "gameId": "VD-115",
       "gameName": "Avalanche Ridge",
+      "familyKey": "Avalanche Ridge",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-115",
+          "name": "Avalanche Ridge",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-030",
       "gameName": "Balloon Garden",
+      "familyKey": "Balloon Garden",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-030",
+          "name": "Balloon Garden",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-068",
       "gameName": "Bead Break",
+      "familyKey": "Bead Break",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-068",
+          "name": "Bead Break",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-119",
       "gameName": "Blast and Deliver",
+      "familyKey": "Blast and Deliver",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-119",
+          "name": "Blast and Deliver",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-018",
       "gameName": "Bloom Guard",
+      "familyKey": "Bloom Guard",
       "status": "Green Lit",
-      "label": "Status: Green Lit",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-018",
+          "name": "Bloom Guard",
+          "status": "Green Lit"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-009",
       "gameName": "Breeze Pop",
+      "familyKey": "Breeze Pop",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-009",
+          "name": "Breeze Pop",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-033",
       "gameName": "Busted",
+      "familyKey": "Busted",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-033",
+          "name": "Busted",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-017",
-      "gameName": "Cargo Tetris 3D (Suitcase Close V3)",
+      "gameName": "Cargo Tetris 3D",
+      "familyKey": "Cargo Tetris 3D",
       "status": "Iterate",
-      "label": "Status: Iterate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-017",
+          "name": "Cargo Tetris 3D (Suitcase Close V3)",
+          "status": "Iterate"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-023",
       "gameName": "Clockwork Lock",
+      "familyKey": "Clockwork Lock",
       "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-023",
+          "name": "Clockwork Lock",
+          "status": "New Proposal"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-118",
       "gameName": "Cookie Shift (Fahad itch)",
+      "familyKey": "Cookie Shift (Fahad itch)",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-118",
+          "name": "Cookie Shift (Fahad itch)",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-069",
       "gameName": "Cookie Shift Classic",
+      "familyKey": "Cookie Shift Classic",
       "status": "To Validate",
-      "label": "Status: To Validate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-069",
+          "name": "Cookie Shift Classic",
+          "status": "To Validate"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-070",
       "gameName": "Cookie Shift Saturated",
+      "familyKey": "Cookie Shift Saturated",
       "status": "To Validate",
-      "label": "Status: To Validate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-070",
+          "name": "Cookie Shift Saturated",
+          "status": "To Validate"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-071",
       "gameName": "Cookie Shift Super",
+      "familyKey": "Cookie Shift Super",
       "status": "To Validate",
-      "label": "Status: To Validate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-071",
+          "name": "Cookie Shift Super",
+          "status": "To Validate"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-098",
       "gameName": "Corner Thief",
+      "familyKey": "Corner Thief",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-098",
+          "name": "Corner Thief",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-101",
       "gameName": "Cover The Shape",
+      "familyKey": "Cover The Shape",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-101",
+          "name": "Cover The Shape",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-116",
       "gameName": "Crack Down",
+      "familyKey": "Crack Down",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-116",
+          "name": "Crack Down",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-026",
       "gameName": "Crowd Fold",
+      "familyKey": "Crowd Fold",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-026",
+          "name": "Crowd Fold",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-114",
       "gameName": "Dam Breaker",
+      "familyKey": "Dam Breaker",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-114",
+          "name": "Dam Breaker",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-105",
       "gameName": "Dots And Boxes",
+      "familyKey": "Dots And Boxes",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-105",
+          "name": "Dots And Boxes",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-045",
       "gameName": "FlipSide",
+      "familyKey": "FlipSide",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-045",
+          "name": "FlipSide",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-015",
       "gameName": "Frostworks",
+      "familyKey": "Frostworks",
       "status": "Iterate",
-      "label": "Status: Iterate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-015",
+          "name": "Frostworks",
+          "status": "Iterate"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-095",
       "gameName": "Fuse Fiesta",
+      "familyKey": "Fuse Fiesta",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-095",
+          "name": "Fuse Fiesta",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-108",
       "gameName": "Ghost Train",
+      "familyKey": "Ghost Train",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-108",
+          "name": "Ghost Train",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-065",
       "gameName": "Gummy Trail",
+      "familyKey": "Gummy Trail",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-065",
+          "name": "Gummy Trail",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-062",
       "gameName": "Hachling Eggs",
+      "familyKey": "Hachling Eggs",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-062",
+          "name": "Hachling Eggs",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-112",
       "gameName": "Herd Up",
+      "familyKey": "Herd Up",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-112",
+          "name": "Herd Up",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-005",
       "gameName": "Ice Crush Harbor",
+      "familyKey": "Ice Crush Harbor",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-005",
+          "name": "Ice Crush Harbor",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-022",
       "gameName": "Kaleido Fit",
+      "familyKey": "Kaleido Fit",
       "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-022",
+          "name": "Kaleido Fit",
+          "status": "New Proposal"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-003",
       "gameName": "Lantern Cut",
+      "familyKey": "Lantern Cut",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-003",
+          "name": "Lantern Cut",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-111",
       "gameName": "Lantern Lighter",
+      "familyKey": "Lantern Lighter",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-111",
+          "name": "Lantern Lighter",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-016",
       "gameName": "Lily Hop",
+      "familyKey": "Lily Hop",
       "status": "Iterate",
-      "label": "Status: Iterate",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-016",
+          "name": "Lily Hop",
+          "status": "Iterate"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-097",
       "gameName": "magnet Shape puzzle",
+      "familyKey": "magnet Shape puzzle",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-097",
+          "name": "magnet Shape puzzle",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-099",
       "gameName": "Magnetic Zen Garden",
+      "familyKey": "Magnetic Zen Garden",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-099",
+          "name": "Magnetic Zen Garden",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-104",
       "gameName": "Maze Card Path",
+      "familyKey": "Maze Card Path",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-104",
+          "name": "Maze Card Path",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-110",
       "gameName": "Neon Hoop Rush",
+      "familyKey": "Neon Hoop Rush",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-110",
+          "name": "Neon Hoop Rush",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-120",
       "gameName": "number tile",
+      "familyKey": "number tile",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-120",
+          "name": "number tile",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-103",
       "gameName": "One-Stroke Draw",
+      "familyKey": "One-Stroke Draw",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-103",
+          "name": "One-Stroke Draw",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-019",
       "gameName": "Orbit Escape",
+      "familyKey": "Orbit Escape",
       "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-019",
+          "name": "Orbit Escape",
+          "status": "New Proposal"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-020",
       "gameName": "Orbit Order",
+      "familyKey": "Orbit Order",
       "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-020",
+          "name": "Orbit Order",
+          "status": "New Proposal"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-113",
       "gameName": "Pack Rat",
+      "familyKey": "Pack Rat",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-113",
+          "name": "Pack Rat",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-028",
       "gameName": "Perspective Puzzle",
+      "familyKey": "Perspective Puzzle",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-028",
+          "name": "Perspective Puzzle",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-100",
       "gameName": "Petal Drop",
+      "familyKey": "Petal Drop",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-100",
+          "name": "Petal Drop",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-102",
       "gameName": "POP POP PALS",
+      "familyKey": "POP POP PALS",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-102",
+          "name": "POP POP PALS",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-029",
       "gameName": "Pufflink",
+      "familyKey": "Pufflink",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-029",
+          "name": "Pufflink",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-047",
       "gameName": "Raft Up",
+      "familyKey": "Raft Up",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-047",
+          "name": "Raft Up",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-042",
       "gameName": "Rinse Lab",
+      "familyKey": "Rinse Lab",
       "status": "Shelved",
-      "label": "Status: Shelved",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-042",
+          "name": "Rinse Lab",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-117",
       "gameName": "Sand Spin",
+      "familyKey": "Sand Spin",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-117",
+          "name": "Sand Spin",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-025",
       "gameName": "Shadow Fit",
+      "familyKey": "Shadow Fit",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-025",
+          "name": "Shadow Fit",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-027",
       "gameName": "Shadow Fit 3D",
+      "familyKey": "Shadow Fit 3D",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-027",
+          "name": "Shadow Fit 3D",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-109",
       "gameName": "Splash Melt",
+      "familyKey": "Splash Melt",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-109",
+          "name": "Splash Melt",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-066",
       "gameName": "Stack Down",
+      "familyKey": "Stack Down",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-066",
+          "name": "Stack Down",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-106",
       "gameName": "Stamp Smash",
+      "familyKey": "Stamp Smash",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-106",
+          "name": "Stamp Smash",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-021",
       "gameName": "Star Trail",
+      "familyKey": "Star Trail",
       "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-021",
+          "name": "Star Trail",
+          "status": "New Proposal"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-041",
       "gameName": "Stitch Story",
+      "familyKey": "Stitch Story",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-041",
+          "name": "Stitch Story",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-064",
       "gameName": "Sugar Drop",
+      "familyKey": "Sugar Drop",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-064",
+          "name": "Sugar Drop",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-044",
       "gameName": "Sweet Rescue",
+      "familyKey": "Sweet Rescue",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-044",
+          "name": "Sweet Rescue",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-034",
       "gameName": "Table Trouble",
+      "familyKey": "Table Trouble",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-034",
+          "name": "Table Trouble",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-096",
       "gameName": "TinyTrafficController",
+      "familyKey": "TinyTrafficController",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-096",
+          "name": "TinyTrafficController",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-004",
       "gameName": "Trick-or-Treat Run",
+      "familyKey": "Trick-or-Treat Run",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-004",
+          "name": "Trick-or-Treat Run",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-107",
       "gameName": "Twin couriers",
+      "familyKey": "Twin couriers",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-107",
+          "name": "Twin couriers",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-036",
       "gameName": "Vibe Drop",
+      "familyKey": "Vibe Drop",
       "status": "Shelved",
-      "label": "Status: Shelved",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-036",
+          "name": "Vibe Drop",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-002",
       "gameName": "Wax Pop",
+      "familyKey": "Wax Pop",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-04",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": null,
-      "label": "Link · Drive artifact",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-04",
-      "gameId": "VD-050",
-      "gameName": "Cookie Shift V5 (APK)",
-      "status": null,
-      "label": "Link · Drive artifact",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": null,
-      "label": "Link · Drive artifact",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-002",
+          "name": "Wax Pop",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-050",
       "gameName": "Cookie Shift V5 (APK)",
+      "familyKey": "Cookie Shift V5 (APK)",
       "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-055",
-      "gameName": "Hop Hop V2",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-050",
+          "name": "Cookie Shift V5 (APK)",
+          "status": "Green Lit"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-053",
-      "gameName": "Infinity (Popfinity)",
+      "gameName": "Popfinity",
+      "familyKey": "Popfinity",
       "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-051",
-      "gameName": "Petal Turn V2",
-      "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-053",
+          "name": "Popfinity",
+          "status": "Green Lit"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-067",
       "gameName": "Puzzle Fit",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Puzzle Fit",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-067",
+          "name": "Puzzle Fit",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-052",
       "gameName": "Siren Rush",
+      "familyKey": "Siren Rush",
       "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-052",
+          "name": "Siren Rush",
+          "status": "Green Lit"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-094",
       "gameName": "Slide Fit",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Slide Fit",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-054",
-      "gameName": "Snacky Zoo V2",
-      "status": "Iterate",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-094",
+          "name": "Slide Fit",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-061",
       "gameName": "Sum Snap",
+      "familyKey": "Sum Snap",
       "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-061",
+          "name": "Sum Snap",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-060",
       "gameName": "Sum Trail",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Sum Trail",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-02",
-      "gameId": "VD-023",
-      "gameName": "Clockwork Lock",
-      "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-02",
-      "gameId": "VD-022",
-      "gameName": "Kaleido Fit",
-      "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-02",
-      "gameId": "VD-019",
-      "gameName": "Orbit Escape",
-      "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-02",
-      "gameId": "VD-020",
-      "gameName": "Orbit Order",
-      "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-12-02",
-      "gameId": "VD-021",
-      "gameName": "Star Trail",
-      "status": "New Proposal",
-      "label": "Status: New Proposal",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-11-30",
-      "gameId": "VD-055",
-      "gameName": "Hop Hop V2",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
-      "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-013",
-      "gameName": "Cookie Shift V2",
-      "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-060",
+          "name": "Sum Trail",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-058",
       "gameName": "Cookie Shift V3 (Salman itch)",
+      "familyKey": "Cookie Shift V3 (Salman itch)",
       "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-058",
+          "name": "Cookie Shift V3 (Salman itch)",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-26",
-      "gameId": "VD-059",
-      "gameName": "Cookie Shift V4",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "gameId": "VD-051",
+      "gameName": "Petal Turn",
+      "familyKey": "Petal Turn",
+      "status": "Green Lit",
+      "label": "First version in family · 2 versions",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-073",
+          "name": "Petal Turn V1",
+          "status": "Iterate"
+        },
+        {
+          "id": "VD-051",
+          "name": "Petal Turn V2",
+          "status": "Green Lit"
+        }
+      ]
     },
     {
       "date": "2026-11-26",
-      "gameId": "VD-072",
-      "gameName": "Hop Hop V1",
+      "gameId": "VD-054",
+      "gameName": "Snacky Zoo",
+      "familyKey": "Snacky Zoo",
       "status": "Iterate",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-073",
-      "gameName": "Petal Turn V1",
-      "status": "Iterate",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-074",
-      "gameName": "Snacky Zoo V1",
-      "status": "Iterate",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-011",
-      "gameName": "Suitcase Close V2",
-      "status": "Iterate",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 2 versions",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-074",
+          "name": "Snacky Zoo V1",
+          "status": "Iterate"
+        },
+        {
+          "id": "VD-054",
+          "name": "Snacky Zoo V2",
+          "status": "Iterate"
+        }
+      ]
     },
     {
       "date": "2026-11-25",
       "gameId": "VD-093",
       "gameName": "Switchback Post",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Switchback Post",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-093",
+          "name": "Switchback Post",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-11-20",
-      "gameId": "VD-072",
-      "gameName": "Hop Hop V1",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "gameId": "VD-055",
+      "gameName": "Hop Hop",
+      "familyKey": "Hop Hop",
+      "status": "Iterate",
+      "label": "First version in family · 2 versions",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-072",
+          "name": "Hop Hop V1",
+          "status": "Iterate"
+        },
+        {
+          "id": "VD-055",
+          "name": "Hop Hop V2",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-014",
       "gameName": "Army Breaker",
+      "familyKey": "Army Breaker",
       "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-049",
-      "gameName": "Chameleon Escape",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-024",
-      "gameName": "Domino Gap",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-091",
-      "gameName": "Domino Gap V2",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-014",
+          "name": "Army Breaker",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-19",
-      "gameId": "VD-057",
-      "gameName": "Hex Exit",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "gameId": "VD-059",
+      "gameName": "Cookie Shift",
+      "familyKey": "Cookie Shift",
+      "status": "Green Lit",
+      "label": "First version in family · 3 versions",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-012",
+          "name": "Cookie Shift",
+          "status": "Green Lit"
+        },
+        {
+          "id": "VD-013",
+          "name": "Cookie Shift V2",
+          "status": "Green Lit"
+        },
+        {
+          "id": "VD-059",
+          "name": "Cookie Shift V4",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-056",
       "gameName": "Picture Turn Puzzle",
+      "familyKey": "Picture Turn Puzzle",
       "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-056",
+          "name": "Picture Turn Puzzle",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-19",
-      "gameId": "VD-048",
-      "gameName": "Slice & Settle",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-010",
+      "gameId": "VD-011",
       "gameName": "Suitcase Close",
+      "familyKey": "Suitcase Close",
       "status": "Iterate",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 2 versions",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-010",
+          "name": "Suitcase Close",
+          "status": "Iterate"
+        },
+        {
+          "id": "VD-011",
+          "name": "Suitcase Close V2",
+          "status": "Iterate"
+        }
+      ]
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-092",
       "gameName": "Suitcase Story",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
-      "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-18",
-      "gameId": "VD-045",
-      "gameName": "FlipSide",
+      "familyKey": "Suitcase Story",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-092",
+          "name": "Suitcase Story",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-11-18",
       "gameId": "VD-057",
       "gameName": "Hex Exit",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Hex Exit",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-057",
+          "name": "Hex Exit",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-18",
       "gameId": "VD-048",
       "gameName": "Slice & Settle",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Slice & Settle",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-17",
-      "gameId": "VD-018",
-      "gameName": "Bloom Guard",
-      "status": "Green Lit",
-      "label": "Status: Green Lit",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-048",
+          "name": "Slice & Settle",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-11-17",
       "gameId": "VD-046",
       "gameName": "Timber Spillway",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Timber Spillway",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-04",
-      "gameId": "VD-038",
-      "gameName": "Splash Chain",
-      "status": null,
-      "label": "Link · itch.io / web",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-046",
+          "name": "Timber Spillway",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-11-04",
       "gameId": "VD-090",
       "gameName": "Splash Chain Aqua",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Splash Chain Aqua",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-11-04",
-      "gameId": "VD-044",
-      "gameName": "Sweet Rescue",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-11-03",
-      "gameId": "VD-049",
-      "gameName": "Chameleon Escape",
-      "status": null,
-      "label": "Link · itch.io / web",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-10-27",
-      "gameId": "VD-009",
-      "gameName": "Breeze Pop",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-27",
-      "gameId": "VD-004",
-      "gameName": "Trick-or-Treat Run",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-27",
-      "gameId": "VD-002",
-      "gameName": "Wax Pop",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-26",
-      "gameId": "VD-005",
-      "gameName": "Ice Crush Harbor",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-090",
+          "name": "Splash Chain Aqua",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-008",
       "gameName": "Lane Lock",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Lane Lock",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-008",
+          "name": "Lane Lock",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-007",
       "gameName": "Pack & Ship",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Pack & Ship",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-007",
+          "name": "Pack & Ship",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-006",
       "gameName": "Porch Lights",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Porch Lights",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-006",
+          "name": "Porch Lights",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-001",
       "gameName": "Spatula Stack",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Spatula Stack",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-10-23",
-      "gameId": "VD-033",
-      "gameName": "Busted",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-23",
-      "gameId": "VD-034",
-      "gameName": "Table Trouble",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-001",
+          "name": "Spatula Stack",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-22",
-      "gameId": "VD-024",
+      "gameId": "VD-091",
       "gameName": "Domino Gap",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Domino Gap",
+      "status": "Shelved",
+      "label": "First version in family · 2 versions",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-024",
+          "name": "Domino Gap",
+          "status": "Shelved"
+        },
+        {
+          "id": "VD-091",
+          "name": "Domino Gap V2",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-22",
       "gameId": "VD-035",
       "gameName": "Loop Cat",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Loop Cat",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-035",
+          "name": "Loop Cat",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-10-20",
       "gameId": "VD-032",
       "gameName": "Kibimon",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
-      "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-10-20",
-      "gameId": "VD-038",
-      "gameName": "Splash Chain",
-      "status": null,
-      "label": "Link · Link",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-10-19",
-      "gameId": "VD-030",
-      "gameName": "Balloon Garden",
+      "familyKey": "Kibimon",
       "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-032",
+          "name": "Kibimon",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-19",
       "gameId": "VD-031",
       "gameName": "Cogtune",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Cogtune",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-10-19",
-      "gameId": "VD-029",
-      "gameName": "Pufflink",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-19",
-      "gameId": "VD-041",
-      "gameName": "Stitch Story",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-18",
-      "gameId": "VD-026",
-      "gameName": "Crowd Fold",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-18",
-      "gameId": "VD-028",
-      "gameName": "Perspective Puzzle",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-18",
-      "gameId": "VD-025",
-      "gameName": "Shadow Fit",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
-    },
-    {
-      "date": "2026-10-18",
-      "gameId": "VD-027",
-      "gameName": "Shadow Fit 3D",
-      "status": "Not Submitted",
-      "label": "Status: Not Submitted",
-      "type": "history",
-      "priority": 10,
-      "isExportNoise": true
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-031",
+          "name": "Cogtune",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-10-16",
       "gameId": "VD-037",
       "gameName": "Balloon Pop",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Balloon Pop",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-037",
+          "name": "Balloon Pop",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-10-16",
       "gameId": "VD-089",
       "gameName": "Glass Loop",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Glass Loop",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-089",
+          "name": "Glass Loop",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-087",
       "gameName": "Atomix",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Atomix",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-087",
+          "name": "Atomix",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-043",
       "gameName": "Cannon Car Paint",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Cannon Car Paint",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-043",
+          "name": "Cannon Car Paint",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-049",
       "gameName": "Chameleon Escape",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Chameleon Escape",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-049",
+          "name": "Chameleon Escape",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-085",
       "gameName": "ESCAPEMENT",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "ESCAPEMENT",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-085",
+          "name": "ESCAPEMENT",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-088",
       "gameName": "Jelly bounce bite",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Jelly bounce bite",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-088",
+          "name": "Jelly bounce bite",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-086",
       "gameName": "Ripple Rush",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Ripple Rush",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-086",
+          "name": "Ripple Rush",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-063",
       "gameName": "Tangled Lights",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Tangled Lights",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-063",
+          "name": "Tangled Lights",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-080",
       "gameName": "Frost and Fold",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Frost and Fold",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-080",
+          "name": "Frost and Fold",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-077",
       "gameName": "Morph and Fit",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Morph and Fit",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-077",
+          "name": "Morph and Fit",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-079",
       "gameName": "Pocket Bloom",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Pocket Bloom",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-079",
+          "name": "Pocket Bloom",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-078",
       "gameName": "Pocket Bloom2",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Pocket Bloom2",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-078",
+          "name": "Pocket Bloom2",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-083",
       "gameName": "Shadow Shift",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Shadow Shift",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-083",
+          "name": "Shadow Shift",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-082",
       "gameName": "Shadow Shift 2",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Shadow Shift 2",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-082",
+          "name": "Shadow Shift 2",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-084",
       "gameName": "Shapes",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Shapes",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-084",
+          "name": "Shapes",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-081",
       "gameName": "THREAD & SHADOW",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "THREAD & SHADOW",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-081",
+          "name": "THREAD & SHADOW",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-075",
       "gameName": "Magnet Lab",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Magnet Lab",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-075",
+          "name": "Magnet Lab",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-039",
       "gameName": "Paint Spill",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Paint Spill",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-039",
+          "name": "Paint Spill",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-038",
       "gameName": "Splash Chain",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Splash Chain",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-038",
+          "name": "Splash Chain",
+          "status": "Shelved"
+        }
+      ]
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-076",
       "gameName": "Starsling",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Starsling",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-076",
+          "name": "Starsling",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-040",
       "gameName": "Tuft It",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "familyKey": "Tuft It",
+      "status": "Shelved",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-040",
+          "name": "Tuft It",
+          "status": "Shelved"
+        }
+      ]
     }
   ],
   "recentTimeline": [
     {
-      "date": "2026-12-04",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": null,
-      "label": "Link · Drive artifact",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-04",
-      "gameId": "VD-050",
-      "gameName": "Cookie Shift V5 (APK)",
-      "status": null,
-      "label": "Link · Drive artifact",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": null,
-      "label": "Link · Drive artifact",
-      "type": "link",
-      "priority": 70,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-050",
-      "gameName": "Cookie Shift V5 (APK)",
-      "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-055",
-      "gameName": "Hop Hop V2",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-053",
-      "gameName": "Infinity (Popfinity)",
-      "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-051",
-      "gameName": "Petal Turn V2",
-      "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-067",
-      "gameName": "Puzzle Fit",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "date": "2026-12-06",
+      "gameId": "VD-115",
+      "gameName": "Avalanche Ridge",
+      "familyKey": "Avalanche Ridge",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-115",
+          "name": "Avalanche Ridge",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
-      "date": "2026-12-03",
-      "gameId": "VD-052",
-      "gameName": "Siren Rush",
-      "status": "Green Lit",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-094",
-      "gameName": "Slide Fit",
-      "status": null,
-      "label": "First posted on Teams",
-      "type": "posted",
+      "date": "2026-12-06",
+      "gameId": "VD-030",
+      "gameName": "Balloon Garden",
+      "familyKey": "Balloon Garden",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
       "priority": 80,
-      "isExportNoise": false
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-030",
+          "name": "Balloon Garden",
+          "status": "Not Submitted"
+        }
+      ]
     },
     {
-      "date": "2026-12-03",
-      "gameId": "VD-054",
-      "gameName": "Snacky Zoo V2",
+      "date": "2026-12-06",
+      "gameId": "VD-068",
+      "gameName": "Bead Break",
+      "familyKey": "Bead Break",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-068",
+          "name": "Bead Break",
+          "status": "Not Submitted"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-119",
+      "gameName": "Blast and Deliver",
+      "familyKey": "Blast and Deliver",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-119",
+          "name": "Blast and Deliver",
+          "status": "Not Submitted"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-018",
+      "gameName": "Bloom Guard",
+      "familyKey": "Bloom Guard",
+      "status": "Green Lit",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-018",
+          "name": "Bloom Guard",
+          "status": "Green Lit"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-009",
+      "gameName": "Breeze Pop",
+      "familyKey": "Breeze Pop",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-009",
+          "name": "Breeze Pop",
+          "status": "Not Submitted"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-033",
+      "gameName": "Busted",
+      "familyKey": "Busted",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-033",
+          "name": "Busted",
+          "status": "Not Submitted"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-017",
+      "gameName": "Cargo Tetris 3D",
+      "familyKey": "Cargo Tetris 3D",
       "status": "Iterate",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-017",
+          "name": "Cargo Tetris 3D (Suitcase Close V3)",
+          "status": "Iterate"
+        }
+      ]
     },
     {
-      "date": "2026-12-03",
-      "gameId": "VD-061",
-      "gameName": "Sum Snap",
-      "status": "Shelved",
-      "label": "Voodoo portfolio review",
-      "type": "meeting",
-      "priority": 100,
-      "isExportNoise": false
+      "date": "2026-12-06",
+      "gameId": "VD-023",
+      "gameName": "Clockwork Lock",
+      "familyKey": "Clockwork Lock",
+      "status": "New Proposal",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-023",
+          "name": "Clockwork Lock",
+          "status": "New Proposal"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-118",
+      "gameName": "Cookie Shift (Fahad itch)",
+      "familyKey": "Cookie Shift (Fahad itch)",
+      "status": "Not Submitted",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-118",
+          "name": "Cookie Shift (Fahad itch)",
+          "status": "Not Submitted"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-069",
+      "gameName": "Cookie Shift Classic",
+      "familyKey": "Cookie Shift Classic",
+      "status": "To Validate",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-069",
+          "name": "Cookie Shift Classic",
+          "status": "To Validate"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-070",
+      "gameName": "Cookie Shift Saturated",
+      "familyKey": "Cookie Shift Saturated",
+      "status": "To Validate",
+      "label": "First version in family · 1 version",
+      "type": "family",
+      "priority": 80,
+      "isExportNoise": false,
+      "versions": [
+        {
+          "id": "VD-070",
+          "name": "Cookie Shift Saturated",
+          "status": "To Validate"
+        }
+      ]
     }
   ],
   "dateCoverage": {
-    "withRealDate": 58,
+    "withRealDate": 51,
     "exportDateOnly": 62,
-    "total": 120
+    "total": 113,
+    "gameRowCount": 120
   },
   "genres": [
     "Arcade / hybrid-casual (paddle)",

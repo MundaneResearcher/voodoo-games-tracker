@@ -3,7 +3,14 @@ export interface SiteData {
   sourceSheet: string;
   statuses: string[];
   statusCounts: Record<string, number>;
-  dateCoverage: { withRealDate: number; exportDateOnly: number; total: number };
+  familyCount?: number;
+  gameRowCount?: number;
+  dateCoverage: {
+    withRealDate: number;
+    exportDateOnly: number;
+    total: number;
+    gameRowCount?: number;
+  };
   games: Game[];
   links: LinkRow[];
   meetings: Meeting[];
@@ -95,10 +102,20 @@ export interface Family {
   familyKey: string;
   gameIds: string[];
   statuses: { id: string; name: string; status: string; statusSince: string | null }[];
+  status: string;
+  representativeId: string;
+  versionCount: number;
+  madeBy: string[];
+  onOfficialList: boolean;
+  pitch?: string;
+  daysInStatus?: number | null;
+  statusSince?: string | null;
+  firstVersionDate?: string | null;
 }
 
 export interface PersonStats {
   name: string;
+  familyKeys: string[];
   gameIds: string[];
   statusCounts: Record<string, number>;
   submitted: number;
@@ -106,15 +123,23 @@ export interface PersonStats {
   hitRate: number | null;
 }
 
+export interface TimelineVersionRef {
+  id: string;
+  name: string;
+  status: string;
+}
+
 export interface TimelineEvent {
   date: string;
   gameId: string;
   gameName: string;
+  familyKey?: string;
   status: string | null;
   label: string;
   type: string;
   priority: number;
   isExportNoise: boolean;
+  versions?: TimelineVersionRef[];
 }
 
 export type ViewId =

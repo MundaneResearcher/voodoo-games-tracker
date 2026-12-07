@@ -89,6 +89,36 @@ for (const theme of ['light', 'dark']) {
   }
 }
 
+const sitePath = path.join(dist, 'data', 'site.json');
+if (existsSync(sitePath)) {
+  const site = JSON.parse(readFileSync(sitePath, 'utf8'));
+  const rows = site.gameRowCount ?? site.games?.length ?? 0;
+  const families = site.familyCount ?? site.families?.length ?? 0;
+  const statusSum = Object.values(site.statusCounts || {}).reduce((a, b) => a + b, 0);
+  if (families >= rows) {
+    console.error('FAIL family counts: expected families < rows', { families, rows });
+    failed = true;
+  }
+  if (statusSum !== families) {
+    console.error('FAIL family status sum', { statusSum, families });
+    failed = true;
+  }
+  for (const p of site.people || []) {
+    const fk = p.familyKeys?.length ?? 0;
+    const sc = Object.values(p.statusCounts || {}).reduce((a, b) => a + b, 0);
+    if (fk > 0 && sc !== fk) {
+      console.error('FAIL person family status sum', p.name, { fk, sc });
+      failed = true;
+    }
+  }
+  if (!failed) {
+    console.log('OK family rollup', { rows, families, statusSum });
+  }
+} else {
+  console.error('FAIL missing dist/data/site.json');
+  failed = true;
+}
+
 server.close();
 await browser.close();
 if (failed) process.exit(1);

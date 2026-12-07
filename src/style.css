@@ -336,6 +336,34 @@ body {
   box-shadow: var(--shadow);
 }
 
+.family-card {
+  cursor: pointer;
+}
+
+.version-badge {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.version-badge:hover {
+  border-color: var(--accent);
+}
+
+.timeline-versions {
+  margin-top: 0.35rem;
+}
+
+.timeline-version-list {
+  margin: 0.35rem 0 0 1rem;
+  padding: 0;
+  list-style: disc;
+}
+
 .game-card-top {
   display: flex;
   justify-content: space-between;

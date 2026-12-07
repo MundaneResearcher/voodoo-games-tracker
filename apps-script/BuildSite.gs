@@ -16,7 +16,9 @@ function sheetToObjects_(sheet) {
   return out;
 }
 function fetchJson_(url) {
-  return JSON.parse(UrlFetchApp.fetch(url, { muteHttpExceptions: true }).getContentText());
+  var res = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+  if (res.getResponseCode() >= 400) throw new Error('Fetch failed ' + url);
+  return JSON.parse(res.getContentText());
 }
 function buildSiteJson_() {
   var ss = getSpreadsheet_();
@@ -25,7 +27,13 @@ function buildSiteJson_() {
   var meetingsRaw = fetchJson_(REPO_RAW_BASE + 'meetings.json');
   var historyRaw = fetchJson_(REPO_RAW_BASE + 'game_history.json');
   var tags = fetchJson_(REPO_RAW_BASE + 'tags.json');
-  return buildSiteCore_({ gameRows: gameRows, linkRows: linkRows, meetingsRaw: meetingsRaw, historyRaw: historyRaw, tags: tags });
+  return buildSiteCore_({
+    gameRows: gameRows,
+    linkRows: linkRows,
+    meetingsRaw: meetingsRaw,
+    historyRaw: historyRaw,
+    tags: tags,
+  });
 }
 
 //#/usr/bin/env node
@@ -33,8 +41,6 @@ function buildSiteJson_() {
  * Transforms raw tracker CSV/JSON into public/data/site.json for the static site.
  * Strips private fields (emails, meet links, payment terms, etc.) at build time.
  */
-
-
 
 const STATUSES = [
   'New Proposal',
@@ -198,6 +204,102 @@ function versionFamilyKey(name) {
   return base || name;
 }
 
+/** Highest rank among all versions becomes the family status (not “latest row wins” unless tied low). */
+const STATUS_PRECEDENCE = {
+  'Green Lit': 100,
+  'In QA': 90,
+  'Prototype ready': 85,
+  'In development': 80,
+  'To Validate': 70,
+  Iterate: 60,
+  'On hold': 50,
+  'New Proposal': 40,
+  Shelved: 30,
+  'Not Submitted': 10,
+};
+
+function statusPrecedence(status) {
+  return STATUS_PRECEDENCE[normalizeStatus(status)] ?? 20;
+}
+
+function parseVersionIndex(name) {
+  const s = String(name);
+  let m = s.match(/\s+[Vv](\d+)(?:\.\d+)?\s*$/);
+  if (m) return parseInt(m[1], 10);
+  m = s.match(/\(.*?[Vv](\d+)/);
+  if (m) return parseInt(m[1], 10);
+  return 1;
+}
+
+function familyStatusForVersions(versionGames) {
+  let best = normalizeStatus(versionGames[0]?.status);
+  let bestRank = statusPrecedence(best);
+  for (const g of versionGames) {
+    const rank = statusPrecedence(g.status);
+    if (rank > bestRank) {
+      bestRank = rank;
+      best = g.status;
+    }
+  }
+  return best;
+}
+
+function pickRepresentativeGame(versionGames) {
+  return [...versionGames].sort((a, b) => {
+    const dv = parseVersionIndex(b.name) - parseVersionIndex(a.name);
+    if (dv !== 0) return dv;
+    return b.id.localeCompare(a.id, undefined, { numeric: true });
+  })[0];
+}
+
+function finalizeFamilies(families, gameById) {
+  for (const f of Object.values(families)) {
+    const versionGames = f.gameIds.map((id) => gameById[id]);
+    f.status = familyStatusForVersions(versionGames);
+    const rep = pickRepresentativeGame(versionGames);
+    f.representativeId = rep.id;
+    f.versionCount = f.gameIds.length;
+    f.madeBy = [...new Set(versionGames.flatMap((g) => g.madeBy))];
+    f.onOfficialList = Boolean(rep.onOfficialList);
+    f.pitch = rep.pitch || rep.genre || '';
+    f.daysInStatus = rep.daysInStatus ?? null;
+    f.statusSince = rep.statusSince ?? null;
+    const dates = versionGames.map((g) => g.anchorDate).filter(Boolean);
+    f.firstVersionDate = dates.length ? dates.sort()[0] : null;
+  }
+}
+
+function buildFamilyTimelineEvents(families, gameById, gameLevelEvents) {
+  const out = [];
+  for (const f of families) {
+    const idSet = new Set(f.gameIds);
+    const related = gameLevelEvents.filter((e) => idSet.has(e.gameId));
+    const firstDate =
+      f.firstVersionDate ||
+      (related.length ? related.map((e) => e.date).sort()[0] : null) ||
+      null;
+    if (!firstDate) continue;
+    const versionRollup = f.statuses.map((s) => ({
+      id: s.id,
+      name: s.name,
+      status: s.status,
+    }));
+    out.push({
+      date: firstDate,
+      gameId: f.representativeId,
+      gameName: f.familyKey,
+      familyKey: f.familyKey,
+      status: f.status,
+      label: `First version in family · ${f.versionCount} version${f.versionCount > 1 ? 's' : ''}`,
+      type: 'family',
+      priority: 80,
+      isExportNoise: false,
+      versions: versionRollup,
+    });
+  }
+  return out.sort((a, b) => b.date.localeCompare(a.date) || a.familyKey.localeCompare(b.familyKey));
+}
+
 function normalizePerson(raw) {
   if (!raw) return 'Unknown';
   return String(raw)
@@ -250,7 +352,7 @@ function submittedStatuses() {
   return new Set(['Green Lit', 'Iterate', 'Shelved', 'To Validate', 'In development', 'Prototype ready', 'In QA', 'On hold']);
 }
 
-export function buildSite(input) {
+function buildSiteCore_(input) {
   const gameRows = input.gameRows;
   const linkRows = input.linkRows;
   const meetingsRaw = input.meetingsRaw;
@@ -396,30 +498,7 @@ export function buildSite(input) {
       statusSince: gameById[id].statusSince,
     }));
   }
-
-  const submitted = submittedStatuses();
-  const people = {};
-  for (const g of games) {
-    for (const person of g.madeBy) {
-      if (!people[person]) {
-        people[person] = {
-          name: person,
-          gameIds: [],
-          statusCounts: Object.fromEntries(STATUSES.map((s) => [s, 0])),
-          submitted: 0,
-          greenLit: 0,
-        };
-      }
-      people[person].gameIds.push(g.id);
-      people[person].statusCounts[g.status] = (people[person].statusCounts[g.status] || 0) + 1;
-      if (submitted.has(g.status) && g.onOfficialList) people[person].submitted++;
-      if (g.status === 'Green Lit') people[person].greenLit++;
-    }
-  }
-  for (const p of Object.values(people)) {
-    p.hitRate = p.submitted > 0 ? Math.round((p.greenLit / p.submitted) * 1000) / 10 : null;
-    p.gameIds.sort();
-  }
+  const familyList = Object.values(families);
 
   const themeMap = tags.reasonThemeLabels || {};
   const reasonThemes = {};
@@ -546,14 +625,50 @@ export function buildSite(input) {
   }
 
   const timelineForCoverage = collapseTimeline(timelineRaw);
-  let withRealDate = 0;
-  let exportDateOnly = 0;
   for (const g of games) {
     const ge = timelineForCoverage.filter((e) => e.gameId === g.id);
     const real = ge.filter((e) => !e.isExportNoise);
     g.hasRealDate = real.length > 0;
     g.anchorDate = real.length ? real.map((e) => e.date).sort()[0] : ge.length ? ge[0].date : null;
-    if (g.hasRealDate) withRealDate++;
+  }
+  finalizeFamilies(families, gameById);
+
+  const submitted = submittedStatuses();
+  const people = {};
+  for (const f of familyList) {
+    const owners = new Set(f.madeBy);
+    for (const person of owners) {
+      if (!people[person]) {
+        people[person] = {
+          name: person,
+          familyKeys: [],
+          gameIds: [],
+          statusCounts: Object.fromEntries(STATUSES.map((s) => [s, 0])),
+          submitted: 0,
+          greenLit: 0,
+        };
+      }
+      if (people[person].familyKeys.includes(f.familyKey)) continue;
+      people[person].familyKeys.push(f.familyKey);
+      f.gameIds.forEach((id) => {
+        if (!people[person].gameIds.includes(id)) people[person].gameIds.push(id);
+      });
+      people[person].statusCounts[f.status] = (people[person].statusCounts[f.status] || 0) + 1;
+      if (submitted.has(f.status) && f.onOfficialList) people[person].submitted++;
+      if (f.status === 'Green Lit') people[person].greenLit++;
+    }
+  }
+  for (const p of Object.values(people)) {
+    p.hitRate = p.submitted > 0 ? Math.round((p.greenLit / p.submitted) * 1000) / 10 : null;
+    p.familyKeys.sort();
+    p.gameIds.sort();
+  }
+
+  let withRealDate = 0;
+  let exportDateOnly = 0;
+  for (const f of familyList) {
+    const anyReal = f.gameIds.some((id) => gameById[id].hasRealDate);
+    if (anyReal) withRealDate++;
     else exportDateOnly++;
   }
 
@@ -564,16 +679,14 @@ export function buildSite(input) {
       label: e.label || 'Update',
     }));
 
-  const timelineDisplay = finalizeTimeline(dropExportNoiseWhenBetterExists(timelineForCoverage));
-  const timelineEvents = timelineDisplay;
-  const recentSorted = [
-    ...timelineDisplay.filter((e) => !e.isExportNoise),
-    ...timelineDisplay.filter((e) => e.isExportNoise),
-  ];
-  const recentTimeline = recentSorted.slice(0, 12);
+  const gameTimelineDisplay = finalizeTimeline(dropExportNoiseWhenBetterExists(timelineForCoverage));
+  const timelineEvents = buildFamilyTimelineEvents(familyList, gameById, gameTimelineDisplay);
+  const recentTimeline = [...timelineEvents]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 12);
 
   const statusCounts = Object.fromEntries(STATUSES.map((s) => [s, 0]));
-  for (const g of games) statusCounts[g.status] = (statusCounts[g.status] || 0) + 1;
+  for (const f of familyList) statusCounts[f.status] = (statusCounts[f.status] || 0) + 1;
 
   const site = {
     generatedAt: new Date().toISOString(),
@@ -581,18 +694,21 @@ export function buildSite(input) {
       'https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit',
     statuses: STATUSES,
     statusCounts,
+    familyCount: familyList.length,
+    gameRowCount: games.length,
     games,
     links: links.filter((l) => !l.labelOnly || l.gameId),
     meetings,
     reasonThemes: Object.values(reasonThemes).sort((a, b) => b.count - a.count),
-    families: Object.values(families).sort((a, b) => a.familyKey.localeCompare(b.familyKey)),
+    families: familyList.sort((a, b) => a.familyKey.localeCompare(b.familyKey)),
     people: Object.values(people).sort((a, b) => a.name.localeCompare(b.name)),
     timelineEvents,
     recentTimeline,
     dateCoverage: {
       withRealDate,
       exportDateOnly,
-      total: games.length,
+      total: familyList.length,
+      gameRowCount: games.length,
     },
     genres: [...new Set(games.map((g) => g.genre))].filter(Boolean).sort(),
     mechanics: [...new Set(games.map((g) => g.mechanic))].filter(Boolean).sort(),

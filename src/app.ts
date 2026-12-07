@@ -1,4 +1,4 @@
-import type { AppState, Game, HistoryEvent, SiteData, TimelineEvent } from './types';
+import type { AppState, Family, Game, HistoryEvent, SiteData, TimelineEvent } from './types';
 import { loadState, navigate, syncState } from './router';
 import { statusColor } from './statusColors';
 import {
@@ -43,6 +43,21 @@ function weekKey(dateStr: string): string {
   return monday.toISOString().slice(0, 10);
 }
 
+function gameFamilyCount(): number {
+  return site.familyCount ?? site.families.length;
+}
+
+function filterFamilies(): Family[] {
+  let list = [...site.families];
+  if (state.status) list = list.filter((f) => f.status === state.status);
+  if (state.person) list = list.filter((f) => f.madeBy.includes(state.person!));
+  if (state.genre) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.genre === state.genre));
+  if (state.mechanic) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.mechanic === state.mechanic));
+  if (state.buildType) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.buildTypes.includes(state.buildType!)));
+  if (state.family) list = list.filter((f) => f.familyKey === state.family);
+  return list;
+}
+
 function filterGames(): Game[] {
   let list = [...site.games];
   if (state.status) list = list.filter((g) => g.status === state.status);
@@ -70,7 +85,7 @@ function timelineEventsFiltered(): TimelineEvent[] {
   if (state.from) ev = ev.filter((e) => e.date >= state.from!);
   if (state.to) ev = ev.filter((e) => e.date <= state.to!);
   if (state.date) ev = ev.filter((e) => e.date === state.date);
-  const gameIds = new Set(filterGames().map((g) => g.id));
+  const familyKeys = new Set(filterFamilies().map((f) => f.familyKey));
   if (
     state.status ||
     state.person ||
@@ -79,20 +94,33 @@ function timelineEventsFiltered(): TimelineEvent[] {
     state.buildType ||
     state.family
   ) {
-    ev = ev.filter((e) => gameIds.has(e.gameId));
+    ev = ev.filter((e) => (e.familyKey ? familyKeys.has(e.familyKey) : familyKeys.has(gameById[e.gameId]?.familyKey ?? '')));
   }
   return collapseTimelineEvents(filterExportNoiseWhenBetterExists(ev));
 }
 
 function timelineRow(e: TimelineEvent): string {
-  return `<div class="row-item timeline-row">
+  const versions =
+    e.versions && e.versions.length
+      ? `<details class="timeline-versions"><summary class="small linkish">Versions (${e.versions.length})</summary><ul class="timeline-version-list">${e.versions
+          .map(
+            (v) =>
+              `<li><button type="button" class="linkish" data-game="${v.id}">${esc(v.name)}</button> ${statusPill(v.status)}</li>`,
+          )
+          .join('')}</ul></details>`
+      : '';
+  const openTarget = e.familyKey
+    ? `data-nav='${JSON.stringify({ view: 'families', family: e.familyKey })}'`
+    : `data-game="${e.gameId}"`;
+  return `<div class="row-item timeline-row${e.familyKey ? ' timeline-family' : ''}">
     <time class="mono muted">${esc(e.date)}</time>
     <div class="timeline-main">
-      <button type="button" class="linkish" data-game="${e.gameId}">${esc(e.gameName)}</button>
+      <button type="button" class="linkish" ${openTarget}>${esc(e.gameName)}</button>
       ${e.status ? statusPill(e.status) : ''}
       <span class="tag">${esc(e.type)}</span>
     </div>
     <p class="timeline-label muted small">${esc(e.label)}</p>
+    ${versions}
   </div>`;
 }
 
@@ -143,14 +171,34 @@ function gameCard(g: Game, extraClass = ''): string {
   </button>`;
 }
 
+function familyCard(f: Family): string {
+  const green = f.status === 'Green Lit' ? ' green-lit-glow' : '';
+  const rep = gameById[f.representativeId];
+  const badge =
+    f.versionCount > 1
+      ? `<button type="button" class="version-badge" data-nav='${JSON.stringify({ view: 'families', family: f.familyKey })}'>${f.versionCount} versions</button>`
+      : '';
+  return `<div class="game-card kanban-card family-card${green}" role="button" tabindex="0" data-game="${f.representativeId}" data-kanban-id="${f.familyKey}">
+    <div class="game-card-top">
+      <span class="mono muted">${esc(rep?.id || f.representativeId)}</span>
+      ${statusPill(f.status)}
+      ${badge}
+    </div>
+    <strong>${esc(f.familyKey)}</strong>
+    <p class="muted small">${esc(f.pitch || rep?.pitch || rep?.genre || '')}</p>
+    <p class="small">${f.madeBy.map(esc).join(' · ')}${f.daysInStatus != null ? ` · ${f.daysInStatus}d in status` : ''}</p>
+  </div>`;
+}
+
 function statusOfficialCounts(status: string): { official: number; unofficial: number } {
-  const games = site.games.filter((g) => g.status === status);
-  const official = games.filter((g) => g.onOfficialList).length;
-  return { official, unofficial: games.length - official };
+  const fams = site.families.filter((f) => f.status === status);
+  const official = fams.filter((f) => f.onOfficialList).length;
+  return { official, unofficial: fams.length - official };
 }
 
 function renderDashboard(): string {
-  const official = site.games.filter((g) => g.onOfficialList).length;
+  const total = gameFamilyCount();
+  const official = site.families.filter((f) => f.onOfficialList).length;
   const green = site.statusCounts['Green Lit'] || 0;
   const meetings = site.meetings.length;
   const recent = site.recentTimeline?.length
@@ -160,15 +208,16 @@ function renderDashboard(): string {
   return `<section class="panel">
     <h2>Dashboard</h2>
     <p class="lead">Office tracker for Voodoo mobile game prototypes — organized by dates, status, and review meetings.</p>
+    <p class="small muted">Counts version families (final accepted game), not every sheet row · ${site.gameRowCount ?? site.games.length} rows in data.</p>
     <div class="stat-grid">
-      <div class="stat"><span class="stat-n" data-count="${site.games.length}">${site.games.length}</span><span class="stat-l">Games tracked</span></div>
+      <div class="stat"><span class="stat-n" data-count="${total}">${total}</span><span class="stat-l">Games tracked</span></div>
       <div class="stat"><span class="stat-n" data-count="${official}">${official}</span><span class="stat-l">On official list</span></div>
       <div class="stat"><span class="stat-n" data-count="${green}">${green}</span><span class="stat-l">Green Lit</span></div>
       <div class="stat"><span class="stat-n" data-count="${meetings}">${meetings}</span><span class="stat-l">Review meetings</span></div>
     </div>
     ${
       dc
-        ? `<p class="small muted">Date coverage in data: <strong>${dc.withRealDate}</strong> games with a meaningful activity date, <strong>${dc.exportDateOnly}</strong> with only sheet-export metadata.</p>`
+        ? `<p class="small muted">Date coverage in data: <strong>${dc.withRealDate}</strong> families with a meaningful activity date, <strong>${dc.exportDateOnly}</strong> with only sheet-export metadata.</p>`
         : ''
     }
     <h3>Quick views</h3>
@@ -227,16 +276,16 @@ function renderTimeline(): string {
 }
 
 function renderPipeline(): string {
-  const games = filterGames();
+  const fams = filterFamilies();
   const columns = site.statuses.map((s) => {
-    const colGames = games.filter((g) => g.status === s);
+    const colFamilies = fams.filter((f) => f.status === s);
     const c = statusColor(s, themeDark);
     const active = state.status === s ? ' active' : '';
     return `<div class="kanban-col${active}" style="--col-accent:${c}">
       <button type="button" class="kanban-col-head" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>
-        ${statusPill(s)} <span class="muted">(${colGames.length})</span>
+        ${statusPill(s)} <span class="muted">(${colFamilies.length})</span>
       </button>
-      <div class="kanban-col-body">${colGames.map((g) => gameCard(g)).join('') || `<p class="empty-col muted small">${mascotSvg('mascot-mini')} Nothing here</p>`}</div>
+      <div class="kanban-col-body">${colFamilies.map((f) => familyCard(f)).join('') || `<p class="empty-col muted small">${mascotSvg('mascot-mini')} Nothing here</p>`}</div>
     </div>`;
   });
   return `<section class="panel">
@@ -327,7 +376,7 @@ function renderFamilies(): string {
         const active = state.family === f.familyKey;
         return `<div class="family-block${active ? ' active' : ''}">
       <button type="button" class="family-head" data-nav='${JSON.stringify({ family: f.familyKey, view: 'families' })}'>
-        <strong>${esc(f.familyKey)}</strong> <span class="muted">${f.gameIds.length} version${f.gameIds.length > 1 ? 's' : ''}</span>
+        <strong>${esc(f.familyKey)}</strong> ${statusPill(f.status)} <span class="muted">${f.gameIds.length} version${f.gameIds.length > 1 ? 's' : ''}</span>
       </button>
       ${f.statuses.length > 1 ? familyTreeSvg(f.familyKey, f.statuses) : ''}
       <div class="family-track">
@@ -368,7 +417,7 @@ function renderPeople(): string {
             </button>
             <div class="person-face back">
               <strong>${esc(p.name)}</strong>
-              <span class="small">${p.gameIds.length} games · ${p.greenLit} green</span>
+              <span class="small">${p.familyKeys?.length ?? p.gameIds.length} families · ${p.greenLit} green</span>
               <button type="button" class="linkish" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>View games</button>
             </div>
           </div>
@@ -380,7 +429,7 @@ function renderPeople(): string {
       sel
         ? `<h3>${esc(sel.name)}</h3>
     <div class="chip-row">${site.statuses.map((s) => (sel.statusCounts[s] ? `<span class="chip static">${esc(s)}: ${sel.statusCounts[s]}</span>` : '')).join('')}</div>
-    <div class="card-grid">${site.games.filter((g) => g.madeBy.includes(sel.name)).map(gameCard).join('')}</div>`
+    <div class="card-grid">${site.families.filter((f) => f.madeBy.includes(sel.name)).map((f) => familyCard(f)).join('')}</div>`
         : ''
     }
   </section>`;
@@ -637,7 +686,8 @@ function safeRenderDrawer(): string {
 
 function bindEvents(): void {
   document.querySelectorAll('[data-nav]').forEach((el) => {
-    el.addEventListener('click', () => {
+    el.addEventListener('click', (ev) => {
+      ev.stopPropagation();
       if (state.view === 'pipeline') snapshotKanbanPositions();
       const partial = JSON.parse((el as HTMLElement).dataset.nav || '{}');
       if (partial.status !== undefined && partial.status === state.status && state.view === 'pipeline') {
@@ -648,12 +698,20 @@ function bindEvents(): void {
     });
   });
   document.querySelectorAll('[data-game]').forEach((el) => {
-    el.addEventListener('click', () => {
+    const open = () => {
       const id = (el as HTMLElement).dataset.game || null;
       const g = id ? site.games.find((x) => x.id === id) : null;
+      const fam = g ? site.families.find((f) => f.familyKey === g.familyKey) : null;
       state = navigate({ gameId: id }, state);
       render();
-      maybeConfettiGreenLit(g?.status);
+      maybeConfettiGreenLit(fam?.status ?? g?.status);
+    };
+    el.addEventListener('click', open);
+    el.addEventListener('keydown', (ev) => {
+      if (ev instanceof KeyboardEvent && (ev.key === 'Enter' || ev.key === ' ')) {
+        ev.preventDefault();
+        open();
+      }
     });
   });
   document.getElementById('replay-next')?.addEventListener('click', () => {
