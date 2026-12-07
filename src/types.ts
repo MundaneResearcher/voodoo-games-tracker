@@ -1,0 +1,142 @@
+export interface SiteData {
+  generatedAt: string;
+  sourceSheet: string;
+  statuses: string[];
+  statusCounts: Record<string, number>;
+  games: Game[];
+  links: LinkRow[];
+  meetings: Meeting[];
+  reasonThemes: ReasonTheme[];
+  families: Family[];
+  people: PersonStats[];
+  timelineEvents: TimelineEvent[];
+  genres: string[];
+  mechanics: string[];
+  buildTypes: string[];
+}
+
+export interface Game {
+  id: string;
+  name: string;
+  pitch: string;
+  description: string;
+  genre: string;
+  mechanic: string;
+  genreDerived: boolean;
+  mechanicDerived: boolean;
+  madeBy: string[];
+  madeByRaw: string;
+  status: string;
+  onOfficialList: boolean;
+  statusUpdated: string | null;
+  stageDate: string | null;
+  teamsPostedBy: string;
+  teamsFirstPosted: string | null;
+  testNotes: string;
+  nextStep: string;
+  notes: string;
+  primaryUrls: string[];
+  otherUrls: string[];
+  links: LinkRow[];
+  buildTypes: string[];
+  familyKey: string;
+  history: HistoryEvent[];
+  daysInStatus: number | null;
+  statusSince: string | null;
+}
+
+export interface LinkRow {
+  url: string | null;
+  label: string;
+  gameId: string | null;
+  gameName: string;
+  postedBy: string;
+  date: string | null;
+  buildType: string | null;
+  labelOnly?: boolean;
+}
+
+export interface HistoryEvent {
+  date: string;
+  status: string | null;
+  reason: string;
+  source: string;
+}
+
+export interface Meeting {
+  date: string;
+  title: string;
+  docUrl: string | null;
+  summary: string;
+  decisions: MeetingDecision[];
+}
+
+export interface MeetingDecision {
+  game: string;
+  gameId: string;
+  oldStatus: string | null;
+  newStatus: string;
+  reason: string;
+  requiredChanges: string[];
+  reasonThemes: string[];
+}
+
+export interface ReasonTheme {
+  label: string;
+  count: number;
+  examples: string[];
+}
+
+export interface Family {
+  familyKey: string;
+  gameIds: string[];
+  statuses: { id: string; name: string; status: string; statusSince: string | null }[];
+}
+
+export interface PersonStats {
+  name: string;
+  gameIds: string[];
+  statusCounts: Record<string, number>;
+  submitted: number;
+  greenLit: number;
+  hitRate: number | null;
+}
+
+export interface TimelineEvent {
+  date: string;
+  gameId: string;
+  gameName: string;
+  status: string | null;
+  reason: string;
+  type: string;
+}
+
+export type ViewId =
+  | 'dashboard'
+  | 'timeline'
+  | 'pipeline'
+  | 'meetings'
+  | 'families'
+  | 'people'
+  | 'filters'
+  | 'themes'
+  | 'days'
+  | 'builds'
+  | 'search';
+
+export interface AppState {
+  view: ViewId;
+  status: string | null;
+  person: string | null;
+  genre: string | null;
+  mechanic: string | null;
+  buildType: string | null;
+  family: string | null;
+  theme: string | null;
+  gameId: string | null;
+  date: string | null;
+  from: string | null;
+  to: string | null;
+  group: 'day' | 'week';
+  q: string;
+}

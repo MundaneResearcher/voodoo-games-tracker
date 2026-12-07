@@ -1,0 +1,527 @@
+[
+  {
+    "date": "2026-11-19",
+    "title": "Gameology × GA/Voodoo - 2026/11/19",
+    "doc_url": "https://docs.google.com/document/d/1DnyUaGKICmcCIoCu239brcsiP_UwvXhEc2T7d_gDzrI/edit?usp=sharing",
+    "summary": "First portfolio review with Xuléman. Several concepts were shelved for weak strategic depth, cluttered presentation, or a saturated market. Suitcase Close was moved to Iterate pending a check of Voodoo's packing-game data and a shelf so players can fix packing mistakes. Cookie Shift was green-lit as the studio's most promising V0 concept.",
+    "decisions": [
+      {
+        "game": "Domino Gap",
+        "game_id": "VD-024",
+        "new_status": "Shelved",
+        "reason": "Xuléman shelved it as a single-solution, hardcoded puzzle: the same layout returns on retry, which hurts hybrid-casual IAP because players can memorize a solution instead of paying to continue. The loop is too flat (one click, then a falling-domino simulation) and does not give satisfying feedback on each input. He advised against resubmitting even with randomized or drag-and-drop levels, because the idea still lacks the depth needed for 20 to 100 levels.",
+        "required_changes": [],
+        "reason_themes": [
+          "strategy depth",
+          "engagement",
+          "monetization",
+          "level design",
+          "hybrid-casual"
+        ]
+      },
+      {
+        "game": "Picture Turn Puzzle",
+        "game_id": "VD-056",
+        "new_status": "Shelved",
+        "reason": "Xuléman shelved it because a cluttered UI would hurt CPI (gameplay is not clear in the first 3 to 5 seconds of an ad) and because raising difficulty only by adding larger pictures or more circles creates frustration rather than fresh play. He said players would likely drop after a few levels. An iteration would be accepted later only if the team solves the progression problem with distinct new gameplay at major milestones.",
+        "required_changes": [],
+        "reason_themes": [
+          "UI clutter",
+          "visual clarity",
+          "progression",
+          "engagement",
+          "performance",
+          "CPI / user acquisition"
+        ]
+      },
+      {
+        "game": "Chameleon Escape",
+        "game_id": "VD-049",
+        "new_status": "Shelved",
+        "reason": "Xuléman confirmed it stays shelved. Earlier feedback had been meant to shelf it, not to request another iteration. Matching the tile color to hide from guard beams was called too flat and lacking strategy, and waiting for enemy vision cones to rotate creates frustration without intellectual engagement. He said skill-based mechanics of this kind do not perform well for the target audience.",
+        "required_changes": [],
+        "reason_themes": [
+          "strategy depth",
+          "engagement",
+          "frustration",
+          "core mechanic",
+          "performance"
+        ]
+      },
+      {
+        "game": "Suitcase Close",
+        "game_id": "VD-010",
+        "new_status": "Iterate",
+        "reason": "Xuléman assigned Iterate, pending an internal check of Voodoo packing-game data (including titles already in testing, such as Packmaster) to see whether the space is already occupied. The Tetris-plus-material packing idea (glass, solid, cushion) was noted, but players could not recover from a bad placement. This was the only earlier concept still seen as having potential, held for iteration while that data review happens.",
+        "required_changes": [
+          "Add a temporary holding shelf with limited slots so players can take items back out, reorganize them, and adjust orientations."
+        ],
+        "reason_themes": [
+          "strategy depth",
+          "level design",
+          "market saturated",
+          "core mechanic"
+        ]
+      },
+      {
+        "game": "Army Breaker",
+        "game_id": "VD-014",
+        "new_status": "Shelved",
+        "reason": "Xuléman shelved it as an arcade/Arkanoid-style game rather than a casual puzzle: players mostly keep a log under bouncing balls, with little meaningful decision-making and too much luck. Unlike Mob Control, it does not give the player strategic control. He said similar hyper-casual versions had failed before and the idea lacks strategic depth.",
+        "required_changes": [],
+        "reason_themes": [
+          "strategy depth",
+          "core mechanic",
+          "engagement",
+          "performance"
+        ]
+      },
+      {
+        "game": "Hex Exit",
+        "game_id": "VD-057",
+        "new_status": "Shelved",
+        "reason": "Xuléman shelved it because hexagon-grid games inspired by Hexasort are oversaturated, which would hurt CPI. He also said the grid has no clear functional purpose compared with more intuitive jam games, and adds visual clutter without enough gameplay value.",
+        "required_changes": [],
+        "reason_themes": [
+          "market saturated",
+          "CPI / user acquisition",
+          "performance",
+          "visual clarity",
+          "core mechanic"
+        ]
+      },
+      {
+        "game": "Cookie Shift",
+        "game_id": "VD-012",
+        "new_status": "Green Lit",
+        "reason": "Xuléman green-lit Cookie Shift as the studio's most promising V0 concept. After initially finding some levels too easy (clearing one line shrinks the grid and can trivialize the rest), he saw potential in the divide-and-conquer, dimension-reduction puzzle once a shuffle-on-retry mechanic was shown. It was identified as the likely first V1 production candidate, pending a stronger set of levels.",
+        "required_changes": [
+          "Craft about 20 well-designed levels that highlight breaking a large puzzle into smaller dimensions, not one- or two-move solutions.",
+          "Do not rely on power-ups or auto-solving routines in this V0.",
+          "Add an algorithm-based level generator that shuffles layouts on retry while keeping the intended difficulty curve.",
+          "Introduce new gameplay elements every 10 to 20 levels to keep the experience fresh.",
+          "Send a revised prototype update within about two to three days."
+        ],
+        "reason_themes": [
+          "level design",
+          "core mechanic",
+          "engagement",
+          "strategy depth"
+        ]
+      },
+      {
+        "game": "Slice & Settle",
+        "game_id": "VD-048",
+        "new_status": "Shelved",
+        "reason": "Meeting notes call it Slice Settle. Xuléman shelved it: slicing and placing objects to equalize two plates might work as a short-lived hyper-casual, but it lacks the depth needed for a long-term hybrid-casual game. He also cited technical flaws, visual inaccuracies from the camera angle, and unrewarding feedback.",
+        "required_changes": [],
+        "reason_themes": [
+          "strategy depth",
+          "engagement",
+          "hybrid-casual",
+          "visual clarity",
+          "core mechanic"
+        ]
+      }
+    ],
+    "action_items": [
+      {
+        "owner": "Xuléman",
+        "task": "Follow up with Can (Head of Turkey at Voodoo) on the pending co-signature and get the signed contract back to the studio.",
+        "game": null
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Review internal Voodoo data on existing packing games to confirm whether further work or testing is warranted for Suitcase Close.",
+        "game": "Suitcase Close"
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Gather and analyze performance data for existing packing games to assess market viability.",
+        "game": "Suitcase Close"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Add a shelf area so players can remove placed objects from the bag and fix packing mistakes.",
+        "game": "Suitcase Close"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Create about 20 levels that use the dimension-reduction mechanic, without power-ups, and send a Slack update on the revisions within one to three days.",
+        "game": "Cookie Shift"
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Keep generating new game ideas in parallel while working toward V1 production for the green-lit project.",
+        "game": null
+      }
+    ],
+    "general_guidance": [
+      "Single-solution puzzles hurt hybrid-casual IAP, because players can retry from memory instead of spending.",
+      "Games need satisfying, reactive feedback on every input, not a long simulation after a single click.",
+      "Puzzle depth should let players plan about two to three moves ahead without becoming overly complex, especially for the target audience Xuléman described (women over 40).",
+      "Avoid color-matching or dock-style games with slot holding areas: the market is crowded and CPI is much higher than in earlier years.",
+      "Do not add hint systems that do not provide meaningful support in a puzzle.",
+      "If difficulty only grows by adding more of the same (more circles, larger pictures), players churn; introduce distinct new gameplay at major milestones.",
+      "Standard weekly reviews apply across partner studios, but high-potential green-lit ideas being prepared for V1 can get feedback in one to two days.",
+      "Keep ideating in parallel so a queue of green-lit concepts stays ready, rather than waiting until the current V1 is finished.",
+      "Studios receive $300 for every tested idea regardless of performance, and an extra $1,000 if a concept meets high-potential KPIs."
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Gameology × GA/Voodoo - 2026/11/26",
+    "doc_url": "https://docs.google.com/document/d/1jDHKSrGR2iPSWYlLB8DFBZBP1lD9VtV43WjY8Z5occQ/edit?usp=sharing",
+    "summary": "Follow-up review focused on Cookie Shift versions and several new or revised concepts. Cookie Shift V2 was confirmed Green Lit, with a request for a core-mechanics Unity APK of 20 to 30 levels; Cookie Shift V3 and V4 were shelved for cluttered 3D art. Suitcase Close V2 (now with a shelf) stayed in Iterate but was redirected toward a 3D truck-cargo packing game. Hop Hop, Snacky Zoo, and Petal Turn (presented as Picture Turn Puzzle V2) were all placed in Iterate.",
+    "decisions": [
+      {
+        "game": "Cookie Shift V2",
+        "game_id": "VD-013",
+        "new_status": "Green Lit",
+        "reason": "Xuléman confirmed Cookie Shift V2 is green-lit, citing stronger strategic depth, variable move caps, and a boss-style level. He rejected monetizing +3 moves with rewarded ads at this stage and told the team to keep the clean 2D V2 art rather than the V3/V4 look. A Unity APK of 20 to 30 core-only levels was requested.",
+        "required_changes": [
+          "Fix level generation so a valid move can never leave the board in an unsolvable state; fail the level immediately when no winning path remains (players should fail by running out of moves, not by getting stuck).",
+          "Remove the undo button.",
+          "Remove mid-level retry/reset and move-addition developer controls from the player-facing build; show clear Retry or Continue options on failure.",
+          "Do not ship self-designed ad monetization or a +3-moves rewarded-ad feature yet; monetization will be data-driven later.",
+          "Watch the multicolor/wild tile: it must not create a permanent tile-count imbalance that makes the grid unsolvable, and it must not look helpful while actually making the puzzle harder.",
+          "Redesign one-way row UI: color or outline the whole unidirectional row (for example in yellow) with a single direction indicator, instead of arrows on every tile.",
+          "Build a Unity APK with 20 to 30 levels focused on core mechanics only, with minimal or no extra power-ups, and share it for review.",
+          "Keep the clear 2D art style of V2; do not use the cluttered AI-generated 3D / perspective look from V3 and V4."
+        ],
+        "reason_themes": [
+          "level design",
+          "core mechanic",
+          "UI clutter",
+          "visual clarity",
+          "monetization",
+          "art polish",
+          "engagement"
+        ]
+      },
+      {
+        "game": "Cookie Shift V3 (Salman itch)",
+        "game_id": "VD-058",
+        "new_status": "Shelved",
+        "reason": "Xuléman explicitly dropped Cookie Shift V3. It shared V2's levels but used AI-generated 3D shapes and a perspective projection that he said creates visual clutter, slows recognition, and distracts from strategy. The team was told to stay with V2's clean 2D style (or at most test 3D with an orthogonal projection).",
+        "required_changes": [],
+        "reason_themes": [
+          "art polish",
+          "visual clarity",
+          "UI clutter"
+        ]
+      },
+      {
+        "game": "Cookie Shift V4",
+        "game_id": "VD-059",
+        "new_status": "Shelved",
+        "reason": "Xuléman also dropped Cookie Shift V4 for the same reason as V3: a suboptimal, cluttered 3D art style and perspective that make the board harder to read. Keep the 2D V2 look.",
+        "required_changes": [],
+        "reason_themes": [
+          "art polish",
+          "visual clarity",
+          "UI clutter"
+        ]
+      },
+      {
+        "game": "Suitcase Close V2",
+        "game_id": "VD-011",
+        "new_status": "Iterate",
+        "reason": "Xuléman playtested the updated Suitcase Close with smoother animations and the new shelf mechanic and still found the 2D packing loop low on strategic depth and long-term engagement. He told the team not to spend another week only iterating the 2D version, and to pivot into a 3D truck-cargo packing game about fitting cargo efficiently before the truck leaves. That direction later became the Cargo Tetris 3D (Suitcase Close V3) line in the tracker; this meeting still referred to it as Suitcase Close.",
+        "required_changes": [
+          "Rebuild the packing game in 3D as a truck-cargo fitting game focused on space efficiency and a departure time pressure, rather than continuing as a 2D suitcase lid-closing puzzle."
+        ],
+        "reason_themes": [
+          "strategy depth",
+          "engagement",
+          "core mechanic",
+          "level design"
+        ]
+      },
+      {
+        "game": "Hop Hop V1",
+        "game_id": "VD-072",
+        "new_status": "Iterate",
+        "reason": "Presented as Hop Hop (itch title Hop Pop). Xuléman put it in Iterate rather than approving it. He said it plays like checkers or Go: too much thinking for too little visual or emotional reward, which would hurt performance indicators. A spawn bug (new jellies appearing at random instead of replacing pre-placed tiles) was flagged during the playtest. Gemini's notes also have a short separate 'unnamed hopping game' iterate note at the same timestamp; that is treated as the same Hop Hop review, not a second title.",
+        "required_changes": [
+          "Fix spawn logic so new jellies shift onto or replace existing tiles rather than appearing at random.",
+          "Make the hop more satisfying and raise the reward-to-effort ratio, with immediate micro-rewards on each move, closer to Cookie Shift or titles like Block Jam."
+        ],
+        "reason_themes": [
+          "engagement",
+          "core mechanic",
+          "performance",
+          "level design"
+        ]
+      },
+      {
+        "game": "Snacky Zoo V1",
+        "game_id": "VD-074",
+        "new_status": "Iterate",
+        "reason": "Meeting notes call it Snaky Zoo (and once Nike Zoo). Xuléman found the concept confusing, the rotation controls frustrating, and the goal unclear (for example why a rabbit eats connected carrots). He said CPI would be poor in its current state and moved it to Iterate. This is the original Snacky Zoo reviewed on 26 Nov, not Snacky Zoo V2, which was a new official-list entry reviewed on 3 Dec.",
+        "required_changes": [
+          "Improve clarity of the core goal and rules so players immediately understand the game.",
+          "Simplify or clean up the rotation controls, which were described as frustrating."
+        ],
+        "reason_themes": [
+          "visual clarity",
+          "controls / UX",
+          "core mechanic",
+          "performance",
+          "CPI / user acquisition"
+        ]
+      },
+      {
+        "game": "Petal Turn V1",
+        "game_id": "VD-073",
+        "new_status": "Iterate",
+        "reason": "Presented as Petal Turn (Picture Turn Puzzle V2), a simplified revision of the Picture Turn Puzzle that was shelved on 19 Nov. Xuléman said overlapping petals and colored sector centers were clearer, but criticized the 3D perspective, lack of satisfying feedback, and obscure picture mechanics. He marked it for iteration. In the tracker this official Notion entry is named Petal Turn V1 to distinguish it from Petal Turn V2, which was green-lit on 3 Dec.",
+        "required_changes": [
+          "Switch to a satisfying 2D art style similar to Cookie Shift; the 3D perspective is not working.",
+          "Remove the picture/obscuring elements so the puzzle stays visually clear.",
+          "Improve juiciness and satisfaction on each move."
+        ],
+        "reason_themes": [
+          "art polish",
+          "visual clarity",
+          "engagement",
+          "juiciness"
+        ]
+      }
+    ],
+    "action_items": [
+      {
+        "owner": "Gameology team",
+        "task": "Update level generators so no game state can become unsolvable, and fail the level when no winning path remains.",
+        "game": "Cookie Shift V2"
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Remove the undo button from the player-facing interface.",
+        "game": "Cookie Shift V2"
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Create a Unity APK of 20 to 30 levels with core mechanics only (no extra power-ups in that brief) and share it for review.",
+        "game": "Cookie Shift V2"
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Replace unclear arrow indicators on one-way rows with a colored outline of the whole row and a single direction cue.",
+        "game": "Cookie Shift V2"
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Rebuild the packing game as a 3D truck-cargo fitting prototype.",
+        "game": "Suitcase Close V2"
+      },
+      {
+        "owner": "Hafiz Haris",
+        "task": "Fix Hop Hop spawn logic so new jellies replace or shift onto existing tiles instead of appearing at random.",
+        "game": "Hop Hop V1"
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Iterate Hop Hop to make hops more rewarding and raise engagement.",
+        "game": "Hop Hop V1"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Improve Snacky Zoo's clarity and simplify the controls.",
+        "game": "Snacky Zoo V1"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Move Petal Turn to a Cookie Shift-like 2D art style, remove obscure picture elements, and improve satisfaction.",
+        "game": "Petal Turn V1"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Share the Cookie Shift Unity / V1 prototype APK so the team can sync with Xuléman on it.",
+        "game": "Cookie Shift V2"
+      }
+    ],
+    "general_guidance": [
+      "Foundation training already ruled out undo in this kind of puzzle; it undermines the core loop.",
+      "Never leave the player in a silent unwinnable state; fail the level when no solution remains.",
+      "Elements that look like wilds or power-ups must not secretly make the puzzle harder or break solvability.",
+      "Do not invent monetization (ads or IAP) in early test builds; Voodoo will set monetization from data.",
+      "Prefer clean, readable 2D art over decorative 3D perspective that slows recognition.",
+      "Design for immediate micro-rewards on every move, not a long setup with a small payoff at the end.",
+      "Xuléman treated a full set of Iterate results as a positive sign that the studio is trying distinctive mechanics."
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Gameology × GA/Voodoo - 2026/12/03",
+    "doc_url": "https://docs.google.com/document/d/1elnDZ0plpv8OsDIeC1-nOHYK6Bsho0Nc-inKuQFDYlI/edit?usp=sharing",
+    "summary": "Xuléman reviewed new official-list entries and the Cookie Shift Unity APK. Hop Hop V2 was shelved for becoming a match-3. Snacky Zoo V2 (called Nike Z2 / Shaky Zoo Version 2 in the notes) stayed in Iterate for repetitive level design. Petal Turn V2, Siren Rush, and Infinity (matched to tracker/Notion Popfinity) were green-lit, and Cookie Shift remained green-lit as the first APK to polish. Sum Snap was shelved as overt math. The studio was told to produce about one testable APK every 1 to 1.5 weeks, at high production quality, and not to upload to the publishing platform until Voodoo's publishing managers have playtested and given a go-ahead.",
+    "decisions": [
+      {
+        "game": "Cookie Shift V5 (APK)",
+        "game_id": "VD-050",
+        "new_status": "Green Lit",
+        "reason": "The Cookie Shift Unity APK (a new Notion entry, described as the same game as the web version, with 20 repeating levels) was not given a new status; it remains part of the green-lit Cookie Shift line. Xuléman said he would test the APK after the meeting if it really matches the web game, and asked for production-quality work before market testing. Abdul Razaq Ali counted four green-lit games in total, including Cookie Shift, and planned it as the first platform submission once Voodoo signs off.",
+        "required_changes": [
+          "Add haptic feedback to the APK before the test build is sent.",
+          "Remove the option to get 3 extra moves for free (and do not include rewarded ads or IAP in this V1 test).",
+          "After adding haptics, send the updated APK and ping Xuléman on Slack. For this build, updating the existing link is acceptable because he has not tested the current APK yet; later builds should be versioned instead of silently overwriting links.",
+          "Raise overall production quality (sound, art polish, juiciness, effects, and execution) to store-level, not 'it's only a test'."
+        ],
+        "reason_themes": [
+          "production quality",
+          "haptics",
+          "monetization",
+          "juiciness",
+          "art polish"
+        ]
+      },
+      {
+        "game": "Hop Hop V2",
+        "game_id": "VD-055",
+        "new_status": "Shelved",
+        "reason": "Among the new Notion entries, after skipping the Cookie Shift APK, Hafiz Haris presented a revision that added gravity and popping a square when three tiles of the same color combine. Xuléman rejected that match-3 direction outright and said Hop Pop / Hop Hop version 2 would not be worked on further because it is match-3 now. Voodoo does not want to compete in match-3, which he said is already owned by larger companies.",
+        "required_changes": [],
+        "reason_themes": [
+          "market saturated",
+          "core mechanic",
+          "match-3 / genre"
+        ]
+      },
+      {
+        "game": "Snacky Zoo V2",
+        "game_id": "VD-054",
+        "new_status": "Iterate",
+        "reason": "Quick notes call it Nike Z2; the transcript moves from Hop Hop V2 into 'zoo version two', and the detailed notes identify Shaky Zoo Version 2 as Nike Z2. Xuléman first compared it to Connect Four; Abdul Razaq Ali said it is more like Tetris. Early levels felt like a hardcoded tutorial (including how to create a bomb), and the puzzles became repetitive and boring before level 10. He kept it in Iterate: it needs more interesting long-term level design, and if that cannot be found the core mechanic itself may be the problem.",
+        "required_changes": [
+          "Improve level design so the game does not feel repetitive before level 10 and can hold interest long-term.",
+          "Clean up early-level / tutorial feel (hardcoded sequences and controls such as drop-on-release versus tap-to-turn were confusing in the playtest)."
+        ],
+        "reason_themes": [
+          "level design",
+          "core mechanic",
+          "engagement",
+          "controls / UX",
+          "tutorial / onboarding"
+        ]
+      },
+      {
+        "game": "Petal Turn V2",
+        "game_id": "VD-051",
+        "new_status": "Green Lit",
+        "reason": "Xuléman green-lit Petal Turn V2. He liked the rising complexity, the move budget, and the Cookie Shift-like idea that solving one part reduces the rest of the puzzle. Art is still prototype-level and needs polish and juiciness so the game also reads well inside an ad.",
+        "required_changes": [
+          "Polish the art and add visual juiciness so the game looks appealing in ads, not only as a prototype."
+        ],
+        "reason_themes": [
+          "art polish",
+          "juiciness",
+          "engagement",
+          "core mechanic"
+        ]
+      },
+      {
+        "game": "Siren Rush",
+        "game_id": "VD-052",
+        "new_status": "Green Lit",
+        "reason": "Xuléman green-lit Siren Rush, an ambulance path-clearing puzzle (inspired in part by parking and arrow games). He liked the timer tied to patient vitals, but said the background is distracting, levels should randomize, the helipad icon should not suggest a helicopter, and the game must not become another parking/arrow clone.",
+        "required_changes": [
+          "Remove the distracting background environment.",
+          "Randomize levels so they are not the same every time.",
+          "Replace the helipad icon with an ambulance-related icon; do not imply a helipad.",
+          "Avoid arrows or other presentation that would make the game look like existing parking/arrow games."
+        ],
+        "reason_themes": [
+          "visual clarity",
+          "level design",
+          "core mechanic",
+          "art polish"
+        ]
+      },
+      {
+        "game": "Infinity (Popfinity)",
+        "game_id": "VD-053",
+        "new_status": "Green Lit",
+        "reason": "The meeting and Gemini notes call this game Infinity (the transcript also has 'ainity'). There is no tracker title 'Infinity'. It is matched to Popfinity (VD-053, Notion name PopFinity, itch slug pop), the remaining official-list game that was green-lit in this same session alongside Petal Turn V2, Siren Rush, and Cookie Shift. Xuléman green-lit a retro arcade puzzle with a monkey on ladders throwing colored items. He called the idea and arcade feel interesting, but said controls, ladder affordances, movement speed, the wildcard icon, early-level shapes, and move penalties all need work.",
+        "required_changes": [
+          "Let rapid taps on the same ladder spot still register as movement.",
+          "Make character movement much faster (teleport or move like a bullet, in a fraction of a second).",
+          "When a valid ladder segment is cleared, automatically move the character to the nearest remaining valid segment.",
+          "Visually distinguish parts of the ladder the player can stand on (for example yellow) from parts they can only traverse or cannot use (for example grayscale); do not make the whole ladder standable.",
+          "Change the default/wildcard block (currently an arrow, which was confused with a color) to a rainbow, multicolor, or other industry-standard wild look.",
+          "In early levels use distinct colors only; add shapes or outlines later if many colors start to look alike.",
+          "Do not deduct a move for invalid or playful taps that are not real actions; only spend a move when the player actually acts.",
+          "Think through corner and aim/throw controls so a tap is not ambiguous about where the character moves versus throws.",
+          "Add haptics when the game is built as an APK."
+        ],
+        "reason_themes": [
+          "controls / UX",
+          "visual clarity",
+          "core mechanic",
+          "tutorial / onboarding",
+          "haptics",
+          "engagement"
+        ]
+      },
+      {
+        "game": "Sum Snap",
+        "game_id": "VD-061",
+        "new_status": "Shelved",
+        "reason": "Quick notes call it Some Snap; the detailed notes and transcript call it Sum Snap / some snap, which matches the official list and Notion name. Xuléman shelved it because the puzzle is explicit arithmetic and feels like elementary-school math. He said players do not play games in order to do math, and a direct numbers mechanic will not hold long-term engagement (math is fine only if it does not feel like doing math).",
+        "required_changes": [],
+        "reason_themes": [
+          "engagement",
+          "core mechanic",
+          "math gameplay"
+        ]
+      }
+    ],
+    "action_items": [
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Add haptics to the Cookie Shift Android APK, then send the updated build and ping Xuléman on Slack.",
+        "game": "Cookie Shift V5 (APK)"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Remove the free 3-extra-moves option from Cookie Shift for the V1 test.",
+        "game": "Cookie Shift V5 (APK)"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Improve Snacky Zoo V2 level design so play does not feel repetitive.",
+        "game": "Snacky Zoo V2"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Update Siren Rush: remove the distracting background, randomize levels, and replace the helipad icon.",
+        "game": "Siren Rush"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Iterate Infinity / Popfinity: fix ladder accessibility visuals, increase movement speed, and simplify early color/shape mechanics.",
+        "game": "Infinity (Popfinity)"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Aim to produce one new testable APK every 1 to 1.5 weeks, and have a green-lit game ready for internal review within about 7 days of approval.",
+        "game": null
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Review the updated Cookie Shift APK and give feedback. Do not expect the studio to upload to the publishing platform until publishing managers have playtested and given a go-ahead.",
+        "game": "Cookie Shift V5 (APK)"
+      }
+    ],
+    "general_guidance": [
+      "Do not make match-3 games; Xuléman said that space is already taken by larger companies and Voodoo does not want to compete there.",
+      "Target one testable APK every 1 to 1.5 weeks, and treat a 7-day path from green light to internal review as the working target, using the team in parallel across the green-lit games.",
+      "Do not upload builds to the Voodoo publishing platform until the internal publishing-manager playtest has given a go-ahead; if they have more feedback, iterate first.",
+      "Leave V1 test builds free of rewarded ads, IAP, and free extra-move prompts; V1 is meant to measure core engagement, retention, play time, and CPI. Monetization and difficulty balancing come after retention is proven.",
+      "Test APKs must be high production quality (haptics, sound, polished art, juiciness). A weak 'it's only a test' build will not give true KPIs.",
+      "The market is easy to clone with AI, so speed matters on games that work.",
+      "Prefer familiar, already-learned UI conventions (for example a rainbow/multicolor wild) instead of inventing new icons that need a tutorial; extra onboarding steps lose players.",
+      "Keep strict versioning of builds rather than silently overwriting links, except where Xuléman explicitly said to update the untested Cookie Shift APK link."
+    ]
+  }
+]

@@ -1,0 +1,2504 @@
+[
+  {
+    "game_id": "VD-001",
+    "game": "Spatula Stack",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-26",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-27",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (public itch publish requested around this period).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-002",
+    "game": "Wax Pop",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-27",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (rework handed to Developer 26 Oct; public itch publish requested 27 Oct).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-003",
+    "game": "Lantern Cut",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-004",
+    "game": "Trick-or-Treat Run",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-27",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (rework / build stream; public itch publish requested 27 Oct).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-005",
+    "game": "Ice Crush Harbor",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-26",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (Developer: Ice Crush Harbor v6 is live).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-006",
+    "game": "Porch Lights",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-26",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-27",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (built after Ice Crush Harbor v6; public itch publish requested 27 Oct).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-007",
+    "game": "Pack & Ship",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-26",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-03",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (selected with Lantern Cut to send to Voodoo; rework / new specs approved that day).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-008",
+    "game": "Lane Lock",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-26",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-27",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (visual confusion feedback; public itch publish requested 27 Oct).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-009",
+    "game": "Breeze Pop",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-27",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (v3 declared final and published to itch).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-010",
+    "game": "Suitcase Close",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "status": "Iterate",
+        "reason": "Xuléman assigned Iterate, pending an internal check of Voodoo packing-game data (including titles already in testing, such as Packmaster) to see whether the space is already occupied. The Tetris-plus-material packing idea (glass, solid, cushion) was noted, but players could not recover from a bad placement. This was the only earlier concept still seen as having potential, held for iteration while that data review happens.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-011",
+    "game": "Suitcase Close V2",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "status": "Iterate",
+        "reason": "Xuléman playtested the updated Suitcase Close with smoother animations and the new shelf mechanic and still found the 2D packing loop low on strategic depth and long-term engagement. He told the team not to spend another week only iterating the 2D version, and to pivot into a 3D truck-cargo packing game about fitting cargo efficiently before the truck leaves. That direction later became the Cargo Tetris 3D (Suitcase Close V3) line in the tracker; this meeting still referred to it as Suitcase Close.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-26"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-012",
+    "game": "Cookie Shift",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "status": "Green Lit",
+        "reason": "Xuléman green-lit Cookie Shift as the studio's most promising V0 concept. After initially finding some levels too easy (clearing one line shrinks the grid and can trivialize the rest), he saw potential in the divide-and-conquer, dimension-reduction puzzle once a shuffle-on-retry mechanic was shown. It was identified as the likely first V1 production candidate, pending a stronger set of levels.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-013",
+    "game": "Cookie Shift V2",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "status": "Green Lit",
+        "reason": "Xuléman confirmed Cookie Shift V2 is green-lit, citing stronger strategic depth, variable move caps, and a boss-style level. He rejected monetizing +3 moves with rewarded ads at this stage and told the team to keep the clean 2D V2 art rather than the V3/V4 look. A Unity APK of 20 to 30 core-only levels was requested.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-26"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-014",
+    "game": "Army Breaker",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "status": "Shelved",
+        "reason": "Xuléman shelved it as an arcade/Arkanoid-style game rather than a casual puzzle: players mostly keep a log under bouncing balls, with little meaningful decision-making and too much luck. Unlike Mob Control, it does not give the player strategic control. He said similar hyper-casual versions had failed before and the idea lacks strategic depth.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-015",
+    "game": "Frostworks",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-016",
+    "game": "Lily Hop",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-017",
+    "game": "Cargo Tetris 3D (Suitcase Close V3)",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-018",
+    "game": "Bloom Guard",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-11-17",
+        "status": "Green Lit",
+        "reason": "Tracker stage date or last update (PKT (files requested urgently from Brainstormer).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-019",
+    "game": "Orbit Escape",
+    "current_status": "New Proposal",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "status": "New Proposal",
+        "reason": "Tracker stage date or last update (9:31 AM PKT (mockups delivered).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "New Proposal",
+        "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-020",
+    "game": "Orbit Order",
+    "current_status": "New Proposal",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "status": "New Proposal",
+        "reason": "Tracker stage date or last update (9:31 AM PKT).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "New Proposal",
+        "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-021",
+    "game": "Star Trail",
+    "current_status": "New Proposal",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "status": "New Proposal",
+        "reason": "Tracker stage date or last update (9:31 AM PKT).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "New Proposal",
+        "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-022",
+    "game": "Kaleido Fit",
+    "current_status": "New Proposal",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "status": "New Proposal",
+        "reason": "Tracker stage date or last update (9:31 AM PKT).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "New Proposal",
+        "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-023",
+    "game": "Clockwork Lock",
+    "current_status": "New Proposal",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "status": "New Proposal",
+        "reason": "Tracker stage date or last update (9:31 AM PKT).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "New Proposal",
+        "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-024",
+    "game": "Domino Gap",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-22",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-22 18:47.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-19",
+        "status": "Shelved",
+        "reason": "Xuléman shelved it as a single-solution, hardcoded puzzle: the same layout returns on retry, which hurts hybrid-casual IAP because players can memorize a solution instead of paying to continue. The loop is too flat (one click, then a falling-domino simulation) and does not give satisfying feedback on each input. He advised against resubmitting even with randomized or drag-and-drop levels, because the idea still lacks the depth needed for 20 to 100 levels.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-025",
+    "game": "Shadow Fit",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-18",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-026",
+    "game": "Crowd Fold",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-18",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-027",
+    "game": "Shadow Fit 3D",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-18",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-028",
+    "game": "Perspective Puzzle",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-18",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-029",
+    "game": "Pufflink",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-19",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-030",
+    "game": "Balloon Garden",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-19",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-031",
+    "game": "Cogtune",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-19",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-19 18:05.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-032",
+    "game": "Kibimon",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-20",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-20 13:46.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-20",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester; added to the live playtest report).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-033",
+    "game": "Busted",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-23",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-034",
+    "game": "Table Trouble",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-23",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-035",
+    "game": "Loop Cat",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-22",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-22 17:26.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-036",
+    "game": "Vibe Drop",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-037",
+    "game": "Balloon Pop",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-16",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-16 17:28.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-038",
+    "game": "Splash Chain",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-13",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 17:10.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-039",
+    "game": "Paint Spill",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-13",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 18:37.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-040",
+    "game": "Tuft It",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-13",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 19:01.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-041",
+    "game": "Stitch Story",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-19",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (Early Tester playtest of 22 office games (dated in Tester history before follow-ups).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-042",
+    "game": "Rinse Lab",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-043",
+    "game": "Cannon Car Paint",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 18:54.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-044",
+    "game": "Sweet Rescue",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-11-04",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (1:07 PM PKT (quick test requested).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-045",
+    "game": "FlipSide",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (12:02 PM PKT (quick test and Voodoo-alignment suggestions requested).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-046",
+    "game": "Timber Spillway",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-11-17",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-17 17:17.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-047",
+    "game": "Raft Up",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-048",
+    "game": "Slice & Settle",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-18 16:26.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-19",
+        "status": "Shelved",
+        "reason": "Meeting notes call it Slice Settle. Xuléman shelved it: slicing and placing objects to equalize two plates might work as a short-lived hyper-casual, but it lacks the depth needed for a long-term hybrid-casual game. He also cited technical flaws, visual inaccuracies from the camera angle, and unrewarding feedback.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-049",
+    "game": "Chameleon Escape",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 16:44.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-19",
+        "status": "Shelved",
+        "reason": "Xuléman confirmed it stays shelved. Earlier feedback had been meant to shelf it, not to request another iteration. Matching the tile color to hide from guard beams was called too flat and lacking strategy, and waiting for enemy vision cones to rotate creates frustration without intellectual engagement. He said skill-based mechanics of this kind do not perform well for the target audience.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-050",
+    "game": "Cookie Shift V5 (APK)",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": "Green Lit",
+        "reason": "The Cookie Shift Unity APK (a new Notion entry, described as the same game as the web version, with 20 repeating levels) was not given a new status; it remains part of the green-lit Cookie Shift line. Xuléman said he would test the APK after the meeting if it really matches the web game, and asked for production-quality work before market testing. Abdul Razaq Ali counted four green-lit games in total, including Cookie Shift, and planned it as the first platform submission once Voodoo signs off.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-051",
+    "game": "Petal Turn V2",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": "Green Lit",
+        "reason": "Xuléman green-lit Petal Turn V2. He liked the rising complexity, the move budget, and the Cookie Shift-like idea that solving one part reduces the rest of the puzzle. Art is still prototype-level and needs polish and juiciness so the game also reads well inside an ad.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-052",
+    "game": "Siren Rush",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": "Green Lit",
+        "reason": "Xuléman green-lit Siren Rush, an ambulance path-clearing puzzle (inspired in part by parking and arrow games). He liked the timer tied to patient vitals, but said the background is distracting, levels should randomize, the helipad icon should not suggest a helicopter, and the game must not become another parking/arrow clone.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-053",
+    "game": "Popfinity",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": "Green Lit",
+        "reason": "The meeting and Gemini notes call this game Infinity (the transcript also has 'ainity'). There is no tracker title 'Infinity'. It is matched to Popfinity (VD-053, Notion name PopFinity, itch slug pop), the remaining official-list game that was green-lit in this same session alongside Petal Turn V2, Siren Rush, and Cookie Shift. Xuléman green-lit a retro arcade puzzle with a monkey on ladders throwing colored items. He called the idea and arcade feel interesting, but said controls, ladder affordances, movement speed, the wildcard icon, early-level shapes, and move penalties all need work.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Green Lit",
+        "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-054",
+    "game": "Snacky Zoo V2",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": "Iterate",
+        "reason": "Quick notes call it Nike Z2; the transcript moves from Hop Hop V2 into 'zoo version two', and the detailed notes identify Shaky Zoo Version 2 as Nike Z2. Xuléman first compared it to Connect Four; Abdul Razaq Ali said it is more like Tetris. Early levels felt like a hardcoded tutorial (including how to create a bomb), and the puzzles became repetitive and boring before level 10. He kept it in Iterate: it needs more interesting long-term level design, and if that cannot be found the core mechanic itself may be the problem.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-055",
+    "game": "Hop Hop V2",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-30 16:50.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-03",
+        "status": "Shelved",
+        "reason": "Among the new Notion entries, after skipping the Cookie Shift APK, Hafiz Haris presented a revision that added gravity and popping a square when three tiles of the same color combine. Xuléman rejected that match-3 direction outright and said Hop Pop / Hop Hop version 2 would not be worked on further because it is match-3 now. Voodoo does not want to compete in match-3, which he said is already owned by larger companies.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-056",
+    "game": "Picture Turn Puzzle",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "status": "Shelved",
+        "reason": "Xuléman shelved it because a cluttered UI would hurt CPI (gameplay is not clear in the first 3 to 5 seconds of an ad) and because raising difficulty only by adding larger pictures or more circles creates frustration rather than fresh play. He said players would likely drop after a few levels. An iteration would be accepted later only if the team solves the progression problem with distinct new gameplay at major milestones.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-057",
+    "game": "Hex Exit",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-18 16:21.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-19",
+        "status": "Shelved",
+        "reason": "Xuléman shelved it because hexagon-grid games inspired by Hexasort are oversaturated, which would hurt CPI. He also said the grid has no clear functional purpose compared with more intuitive jam games, and adds visual clutter without enough gameplay value.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-19"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-058",
+    "game": "Cookie Shift V3 (Salman itch)",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "status": "Shelved",
+        "reason": "Xuléman explicitly dropped Cookie Shift V3. It shared V2's levels but used AI-generated 3D shapes and a perspective projection that he said creates visual clutter, slows recognition, and distracts from strategy. The team was told to stay with V2's clean 2D style (or at most test 3D with an orthogonal projection).",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-26"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-059",
+    "game": "Cookie Shift V4",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-26 15:47.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-26",
+        "status": "Shelved",
+        "reason": "Xuléman also dropped Cookie Shift V4 for the same reason as V3: a suboptimal, cluttered 3D art style and perspective that make the board harder to read. Keep the 2D V2 look.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-26"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-060",
+    "game": "Sum Trail",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-12-03 14:46.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-061",
+    "game": "Sum Snap",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": "Shelved",
+        "reason": "Quick notes call it Some Snap; the detailed notes and transcript call it Sum Snap / some snap, which matches the official list and Notion name. Xuléman shelved it because the puzzle is explicit arithmetic and feels like elementary-school math. He said players do not play games in order to do math, and a direct numbers mechanic will not hold long-term engagement (math is fine only if it does not feel like doing math).",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Shelved",
+        "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-062",
+    "game": "Hachling Eggs",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-063",
+    "game": "Tangled Lights",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 16:14.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-064",
+    "game": "Sugar Drop",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-065",
+    "game": "Gummy Trail",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-066",
+    "game": "Stack Down",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-067",
+    "game": "Puzzle Fit",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-12-03 15:24.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-068",
+    "game": "Bead Break",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (official status list).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-069",
+    "game": "Cookie Shift Classic",
+    "current_status": "To Validate",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "To Validate",
+        "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "To Validate",
+        "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-070",
+    "game": "Cookie Shift Saturated",
+    "current_status": "To Validate",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "To Validate",
+        "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "To Validate",
+        "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-071",
+    "game": "Cookie Shift Super",
+    "current_status": "To Validate",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "To Validate",
+        "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "To Validate",
+        "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-072",
+    "game": "Hop Hop V1",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-11-20",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-20 19:05.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-26",
+        "status": "Iterate",
+        "reason": "Presented as Hop Hop (itch title Hop Pop). Xuléman put it in Iterate rather than approving it. He said it plays like checkers or Go: too much thinking for too little visual or emotional reward, which would hurt performance indicators. A spawn bug (new jellies appearing at random instead of replacing pre-placed tiles) was flagged during the playtest. Gemini's notes also have a short separate 'unnamed hopping game' iterate note at the same timestamp; that is treated as the same Hop Hop review, not a second title.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-26"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-073",
+    "game": "Petal Turn V1",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "status": "Iterate",
+        "reason": "Presented as Petal Turn (Picture Turn Puzzle V2), a simplified revision of the Picture Turn Puzzle that was shelved on 19 Nov. Xuléman said overlapping petals and colored sector centers were clearer, but criticized the 3D perspective, lack of satisfying feedback, and obscure picture mechanics. He marked it for iteration. In the tracker this official Notion entry is named Petal Turn V1 to distinguish it from Petal Turn V2, which was green-lit on 3 Dec.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-26"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-074",
+    "game": "Snacky Zoo V1",
+    "current_status": "Iterate",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "status": "Iterate",
+        "reason": "Meeting notes call it Snaky Zoo (and once Nike Zoo). Xuléman found the concept confusing, the rotation controls frustrating, and the goal unclear (for example why a rabbit eats connected carrots). He said CPI would be poor in its current state and moved it to Iterate. This is the original Snacky Zoo reviewed on 26 Nov, not Snacky Zoo V2, which was a new official-list entry reviewed on 3 Dec.",
+        "source": "Gameology × GA/Voodoo meeting 2026-11-26"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Iterate",
+        "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-075",
+    "game": "Magnet Lab",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-13",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 15:55.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-13",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (15:55 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-076",
+    "game": "Starsling",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-13",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 17:28.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-13",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:28 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-077",
+    "game": "Morph and Fit",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:21.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:21 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-078",
+    "game": "Pocket Bloom2",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:22.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:22 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-079",
+    "game": "Pocket Bloom",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:22.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:22 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-080",
+    "game": "Frost and Fold",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:22.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:22 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-081",
+    "game": "THREAD & SHADOW",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:23.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:23 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-082",
+    "game": "Shadow Shift 2",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:23.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:23 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-083",
+    "game": "Shadow Shift",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:23.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:23 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-084",
+    "game": "Shapes",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-14",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:24.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (17:24 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-085",
+    "game": "ESCAPEMENT",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 15:40.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-15",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (15:40 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-086",
+    "game": "Ripple Rush",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 18:06.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-15",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (18:06 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-087",
+    "game": "Atomix",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 20:14.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-15",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (20:14 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-088",
+    "game": "Jelly bounce bite",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-15",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 20:18.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-15",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (20:18 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-089",
+    "game": "Glass Loop",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-10-16",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-16 12:51.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-10-16",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (12:51 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-090",
+    "game": "Splash Chain Aqua",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-11-04",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-04 18:29.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-04",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (18:29 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-091",
+    "game": "Domino Gap V2",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-19 16:44.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-19",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (16:44 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-092",
+    "game": "Suitcase Story",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-19 19:17.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-19",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (19:17 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-093",
+    "game": "Switchback Post",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-11-25",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-25 19:03.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-11-25",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (19:03 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-094",
+    "game": "Slide Fit",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "status": null,
+        "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-12-03 15:26.",
+        "source": "Teams first posted"
+      },
+      {
+        "date": "2026-12-03",
+        "status": "Not Submitted",
+        "reason": "Tracker stage date or last update (15:26 (first posted in Teams chat).",
+        "source": "Games tracker: Stage date or last update"
+      },
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-095",
+    "game": "Fuse Fiesta",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-096",
+    "game": "TinyTrafficController",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-097",
+    "game": "magnet Shape puzzle",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-098",
+    "game": "Corner Thief",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-099",
+    "game": "Magnetic Zen Garden",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-100",
+    "game": "Petal Drop",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-101",
+    "game": "Cover The Shape",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-102",
+    "game": "POP POP PALS",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-103",
+    "game": "One-Stroke Draw",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-104",
+    "game": "Maze Card Path",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-105",
+    "game": "Dots And Boxes",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-106",
+    "game": "Stamp Smash",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-107",
+    "game": "Twin couriers",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-108",
+    "game": "Ghost Train",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-109",
+    "game": "Splash Melt",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-110",
+    "game": "Neon Hoop Rush",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-111",
+    "game": "Lantern Lighter",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-112",
+    "game": "Herd Up",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-113",
+    "game": "Pack Rat",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-114",
+    "game": "Dam Breaker",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-115",
+    "game": "Avalanche Ridge",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-116",
+    "game": "Crack Down",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-117",
+    "game": "Sand Spin",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-118",
+    "game": "Cookie Shift (Fahad itch)",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-119",
+    "game": "Blast and Deliver",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-120",
+    "game": "number tile",
+    "current_status": "Not Submitted",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "status": "Not Submitted",
+        "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
+        "source": "Games tracker: Status updated"
+      }
+    ]
+  }
+]

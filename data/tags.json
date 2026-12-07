@@ -1,0 +1,24 @@
+{
+  "genreOverrides": {
+    "VD-012": { "genre": "Casual puzzle", "derived": false },
+    "VD-072": { "genre": "Casual puzzle", "mechanic": "Hop / checkers-like", "derived": false }
+  },
+  "mechanicOverrides": {},
+  "reasonThemeLabels": {
+    "market saturated": "Too similar / saturated market",
+    "strategy depth": "Weak strategic depth",
+    "engagement": "Weak hook / engagement",
+    "art polish": "Needs polish",
+    "visual clarity": "Needs polish",
+    "UI clutter": "Needs polish",
+    "CPI / user acquisition": "CPI / clarity concerns",
+    "core mechanic": "Core mechanic concerns",
+    "level design": "Level design",
+    "monetization": "Monetization fit",
+    "hybrid-casual": "Hybrid-casual fit",
+    "performance": "Performance indicators",
+    "progression": "Progression",
+    "frustration": "Player frustration",
+    "controls / UX": "Controls / UX"
+  }
+}

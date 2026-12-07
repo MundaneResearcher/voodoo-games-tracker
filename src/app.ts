@@ -1,0 +1,553 @@
+import type { AppState, Game, SiteData, TimelineEvent } from './types';
+import { loadState, navigate, syncState } from './router';
+import { statusColor } from './statusColors';
+
+let site: SiteData;
+let state: AppState;
+let themeDark = false;
+
+function esc(s: string): string {
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function weekKey(dateStr: string): string {
+  const d = new Date(dateStr + 'T12:00:00Z');
+  const day = d.getUTCDay();
+  const monday = new Date(d);
+  monday.setUTCDate(d.getUTCDate() - ((day + 6) % 7));
+  return monday.toISOString().slice(0, 10);
+}
+
+function filterGames(): Game[] {
+  let list = [...site.games];
+  if (state.status) list = list.filter((g) => g.status === state.status);
+  if (state.person) list = list.filter((g) => g.madeBy.includes(state.person!));
+  if (state.genre) list = list.filter((g) => g.genre === state.genre);
+  if (state.mechanic) list = list.filter((g) => g.mechanic === state.mechanic);
+  if (state.buildType) list = list.filter((g) => g.buildTypes.includes(state.buildType!));
+  if (state.family) list = list.filter((g) => g.familyKey === state.family);
+  if (state.q && state.view === 'search') {
+    const q = state.q.toLowerCase();
+    list = list.filter(
+      (g) =>
+        g.name.toLowerCase().includes(q) ||
+        g.id.toLowerCase().includes(q) ||
+        g.madeBy.some((m) => m.toLowerCase().includes(q)) ||
+        g.notes.toLowerCase().includes(q) ||
+        g.pitch.toLowerCase().includes(q),
+    );
+  }
+  return list;
+}
+
+function timelineEventsFiltered(): TimelineEvent[] {
+  let ev = [...site.timelineEvents];
+  if (state.from) ev = ev.filter((e) => e.date >= state.from!);
+  if (state.to) ev = ev.filter((e) => e.date <= state.to!);
+  if (state.date) ev = ev.filter((e) => e.date === state.date);
+  const gameIds = new Set(filterGames().map((g) => g.id));
+  if (
+    state.status ||
+    state.person ||
+    state.genre ||
+    state.mechanic ||
+    state.buildType ||
+    state.family
+  ) {
+    ev = ev.filter((e) => gameIds.has(e.gameId));
+  }
+  return ev;
+}
+
+function statusPill(status: string): string {
+  const c = statusColor(status, themeDark);
+  return `<span class="pill" style="--pill:${c}">${esc(status)}</span>`;
+}
+
+function gameCard(g: Game): string {
+  return `<button type="button" class="game-card" data-game="${g.id}">
+    <div class="game-card-top">
+      <span class="mono muted">${esc(g.id)}</span>
+      ${statusPill(g.status)}
+    </div>
+    <strong>${esc(g.name)}</strong>
+    <p class="muted small">${esc(g.pitch || g.genre)}</p>
+    <p class="small">${g.madeBy.map(esc).join(' · ')}${g.daysInStatus != null ? ` · ${g.daysInStatus}d in status` : ''}</p>
+  </button>`;
+}
+
+function renderDashboard(): string {
+  const official = site.games.filter((g) => g.onOfficialList).length;
+  const green = site.statusCounts['Green Lit'] || 0;
+  const meetings = site.meetings.length;
+  return `<section class="panel">
+    <h2>Dashboard</h2>
+    <p class="lead">Office tracker for Voodoo mobile game prototypes — organized by dates, status, and review meetings.</p>
+    <div class="stat-grid">
+      <div class="stat"><span class="stat-n">${site.games.length}</span><span class="stat-l">Games tracked</span></div>
+      <div class="stat"><span class="stat-n">${official}</span><span class="stat-l">On official list</span></div>
+      <div class="stat"><span class="stat-n">${green}</span><span class="stat-l">Green Lit</span></div>
+      <div class="stat"><span class="stat-n">${meetings}</span><span class="stat-l">Review meetings</span></div>
+    </div>
+    <h3>Quick views</h3>
+    <div class="chip-row">
+      ${site.statuses
+        .filter((s) => (site.statusCounts[s] || 0) > 0)
+        .map(
+          (s) =>
+            `<button type="button" class="chip" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>${esc(s)} (${site.statusCounts[s]})</button>`,
+        )
+        .join('')}
+    </div>
+    <h3>Recent timeline</h3>
+    <div class="list-compact">
+      ${site.timelineEvents
+        .slice(0, 8)
+        .map(
+          (e) =>
+            `<div class="row-item"><span class="mono">${esc(e.date)}</span> <button type="button" class="linkish" data-game="${e.gameId}">${esc(e.gameName)}</button> ${e.status ? statusPill(e.status) : ''}<span class="muted small">${esc(e.reason.slice(0, 80))}</span></div>`,
+        )
+        .join('')}
+    </div>
+  </section>`;
+}
+
+function renderTimeline(): string {
+  const ev = timelineEventsFiltered();
+  const groups = new Map<string, TimelineEvent[]>();
+  for (const e of ev) {
+    const key = state.group === 'week' ? weekKey(e.date) : e.date;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key)!.push(e);
+  }
+  const keys = [...groups.keys()].sort((a, b) => b.localeCompare(a));
+  return `<section class="panel">
+    <h2>Date timeline</h2>
+    <p class="muted">Jump to a date or filter a range — events group by ${state.group}.</p>
+    <div class="filters-inline">
+      <label>Jump to <input type="date" id="tl-date" value="${state.date || ''}" /></label>
+      <label>From <input type="date" id="tl-from" value="${state.from || ''}" /></label>
+      <label>To <input type="date" id="tl-to" value="${state.to || ''}" /></label>
+      <label>Group
+        <select id="tl-group">
+          <option value="day" ${state.group === 'day' ? 'selected' : ''}>By day</option>
+          <option value="week" ${state.group === 'week' ? 'selected' : ''}>By week</option>
+        </select>
+      </label>
+      <button type="button" class="btn secondary" id="tl-clear">Clear dates</button>
+    </div>
+    ${keys.length === 0 ? '<p class="muted">No events in this range.</p>' : ''}
+    ${keys
+      .map((k) => {
+        const label = state.group === 'week' ? `Week of ${k}` : k;
+        const items = groups.get(k)!;
+        return `<div class="day-group"><h3>${esc(label)} <span class="muted">(${items.length})</span></h3>
+      ${items.map((e) => `<div class="row-item"><span class="tag">${esc(e.type)}</span> <button type="button" class="linkish" data-game="${e.gameId}">${esc(e.gameName)}</button> ${e.status ? statusPill(e.status) : ''}<p class="small muted">${esc(e.reason)}</p></div>`).join('')}
+    </div>`;
+      })
+      .join('')}
+  </section>`;
+}
+
+function renderPipeline(): string {
+  return `<section class="panel">
+    <h2>Status pipeline</h2>
+    <p class="muted">Click a status to filter games and timeline.</p>
+    <div class="pipeline">
+      ${site.statuses
+        .map((s) => {
+          const n = site.statusCounts[s] || 0;
+          const active = state.status === s ? ' active' : '';
+          const c = statusColor(s, themeDark);
+          return `<button type="button" class="pipe-card${active}" style="--accent:${c}" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>
+          <span class="pipe-n">${n}</span>
+          <span class="pipe-l">${esc(s)}</span>
+        </button>`;
+        })
+        .join('')}
+    </div>
+    ${state.status ? `<p>Showing <strong>${filterGames().length}</strong> games with status ${statusPill(state.status)} <button type="button" class="linkish" data-nav='${JSON.stringify({ status: null })}'>Clear</button></p>` : ''}
+    <div class="card-grid">${filterGames().map(gameCard).join('')}</div>
+  </section>`;
+}
+
+function renderMeetings(): string {
+  return `<section class="panel">
+    <h2>Meeting log</h2>
+    ${site.meetings
+      .map(
+        (m) => `<article class="meeting">
+      <header><h3>${esc(m.title)}</h3><time>${esc(m.date)}</time></header>
+      <p>${esc(m.summary)}</p>
+      ${m.docUrl ? `<p><a href="${esc(m.docUrl)}" target="_blank" rel="noopener">Meeting notes (Google Doc)</a></p>` : ''}
+      <table class="data-table"><thead><tr><th>Game</th><th>Decision</th><th>Reason</th></tr></thead><tbody>
+      ${m.decisions
+        .map(
+          (d) => `<tr>
+        <td><button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button></td>
+        <td>${d.oldStatus ? statusPill(d.oldStatus) + ' → ' : ''}${statusPill(d.newStatus)}</td>
+        <td class="reason">${esc(d.reason)}${d.requiredChanges.length ? '<ul>' + d.requiredChanges.map((r) => `<li>${esc(r)}</li>`).join('') + '</ul>' : ''}</td>
+      </tr>`,
+        )
+        .join('')}
+      </tbody></table>
+    </article>`,
+      )
+      .join('')}
+  </section>`;
+}
+
+function renderFamilies(): string {
+  const multi = site.families.filter((f) => f.gameIds.length > 1);
+  return `<section class="panel">
+    <h2>Version families</h2>
+    <p class="muted">${multi.length} families with multiple versions (e.g. Cookie Shift V1–V5).</p>
+    ${site.families
+      .map((f) => {
+        const active = state.family === f.familyKey;
+        return `<div class="family-block${active ? ' active' : ''}">
+      <button type="button" class="family-head" data-nav='${JSON.stringify({ family: f.familyKey, view: 'families' })}'>
+        <strong>${esc(f.familyKey)}</strong> <span class="muted">${f.gameIds.length} version${f.gameIds.length > 1 ? 's' : ''}</span>
+      </button>
+      <div class="family-track">
+        ${f.statuses
+          .map(
+            (s) =>
+              `<div class="family-step"><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}${s.statusSince ? `<span class="small muted">since ${esc(s.statusSince)}</span>` : ''}</div>`,
+          )
+          .join('')}
+      </div>
+    </div>`;
+      })
+      .join('')}
+    ${state.family ? `<h3>Family: ${esc(state.family)}</h3><div class="card-grid">${filterGames().map(gameCard).join('')}</div>` : ''}
+  </section>`;
+}
+
+function renderPeople(): string {
+  const sel = state.person ? site.people.find((p) => p.name === state.person) : null;
+  return `<section class="panel">
+    <h2>Teammates</h2>
+    <div class="people-grid">
+      ${site.people
+        .map((p) => {
+          const active = state.person === p.name;
+          return `<button type="button" class="person-card${active ? ' active' : ''}" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>
+          <strong>${esc(p.name)}</strong>
+          <span class="muted">${p.gameIds.length} games</span>
+          <span>Hit rate: ${p.hitRate != null ? p.hitRate + '%' : '—'} <span class="muted">(Green Lit / submitted official)</span></span>
+          <span class="small">${p.greenLit} green · ${p.submitted} submitted</span>
+        </button>`;
+        })
+        .join('')}
+    </div>
+    ${
+      sel
+        ? `<h3>${esc(sel.name)}</h3>
+    <div class="chip-row">${site.statuses.map((s) => (sel.statusCounts[s] ? `<span class="chip static">${esc(s)}: ${sel.statusCounts[s]}</span>` : '')).join('')}</div>
+    <div class="card-grid">${site.games.filter((g) => g.madeBy.includes(sel.name)).map(gameCard).join('')}</div>`
+        : ''
+    }
+  </section>`;
+}
+
+function renderFilters(): string {
+  return `<section class="panel">
+    <h2>Genre &amp; mechanic filters</h2>
+    <p class="muted">Tags from the sheet; overrides live in <code>data/tags.json</code>. Derived tags are marked.</p>
+    <h3>Genre</h3>
+    <div class="chip-row">${site.genres.map((g) => `<button type="button" class="chip${state.genre === g ? ' active' : ''}" data-nav='${JSON.stringify({ genre: g, view: 'filters' })}'>${esc(g)}</button>`).join('')}</div>
+    <h3>Mechanic</h3>
+    <div class="chip-row">${site.mechanics.map((m) => `<button type="button" class="chip${state.mechanic === m ? ' active' : ''}" data-nav='${JSON.stringify({ mechanic: m, view: 'filters' })}'>${esc(m)}</button>`).join('')}</div>
+    ${state.genre || state.mechanic ? `<div class="card-grid">${filterGames().map(gameCard).join('')}</div>` : '<p class="muted">Select a tag to filter.</p>'}
+  </section>`;
+}
+
+function renderThemes(): string {
+  const filtered = state.theme
+    ? site.reasonThemes.filter((t) => t.label === state.theme)
+    : site.reasonThemes;
+  return `<section class="panel">
+    <h2>Reason themes</h2>
+    <p class="muted">Grouped from Voodoo review meeting feedback.</p>
+    <div class="chip-row">${site.reasonThemes.map((t) => `<button type="button" class="chip${state.theme === t.label ? ' active' : ''}" data-nav='${JSON.stringify({ theme: t.label, view: 'themes' })}'>${esc(t.label)} (${t.count})</button>`).join('')}</div>
+    <ul class="theme-list">${filtered.map((t) => `<li><strong>${esc(t.label)}</strong> — ${t.count} mentions <span class="muted">e.g. ${t.examples.map(esc).join(', ')}</span></li>`).join('')}</ul>
+  </section>`;
+}
+
+function renderDays(): string {
+  const games = [...site.games].sort((a, b) => (b.daysInStatus ?? -1) - (a.daysInStatus ?? -1));
+  return `<section class="panel">
+    <h2>Days in current status</h2>
+    <p class="muted">From <code>game_history.json</code> — days since the last status change (as of site build).</p>
+    <table class="data-table sortable"><thead><tr><th>Game</th><th>Status</th><th>Since</th><th>Days</th></tr></thead><tbody>
+    ${games
+      .map(
+        (g) => `<tr>
+      <td><button type="button" class="linkish" data-game="${g.id}">${esc(g.name)}</button></td>
+      <td>${statusPill(g.status)}</td>
+      <td class="mono">${g.statusSince ? esc(g.statusSince) : '—'}</td>
+      <td class="mono">${g.daysInStatus != null ? g.daysInStatus : '—'}</td>
+    </tr>`,
+      )
+      .join('')}
+    </tbody></table>
+  </section>`;
+}
+
+function renderBuilds(): string {
+  return `<section class="panel">
+    <h2>Build types</h2>
+    <p class="muted">Derived from itch, Drive APK, web, and repo links.</p>
+    <div class="chip-row">${site.buildTypes.map((b) => `<button type="button" class="chip${state.buildType === b ? ' active' : ''}" data-nav='${JSON.stringify({ buildType: b, view: 'builds' })}'>${esc(b)}</button>`).join('')}</div>
+    ${state.buildType ? `<div class="card-grid">${filterGames().map(gameCard).join('')}</div>` : ''}
+  </section>`;
+}
+
+function renderSearch(): string {
+  const q = state.q;
+  const games = filterGames();
+  const people = site.people.filter((p) => q && p.name.toLowerCase().includes(q.toLowerCase()));
+  const meetingHits = site.meetings.flatMap((m) =>
+    m.decisions
+      .filter((d) => q && (d.reason.toLowerCase().includes(q.toLowerCase()) || d.game.toLowerCase().includes(q.toLowerCase())))
+      .map((d) => ({ m, d })),
+  );
+  const linkHits =
+    q &&
+    site.links.filter(
+      (l) =>
+        (l.url && l.url.toLowerCase().includes(q.toLowerCase())) ||
+        l.label.toLowerCase().includes(q.toLowerCase()) ||
+        l.gameName.toLowerCase().includes(q.toLowerCase()),
+    );
+  return `<section class="panel">
+    <h2>Search</h2>
+    <p class="muted">Press <kbd>/</kbd> or <kbd>Ctrl+K</kbd> anywhere. Query: <strong>${esc(q || '(empty)')}</strong></p>
+    <input type="search" id="global-search" class="search-input" placeholder="Games, people, links, meeting notes…" value="${esc(q)}" autofocus />
+    ${q ? `<h3>Games (${games.length})</h3><div class="card-grid">${games.slice(0, 24).map(gameCard).join('')}</div>
+    ${people.length ? `<h3>People</h3><div class="chip-row">${people.map((p) => `<button type="button" class="chip" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>${esc(p.name)}</button>`).join('')}</div>` : ''}
+    ${meetingHits.length ? `<h3>Meeting notes</h3><ul>${meetingHits.slice(0, 10).map(({ m, d }) => `<li>${esc(m.date)} — <button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button>: ${esc(d.reason.slice(0, 160))}…</li>`).join('')}</ul>` : ''}
+    ${linkHits && linkHits.length ? `<h3>Links</h3><ul>${linkHits.slice(0, 12).map((l) => `<li>${l.gameId ? `<button type="button" class="linkish" data-game="${l.gameId}">${esc(l.gameName)}</button>` : esc(l.label)} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a>` : ''}</li>`).join('')}</ul>` : ''}` : ''}
+  </section>`;
+}
+
+function renderDrawer(): string {
+  if (!state.gameId) return '';
+  const g = site.games.find((x) => x.id === state.gameId);
+  if (!g) return '';
+  const family = site.families.find((f) => f.familyKey === g.familyKey);
+  const meetingDecs = site.meetings.flatMap((m) =>
+    m.decisions.filter((d) => d.gameId === g.id).map((d) => ({ m, d })),
+  );
+  return `<aside class="drawer open" role="dialog" aria-label="Game detail">
+    <div class="drawer-inner">
+      <header class="drawer-head">
+        <div><span class="mono muted">${esc(g.id)}</span><h2>${esc(g.name)}</h2>${statusPill(g.status)}</div>
+        <button type="button" class="icon-btn" id="drawer-close" aria-label="Close">×</button>
+      </header>
+      <p>${esc(g.pitch)}</p>
+      <p class="muted small">${esc(g.description)}</p>
+      <p><strong>Made by</strong> ${g.madeBy.map(esc).join(', ')}</p>
+      <p><strong>Genre</strong> ${esc(g.genre)} ${g.genreDerived ? '<span class="tag">derived</span>' : ''} · <strong>Mechanic</strong> ${esc(g.mechanic)} ${g.mechanicDerived ? '<span class="tag">derived</span>' : ''}</p>
+      ${g.daysInStatus != null ? `<p><strong>Days in status</strong> ${g.daysInStatus} (since ${esc(g.statusSince || '')})</p>` : ''}
+      <h3>Links</h3>
+      <ul class="link-list">
+        ${g.links
+          .map((l) =>
+            l.url
+              ? `<li><span class="tag">${esc(l.buildType || 'Link')}</span> <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`
+              : `<li><span class="muted">${esc(l.label)}</span></li>`,
+          )
+          .join('')}
+        ${g.otherUrls.map((u) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join('')}
+      </ul>
+      <h3>History</h3>
+      <ol class="history">${g.history.map((h) => `<li><time>${esc(h.date)}</time> ${h.status ? statusPill(h.status) : ''} <span class="small">${esc(h.reason)}</span></li>`).join('')}</ol>
+      ${meetingDecs.length ? `<h3>Meeting decisions</h3>${meetingDecs.map(({ m, d }) => `<div class="row-item"><strong>${esc(m.date)}</strong> ${statusPill(d.newStatus)}<p class="small">${esc(d.reason)}</p></div>`).join('')}` : ''}
+      ${family && family.gameIds.length > 1 ? `<h3>Versions</h3>${family.statuses.map((s) => `<div><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}</div>`).join('')}` : ''}
+      ${g.notes ? `<h3>Notes</h3><p class="small notes">${esc(g.notes)}</p>` : ''}
+    </div>
+    <button type="button" class="drawer-backdrop" id="drawer-backdrop" aria-label="Close overlay"></button>
+  </aside>`;
+}
+
+const NAV: { id: AppState['view']; label: string }[] = [
+  { id: 'dashboard', label: 'Home' },
+  { id: 'timeline', label: 'Timeline' },
+  { id: 'pipeline', label: 'Pipeline' },
+  { id: 'meetings', label: 'Meetings' },
+  { id: 'families', label: 'Families' },
+  { id: 'people', label: 'Team' },
+  { id: 'filters', label: 'Tags' },
+  { id: 'themes', label: 'Themes' },
+  { id: 'days', label: 'Days' },
+  { id: 'builds', label: 'Builds' },
+  { id: 'search', label: 'Search' },
+];
+
+function renderMain(): string {
+  let body = '';
+  switch (state.view) {
+    case 'dashboard':
+      body = renderDashboard();
+      break;
+    case 'timeline':
+      body = renderTimeline();
+      break;
+    case 'pipeline':
+      body = renderPipeline();
+      break;
+    case 'meetings':
+      body = renderMeetings();
+      break;
+    case 'families':
+      body = renderFamilies();
+      break;
+    case 'people':
+      body = renderPeople();
+      break;
+    case 'filters':
+      body = renderFilters();
+      break;
+    case 'themes':
+      body = renderThemes();
+      break;
+    case 'days':
+      body = renderDays();
+      break;
+    case 'builds':
+      body = renderBuilds();
+      break;
+    case 'search':
+      body = renderSearch();
+      break;
+  }
+  return body;
+}
+
+export function render(): void {
+  const root = document.getElementById('app');
+  if (!root) return;
+  root.innerHTML = `
+    <div class="shell ${themeDark ? 'dark' : 'light'}">
+      <header class="topbar">
+        <div class="brand">
+          <span class="logo">V</span>
+          <div>
+            <strong>Voodoo Games Tracker</strong>
+            <a class="small muted" href="${esc(site.sourceSheet)}" target="_blank" rel="noopener">Source sheet</a>
+          </div>
+        </div>
+        <button type="button" class="btn secondary" id="theme-toggle">${themeDark ? 'Light' : 'Dark'}</button>
+      </header>
+      <nav class="sidenav" aria-label="Views">
+        ${NAV.map((n) => `<button type="button" class="nav-item${state.view === n.id ? ' active' : ''}" data-nav='${JSON.stringify({ view: n.id })}'>${n.label}</button>`).join('')}
+      </nav>
+      <main class="main">${renderMain()}</main>
+      ${renderDrawer()}
+    </div>`;
+  bindEvents();
+}
+
+function bindEvents(): void {
+  document.querySelectorAll('[data-nav]').forEach((el) => {
+    el.addEventListener('click', () => {
+      const partial = JSON.parse((el as HTMLElement).dataset.nav || '{}');
+      if (partial.status !== undefined && partial.status === state.status && state.view === 'pipeline') {
+        partial.status = null;
+      }
+      state = navigate(partial, state);
+      render();
+    });
+  });
+  document.querySelectorAll('[data-game]').forEach((el) => {
+    el.addEventListener('click', () => {
+      state = navigate({ gameId: (el as HTMLElement).dataset.game || null }, state);
+      render();
+    });
+  });
+  document.getElementById('drawer-close')?.addEventListener('click', () => {
+    state = navigate({ gameId: null }, state);
+    render();
+  });
+  document.getElementById('drawer-backdrop')?.addEventListener('click', () => {
+    state = navigate({ gameId: null }, state);
+    render();
+  });
+  document.getElementById('theme-toggle')?.addEventListener('click', () => {
+    themeDark = !themeDark;
+    localStorage.setItem('vgt-theme', themeDark ? 'dark' : 'light');
+    render();
+  });
+
+  const tlDate = document.getElementById('tl-date') as HTMLInputElement | null;
+  const tlFrom = document.getElementById('tl-from') as HTMLInputElement | null;
+  const tlTo = document.getElementById('tl-to') as HTMLInputElement | null;
+  const tlGroup = document.getElementById('tl-group') as HTMLSelectElement | null;
+  const applyTl = () => {
+    state = navigate(
+      {
+        date: tlDate?.value || null,
+        from: tlFrom?.value || null,
+        to: tlTo?.value || null,
+        group: (tlGroup?.value as 'day' | 'week') || 'day',
+        view: 'timeline',
+      },
+      state,
+    );
+    render();
+  };
+  tlDate?.addEventListener('change', applyTl);
+  tlFrom?.addEventListener('change', applyTl);
+  tlTo?.addEventListener('change', applyTl);
+  tlGroup?.addEventListener('change', applyTl);
+  document.getElementById('tl-clear')?.addEventListener('click', () => {
+    state = navigate({ date: null, from: null, to: null, view: 'timeline' }, state);
+    render();
+  });
+
+  const searchInput = document.getElementById('global-search') as HTMLInputElement | null;
+  searchInput?.addEventListener('input', () => {
+    state = navigate({ q: searchInput.value, view: 'search' }, state);
+    render();
+    (document.getElementById('global-search') as HTMLInputElement | null)?.focus();
+  });
+}
+
+export async function initApp(): Promise<void> {
+  themeDark =
+    localStorage.getItem('vgt-theme') === 'dark' ||
+    (!localStorage.getItem('vgt-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  const base = import.meta.env.BASE_URL;
+  const res = await fetch(`${base}data/site.json`);
+  site = await res.json();
+  state = loadState();
+  syncState(state);
+
+  window.addEventListener('hashchange', () => {
+    state = { ...state, ...loadState() };
+    render();
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      state = navigate({ view: 'search' }, state);
+      render();
+      setTimeout(() => document.getElementById('global-search')?.focus(), 0);
+    }
+    if (e.key === '/' && !(e.target as HTMLElement).matches('input, textarea')) {
+      e.preventDefault();
+      state = navigate({ view: 'search' }, state);
+      render();
+      setTimeout(() => document.getElementById('global-search')?.focus(), 0);
+    }
+  });
+
+  render();
+}
