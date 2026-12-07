@@ -168,11 +168,16 @@
         border-color: var(--accent);
       }
       .pill {
+        --pill: #64748b;
         display: inline-block;
-        padding: 0.15rem 0.45rem;
+        padding: 0.12rem 0.48rem;
         border-radius: 999px;
-        font-size: 0.75rem;
-        background: var(--accent-soft);
+        font-size: 0.72rem;
+        font-weight: 600;
+        white-space: nowrap;
+        background: color-mix(in srgb, var(--pill) 20%, transparent);
+        color: var(--pill);
+        border: 1px solid color-mix(in srgb, var(--pill) 42%, transparent);
       }
       .url-row {
         display: flex;
@@ -560,6 +565,33 @@
         return raw === true || /^true$/i.test(String(raw || '').trim());
       }
 
+      const STATUS_COLORS = {
+        'New Proposal': { light: '#0ea5e9', dark: '#38bdf8' },
+        'To Validate': { light: '#6366f1', dark: '#818cf8' },
+        'Green Lit': { light: '#16a34a', dark: '#4ade80' },
+        Iterate: { light: '#ca8a04', dark: '#facc15' },
+        Shelved: { light: '#7c3aed', dark: '#c4b5fd' },
+        Killed: { light: '#dc2626', dark: '#f87171' },
+        'Not Submitted': { light: '#78716c', dark: '#a8a29e' },
+        'In development': { light: '#2563eb', dark: '#60a5fa' },
+        'Prototype ready': { light: '#5b21b6', dark: '#a78bfa' },
+        'In QA': { light: '#db2777', dark: '#f472b6' },
+        'On hold': { light: '#b45309', dark: '#fb923c' },
+      };
+
+      function statusPillColor(status) {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        const c = STATUS_COLORS[status];
+        if (!c) return dark ? '#94a3b8' : '#64748b';
+        return dark ? c.dark : c.light;
+      }
+
+      function statusPillHtml(status) {
+        const s = String(status ?? '');
+        const c = statusPillColor(s);
+        return '<span class="pill" style="--pill:' + c + '">' + esc(s) + '</span>';
+      }
+
       function familyKey(name) {
         const base = String(name || '')
           .replace(/\s*\(.*?v\d+.*?\)\s*$/i, '')
@@ -711,9 +743,9 @@
             '</td><td>' +
             (isGoodPotentialCell(g['Good potential']) ? '<span class="gp-star" title="Good potential">★</span> ' : '') +
             esc(g['Game name']) +
-            '</td><td><span class="pill">' +
-            esc(g.Status) +
-            '</span></td><td>' +
+            '</td><td>' +
+            statusPillHtml(g.Status) +
+            '</td><td>' +
             esc(g['Made by']) +
             '</td><td class="mono small">' +
             esc(g['Teams first posted']) +
@@ -1495,6 +1527,7 @@
         const dark = root.dataset.theme !== 'dark';
         root.dataset.theme = dark ? 'dark' : 'light';
         document.getElementById('theme-btn').textContent = dark ? 'Light mode' : 'Dark mode';
+        if (data.games.length) renderGames();
       });
       document.querySelectorAll('[data-tab]').forEach((btn) =>
         btn.addEventListener('click', () => showTab(btn.dataset.tab)),
