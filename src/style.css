@@ -225,6 +225,20 @@ body {
   margin: 0.5rem 0 1rem;
 }
 
+.active-filters-row {
+  margin: 0.5rem 0 0.65rem;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.active-filter-chip {
+  font-weight: 600;
+}
+
+.active-filter-clear {
+  margin-left: auto;
+}
+
 .chip-row.subtle {
   margin-top: 0.35rem;
 }
