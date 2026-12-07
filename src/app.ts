@@ -6,10 +6,20 @@ import {
   filterExportNoiseWhenBetterExists,
   normalizeTimelineEvent,
 } from './timeline';
+import { loadConfig, type SiteConfig } from './config';
+import { buildGameById, getDataMeta, loadSiteData } from './dataSource';
+import {
+  maybeConfettiGreenLit,
+  runPostRenderAnimations,
+  setAnimationTheme,
+  snapshotKanbanPositions,
+} from './animations';
+import { mascotSvg } from './mascot';
 
 let site: SiteData;
 let state: AppState;
 let themeDark = false;
+let siteConfig: SiteConfig = { readApiUrl: '', adminPanelUrl: '' };
 
 function esc(s: string | null | undefined): string {
   return String(s ?? '')
@@ -88,6 +98,18 @@ function timelineRow(e: TimelineEvent): string {
 
 function applyThemeToDocument(): void {
   document.documentElement.dataset.theme = themeDark ? 'dark' : 'light';
+  setAnimationTheme(themeDark);
+}
+
+function dataSourceBanner(): string {
+  const meta = getDataMeta();
+  if (meta.mode === 'live') {
+    return `<span class="live-badge">Live from Sheet · updated ${meta.liveAgeSec ?? 0}s ago</span>`;
+  }
+  if (meta.error) {
+    return `<span class="snapshot-badge">Showing snapshot — live feed unavailable</span>`;
+  }
+  return `<span class="snapshot-badge">Snapshot data</span>`;
 }
 
 function historyLabel(h: HistoryEvent): string {
@@ -108,8 +130,9 @@ function statusPill(status: string): string {
   return `<span class="pill" style="--pill:${c}">${esc(status)}</span>`;
 }
 
-function gameCard(g: Game): string {
-  return `<button type="button" class="game-card" data-game="${g.id}">
+function gameCard(g: Game, extraClass = ''): string {
+  const green = g.status === 'Green Lit' ? ' green-lit-glow' : '';
+  return `<button type="button" class="game-card kanban-card${green} ${extraClass}" data-game="${g.id}" data-kanban-id="${g.id}">
     <div class="game-card-top">
       <span class="mono muted">${esc(g.id)}</span>
       ${statusPill(g.status)}
@@ -138,10 +161,10 @@ function renderDashboard(): string {
     <h2>Dashboard</h2>
     <p class="lead">Office tracker for Voodoo mobile game prototypes — organized by dates, status, and review meetings.</p>
     <div class="stat-grid">
-      <div class="stat"><span class="stat-n">${site.games.length}</span><span class="stat-l">Games tracked</span></div>
-      <div class="stat"><span class="stat-n">${official}</span><span class="stat-l">On official list</span></div>
-      <div class="stat"><span class="stat-n">${green}</span><span class="stat-l">Green Lit</span></div>
-      <div class="stat"><span class="stat-n">${meetings}</span><span class="stat-l">Review meetings</span></div>
+      <div class="stat"><span class="stat-n" data-count="${site.games.length}">${site.games.length}</span><span class="stat-l">Games tracked</span></div>
+      <div class="stat"><span class="stat-n" data-count="${official}">${official}</span><span class="stat-l">On official list</span></div>
+      <div class="stat"><span class="stat-n" data-count="${green}">${green}</span><span class="stat-l">Green Lit</span></div>
+      <div class="stat"><span class="stat-n" data-count="${meetings}">${meetings}</span><span class="stat-l">Review meetings</span></div>
     </div>
     ${
       dc
@@ -204,30 +227,73 @@ function renderTimeline(): string {
 }
 
 function renderPipeline(): string {
+  const games = filterGames();
+  const columns = site.statuses.map((s) => {
+    const colGames = games.filter((g) => g.status === s);
+    const c = statusColor(s, themeDark);
+    const active = state.status === s ? ' active' : '';
+    return `<div class="kanban-col${active}" style="--col-accent:${c}">
+      <button type="button" class="kanban-col-head" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>
+        ${statusPill(s)} <span class="muted">(${colGames.length})</span>
+      </button>
+      <div class="kanban-col-body">${colGames.map((g) => gameCard(g)).join('') || `<p class="empty-col muted small">${mascotSvg('mascot-mini')} Nothing here</p>`}</div>
+    </div>`;
+  });
   return `<section class="panel">
     <h2>Status pipeline</h2>
-    <p class="muted">Click a status to filter games and timeline.</p>
-    <div class="pipeline">
-      ${site.statuses
-        .map((s) => {
-          const n = site.statusCounts[s] || 0;
-          const active = state.status === s ? ' active' : '';
-          const c = statusColor(s, themeDark);
-          return `<button type="button" class="pipe-card${active}" style="--accent:${c}" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>
-          <span class="pipe-n">${n}</span>
-          <span class="pipe-l">${esc(s)}</span>
-        </button>`;
-        })
-        .join('')}
-    </div>
-    ${state.status ? `<p>Showing <strong>${filterGames().length}</strong> games with status ${statusPill(state.status)} <button type="button" class="linkish" data-nav='${JSON.stringify({ status: null })}'>Clear</button></p>` : ''}
-    <div class="card-grid">${filterGames().map(gameCard).join('')}</div>
+    <p class="muted">Kanban by status — click a column header to filter.</p>
+    ${state.status ? `<p>Filter: ${statusPill(state.status)} <button type="button" class="linkish" data-nav='${JSON.stringify({ status: null })}'>Show all columns</button></p>` : ''}
+    <div class="kanban-board">${columns.join('')}</div>
   </section>`;
 }
 
+function familyTreeSvg(familyKey: string, statuses: { id: string; name: string; status: string }[]): string {
+  if (statuses.length < 2) return '';
+  const h = 48 * statuses.length + 24;
+  const nodes = statuses
+    .map((s, i) => {
+      const y = 36 + i * 48;
+      const c = statusColor(s.status, themeDark);
+      return `<circle cx="24" cy="${y}" r="10" fill="${c}" />
+        <text x="44" y="${y + 4}" class="tree-label">${esc(s.name)}</text>`;
+    })
+    .join('');
+  const paths = statuses
+    .slice(1)
+    .map((_, i) => {
+      const y1 = 36 + i * 48;
+      const y2 = 36 + (i + 1) * 48;
+      return `<path class="draw" d="M24 ${y1 + 10} V ${y2 - 10}" stroke="var(--accent)" stroke-width="2" fill="none"/>`;
+    })
+    .join('');
+  return `<svg class="family-tree" viewBox="0 0 280 ${h}" height="${Math.min(h, 220)}" aria-label="Version tree for ${esc(familyKey)}">${paths}${nodes}</svg>`;
+}
+
 function renderMeetings(): string {
+  const mi = state.meetingReplay ?? 0;
+  const si = state.replayStep ?? 0;
+  const meeting = site.meetings[mi];
+  const dec = meeting?.decisions[si];
+  const replay = meeting
+    ? `<div class="meeting-replay panel-inner">
+      <h3>Meeting replay</h3>
+      <p class="muted">${esc(meeting.title)} · ${esc(meeting.date)}</p>
+      <div class="replay-stage">
+        <span class="replay-chip pill" data-from="${esc(dec?.oldStatus || '')}" data-to="${esc(dec?.newStatus || '')}">
+          ${dec?.oldStatus ? statusPill(dec.oldStatus) + ' → ' : ''}${dec ? statusPill(dec.newStatus) : ''}
+        </span>
+        <p class="reason">${dec ? esc(dec.reason) : 'No decisions'}</p>
+      </div>
+      <div class="toolbar">
+        <button type="button" class="btn" id="replay-prev">Prev</button>
+        <button type="button" class="btn primary" id="replay-next">Next</button>
+        <select id="replay-meeting">${site.meetings.map((m, i) => `<option value="${i}" ${i === mi ? 'selected' : ''}>${esc(m.date)}</option>`).join('')}</select>
+      </div>
+    </div>`
+    : '';
   return `<section class="panel">
     <h2>Meeting log</h2>
+    ${replay}
     ${site.meetings
       .map(
         (m) => `<article class="meeting">
@@ -263,6 +329,7 @@ function renderFamilies(): string {
       <button type="button" class="family-head" data-nav='${JSON.stringify({ family: f.familyKey, view: 'families' })}'>
         <strong>${esc(f.familyKey)}</strong> <span class="muted">${f.gameIds.length} version${f.gameIds.length > 1 ? 's' : ''}</span>
       </button>
+      ${f.statuses.length > 1 ? familyTreeSvg(f.familyKey, f.statuses) : ''}
       <div class="family-track">
         ${f.statuses
           .map(
@@ -286,12 +353,26 @@ function renderPeople(): string {
       ${site.people
         .map((p) => {
           const active = state.person === p.name;
-          return `<button type="button" class="person-card${active ? ' active' : ''}" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>
-          <strong>${esc(p.name)}</strong>
-          <span class="muted">${p.gameIds.length} games</span>
-          <span>Hit rate: ${p.hitRate != null ? p.hitRate + '%' : '—'} <span class="muted">(Green Lit / submitted official)</span></span>
-          <span class="small">${p.greenLit} green · ${p.submitted} submitted</span>
-        </button>`;
+          const initials = p.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
+          const rate = p.hitRate ?? 0;
+          return `<div class="person-flip${active ? ' active' : ''}" data-hit-rate="${rate}" data-nav-person='${esc(p.name)}'>
+          <div class="person-flip-inner">
+            <button type="button" class="person-face front" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>
+              <svg class="hit-svg" viewBox="0 0 100 100" width="88" height="88">
+                <circle cx="50" cy="50" r="42" fill="none" stroke="var(--border)" stroke-width="8"/>
+                <circle class="hit-ring" cx="50" cy="50" r="42" fill="none" stroke="var(--accent)" stroke-width="8" transform="rotate(-90 50 50)"/>
+              </svg>
+              <span class="avatar">${esc(initials)}</span>
+              <strong>${esc(p.name)}</strong>
+              <span class="muted">Hit rate ${p.hitRate != null ? p.hitRate + '%' : '—'}</span>
+            </button>
+            <div class="person-face back">
+              <strong>${esc(p.name)}</strong>
+              <span class="small">${p.gameIds.length} games · ${p.greenLit} green</span>
+              <button type="button" class="linkish" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>View games</button>
+            </div>
+          </div>
+        </div>`;
         })
         .join('')}
     </div>
@@ -510,10 +591,14 @@ export function render(): void {
             <a class="small muted" href="${esc(site.sourceSheet)}" target="_blank" rel="noopener">Source sheet</a>
           </div>
         </div>
-        <button type="button" class="btn secondary theme-toggle" id="theme-toggle" aria-label="Switch to ${themeNext} mode">
-          <span aria-hidden="true">${themeDark ? '☀️' : '🌙'}</span>
-          <span>${themeDark ? 'Light mode' : 'Dark mode'}</span>
-        </button>
+        <div class="topbar-actions">
+          ${dataSourceBanner()}
+          ${siteConfig.adminPanelUrl ? `<a class="btn secondary" href="${esc(siteConfig.adminPanelUrl)}" target="_blank" rel="noopener noreferrer">Admin</a>` : ''}
+          <button type="button" class="btn secondary theme-toggle" id="theme-toggle" aria-label="Switch to ${themeNext} mode">
+            <span aria-hidden="true">${themeDark ? '☀️' : '🌙'}</span>
+            <span>${themeDark ? 'Light mode' : 'Dark mode'}</span>
+          </button>
+        </div>
       </header>
       <nav class="sidenav" aria-label="Views">
         ${NAV.map((n) => `<button type="button" class="nav-item${state.view === n.id ? ' active' : ''}" data-nav='${JSON.stringify({ view: n.id })}'>${n.label}</button>`).join('')}
@@ -529,6 +614,8 @@ export function render(): void {
       ${safeRenderDrawer()}
     </div>`;
   bindEvents();
+  if (state.view === 'pipeline') snapshotKanbanPositions();
+  runPostRenderAnimations(state.view, site, state as unknown as Record<string, unknown>);
   } catch (err) {
     console.error('Render failed:', err);
     root.innerHTML = `<div class="load-error panel" role="alert">
@@ -551,6 +638,7 @@ function safeRenderDrawer(): string {
 function bindEvents(): void {
   document.querySelectorAll('[data-nav]').forEach((el) => {
     el.addEventListener('click', () => {
+      if (state.view === 'pipeline') snapshotKanbanPositions();
       const partial = JSON.parse((el as HTMLElement).dataset.nav || '{}');
       if (partial.status !== undefined && partial.status === state.status && state.view === 'pipeline') {
         partial.status = null;
@@ -561,9 +649,31 @@ function bindEvents(): void {
   });
   document.querySelectorAll('[data-game]').forEach((el) => {
     el.addEventListener('click', () => {
-      state = navigate({ gameId: (el as HTMLElement).dataset.game || null }, state);
+      const id = (el as HTMLElement).dataset.game || null;
+      const g = id ? site.games.find((x) => x.id === id) : null;
+      state = navigate({ gameId: id }, state);
       render();
+      maybeConfettiGreenLit(g?.status);
     });
+  });
+  document.getElementById('replay-next')?.addEventListener('click', () => {
+    const mi = state.meetingReplay ?? 0;
+    const m = site.meetings[mi];
+    const max = (m?.decisions.length ?? 1) - 1;
+    const step = Math.min(max, (state.replayStep ?? 0) + 1);
+    state = navigate({ meetingReplay: mi, replayStep: step, view: 'meetings' }, state);
+    render();
+  });
+  document.getElementById('replay-prev')?.addEventListener('click', () => {
+    const mi = state.meetingReplay ?? 0;
+    const step = Math.max(0, (state.replayStep ?? 0) - 1);
+    state = navigate({ meetingReplay: mi, replayStep: step, view: 'meetings' }, state);
+    render();
+  });
+  document.getElementById('replay-meeting')?.addEventListener('change', (e) => {
+    const mi = Number((e.target as HTMLSelectElement).value);
+    state = navigate({ meetingReplay: mi, replayStep: 0, view: 'meetings' }, state);
+    render();
   });
   document.getElementById('drawer-close')?.addEventListener('click', () => {
     state = navigate({ gameId: null }, state);
@@ -620,15 +730,9 @@ export async function initApp(): Promise<void> {
   else themeDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
   applyThemeToDocument();
   const base = import.meta.env.BASE_URL;
-  const res = await fetch(`${base}data/site.json`);
-  if (!res.ok) throw new Error(`Could not load tracker data (HTTP ${res.status})`);
-  const raw = await res.json();
-  gameById = Object.fromEntries((raw.games ?? []).map((g: Game) => [g.id, g]));
-  site = {
-    ...raw,
-    timelineEvents: normalizeTimelineList(raw.timelineEvents),
-    recentTimeline: normalizeTimelineList(raw.recentTimeline),
-  };
+  siteConfig = await loadConfig(base);
+  site = await loadSiteData(base, siteConfig);
+  gameById = buildGameById(site.games);
   state = loadState();
   syncState(state);
 

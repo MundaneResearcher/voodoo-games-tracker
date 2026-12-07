@@ -69,10 +69,11 @@ for (const theme of ['light', 'dark']) {
       if (msg.type() === 'error') errors.push(msg.text());
     });
     await page.goto(`${origin}/#view=${view}`, { waitUntil: 'networkidle' });
+    await page.locator('#drawer-close').click({ timeout: 800 }).catch(() => {});
     if (theme === 'dark') {
       const t = page.locator('#theme-toggle');
       const txt = await t.textContent();
-      if (txt?.includes('Dark mode')) await t.click();
+      if (txt?.includes('Dark mode')) await t.click({ force: true });
     }
     const text = await page.locator('body').innerText();
     if (text.includes('Failed to load tracker data') || text.includes('Could not start')) {

@@ -145,4 +145,6 @@ export interface AppState {
   to: string | null;
   group: 'day' | 'week';
   q: string;
+  meetingReplay: number | null;
+  replayStep: number | null;
 }

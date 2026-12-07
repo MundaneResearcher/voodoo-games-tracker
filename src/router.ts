@@ -15,6 +15,8 @@ const DEFAULT: AppState = {
   to: null,
   group: 'day',
   q: '',
+  meetingReplay: null,
+  replayStep: null,
 };
 
 const VIEWS: ViewId[] = [
@@ -51,12 +53,18 @@ function parseHash(): Partial<AppState> {
     'from',
     'to',
     'q',
+    'meetingReplay',
+    'replayStep',
   ] as const) {
     const v = params.get(key);
     if (v) out[key] = decodeURIComponent(v);
   }
   const g = params.get('group');
   if (g === 'week' || g === 'day') out.group = g;
+  const mr = params.get('meetingReplay');
+  const rs = params.get('replayStep');
+  if (mr != null && mr !== '') out.meetingReplay = Number(mr);
+  if (rs != null && rs !== '') out.replayStep = Number(rs);
   return out;
 }
 
@@ -80,6 +88,8 @@ export function syncState(state: AppState): void {
   if (state.to) params.set('to', state.to);
   if (state.group !== 'day') params.set('group', state.group);
   if (state.q) params.set('q', state.q);
+  if (state.meetingReplay != null) params.set('meetingReplay', String(state.meetingReplay));
+  if (state.replayStep != null) params.set('replayStep', String(state.replayStep));
   const next = params.toString();
   const hash = `#${next}`;
   if (window.location.hash !== hash) {

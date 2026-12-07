@@ -40,6 +40,13 @@ Commit the updated files under `data/` (and `public/data/site.json` if you check
 
 `scripts/build-data.mjs` removes emails, mailto links, Meet/Calendar invites, Scribbl URLs, and payment/contract language from published JSON. Rows/links marked “Not a game” are omitted from public link URLs.
 
+## Live Google Sheet + admin
+
+- Apps Script sources: [`apps-script/`](apps-script/) — see [`apps-script/DEPLOY.md`](apps-script/DEPLOY.md) for two web app deployments (public read API + owner-only admin).
+- Site config: [`public/config.json`](public/config.json) — set `readApiUrl` and `adminPanelUrl` after deploy (leave empty for snapshot-only).
+- Regenerate `apps-script/BuildSite.gs` after changing [`scripts/build-site-lib.mjs`](scripts/build-site-lib.mjs): `node scripts/pack-gas-build.mjs`.
+- Optional CI: set repo secret `READ_API_URL` for hourly snapshot refresh (`.github/workflows/refresh-snapshot.yml`).
+
 ## Local development
 
 ```bash

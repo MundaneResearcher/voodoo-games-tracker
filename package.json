@@ -7,14 +7,17 @@
     "build:data": "node scripts/build-data.mjs",
     "dev": "npm run build:data && vite",
     "build": "npm run build:data && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "smoke": "npm run build && node scripts/smoke-views.mjs"
   },
   "devDependencies": {
+    "@types/canvas-confetti": "^1.9.0",
     "playwright": "^1.49.1",
     "typescript": "~5.6.2",
     "vite": "^5.4.11"
   },
   "dependencies": {
+    "canvas-confetti": "^1.9.4",
     "csv-parse": "^7.0.3"
   }
 }
