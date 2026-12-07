@@ -35,7 +35,7 @@ function assertAdmin_() {
 }
 
 function notAuthorizedHtml_() {
-  return HtmlService.createHtmlOutput('<!DOCTYPE html><html><body><p>Not authorized</p></body></html>')
-    .setTitle('Not authorized')
-    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.DENY);
+  return HtmlService.createHtmlOutput('<!DOCTYPE html><html><body><p>Not authorized</p></body></html>').setTitle(
+    'Not authorized',
+  );
 }
