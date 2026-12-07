@@ -1,0 +1,93 @@
+import { chromium } from 'playwright';
+import { createServer } from 'node:http';
+import { readFileSync, existsSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const dist = path.join(__dirname, '..', 'dist');
+const basePath = '/voodoo-games-tracker';
+const port = 4174;
+
+function contentType(file) {
+  if (file.endsWith('.html')) return 'text/html';
+  if (file.endsWith('.js')) return 'text/javascript';
+  if (file.endsWith('.css')) return 'text/css';
+  if (file.endsWith('.json')) return 'application/json';
+  if (file.endsWith('.svg')) return 'image/svg+xml';
+  if (file.endsWith('.map')) return 'application/json';
+  return 'application/octet-stream';
+}
+
+const server = createServer((req, res) => {
+  let urlPath = req.url?.split('?')[0] ?? '/';
+  if (urlPath === '/') urlPath = `${basePath}/`;
+  if (!urlPath.startsWith(basePath)) {
+    res.writeHead(404);
+    res.end('Not found');
+    return;
+  }
+  let rel = urlPath.slice(basePath.length) || '/index.html';
+  if (rel.endsWith('/')) rel += 'index.html';
+  const file = path.join(dist, rel);
+  if (!existsSync(file)) {
+    res.writeHead(404);
+    res.end('Not found');
+    return;
+  }
+  res.writeHead(200, { 'Content-Type': contentType(file) });
+  res.end(readFileSync(file));
+});
+
+await new Promise((resolve) => server.listen(port, '127.0.0.1', resolve));
+
+const origin = `http://127.0.0.1:${port}${basePath}`;
+const views = [
+  'dashboard',
+  'timeline&from=2026-11-01&to=2026-12-07',
+  'pipeline',
+  'meetings',
+  'families',
+  'people',
+  'filters',
+  'themes',
+  'days',
+  'builds',
+  'search',
+  'pipeline&gameId=VD-012',
+];
+
+const browser = await chromium.launch();
+let failed = false;
+
+for (const theme of ['light', 'dark']) {
+  for (const view of views) {
+    const page = await browser.newPage();
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(e.message));
+    page.on('console', (msg) => {
+      if (msg.type() === 'error') errors.push(msg.text());
+    });
+    await page.goto(`${origin}/#view=${view}`, { waitUntil: 'networkidle' });
+    if (theme === 'dark') {
+      const t = page.locator('#theme-toggle');
+      const txt = await t.textContent();
+      if (txt?.includes('Dark mode')) await t.click();
+    }
+    const text = await page.locator('body').innerText();
+    if (text.includes('Failed to load tracker data') || text.includes('Could not start')) {
+      errors.push(`Fatal copy visible on view=${view}`);
+    }
+    if (errors.length) {
+      failed = true;
+      console.error('FAIL', theme, view, errors);
+    } else {
+      console.log('OK', theme, view);
+    }
+    await page.close();
+  }
+}
+
+server.close();
+await browser.close();
+if (failed) process.exit(1);

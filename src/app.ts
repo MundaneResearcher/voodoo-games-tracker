@@ -1,18 +1,28 @@
 import type { AppState, Game, HistoryEvent, SiteData, TimelineEvent } from './types';
 import { loadState, navigate, syncState } from './router';
 import { statusColor } from './statusColors';
-import { collapseTimelineEvents, filterExportNoiseWhenBetterExists } from './timeline';
+import {
+  collapseTimelineEvents,
+  filterExportNoiseWhenBetterExists,
+  normalizeTimelineEvent,
+} from './timeline';
 
 let site: SiteData;
 let state: AppState;
 let themeDark = false;
 
-function esc(s: string): string {
-  return s
+function esc(s: string | null | undefined): string {
+  return String(s ?? '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
+}
+
+let gameById: Record<string, Game> = {};
+
+function normalizeTimelineList(events: TimelineEvent[] | undefined): TimelineEvent[] {
+  return (events ?? []).map((e) => normalizeTimelineEvent(e, gameById));
 }
 
 function weekKey(dateStr: string): string {
@@ -46,7 +56,7 @@ function filterGames(): Game[] {
 }
 
 function timelineEventsFiltered(): TimelineEvent[] {
-  let ev = [...site.timelineEvents];
+  let ev = normalizeTimelineList(site.timelineEvents);
   if (state.from) ev = ev.filter((e) => e.date >= state.from!);
   if (state.to) ev = ev.filter((e) => e.date <= state.to!);
   if (state.date) ev = ev.filter((e) => e.date === state.date);
@@ -120,7 +130,9 @@ function renderDashboard(): string {
   const official = site.games.filter((g) => g.onOfficialList).length;
   const green = site.statusCounts['Green Lit'] || 0;
   const meetings = site.meetings.length;
-  const recent = site.recentTimeline?.length ? site.recentTimeline : site.timelineEvents.slice(0, 12);
+  const recent = site.recentTimeline?.length
+    ? normalizeTimelineList(site.recentTimeline)
+    : normalizeTimelineList(site.timelineEvents).slice(0, 12);
   const dc = site.dateCoverage;
   return `<section class="panel">
     <h2>Dashboard</h2>
@@ -429,6 +441,19 @@ const NAV: { id: AppState['view']; label: string }[] = [
 ];
 
 function renderMain(): string {
+  try {
+    return renderMainInner();
+  } catch (err) {
+    console.error('View render failed:', state.view, err);
+    return `<section class="panel error-panel" role="alert">
+      <h2>Could not render this view</h2>
+      <p class="muted">Navigation and other parts of the app should still work. Try another tab or refresh the page.</p>
+      <p class="small mono">${esc(err instanceof Error ? err.message : String(err))}</p>
+    </section>`;
+  }
+}
+
+function renderMainInner(): string {
   let body = '';
   switch (state.view) {
     case 'dashboard':
@@ -473,6 +498,7 @@ export function render(): void {
   const root = document.getElementById('app');
   if (!root) return;
   const themeNext = themeDark ? 'light' : 'dark';
+  try {
   root.innerHTML = `
     <h1 class="visually-hidden">Voodoo Games Tracker</h1>
     <div class="shell">
@@ -492,10 +518,34 @@ export function render(): void {
       <nav class="sidenav" aria-label="Views">
         ${NAV.map((n) => `<button type="button" class="nav-item${state.view === n.id ? ' active' : ''}" data-nav='${JSON.stringify({ view: n.id })}'>${n.label}</button>`).join('')}
       </nav>
-      <main class="main">${renderMain()}</main>
-      ${renderDrawer()}
+      <main class="main">
+        ${renderMain()}
+        <footer class="site-footer muted small">
+          <span>UI v${esc(__APP_VERSION__)}</span>
+          <span aria-hidden="true"> · </span>
+          <span>Data ${esc(site.generatedAt)}</span>
+        </footer>
+      </main>
+      ${safeRenderDrawer()}
     </div>`;
   bindEvents();
+  } catch (err) {
+    console.error('Render failed:', err);
+    root.innerHTML = `<div class="load-error panel" role="alert">
+      <h1>Voodoo Games Tracker</h1>
+      <p>Something went wrong while drawing the page. Try refreshing.</p>
+      <p class="small muted">${esc(err instanceof Error ? err.message : String(err))}</p>
+    </div>`;
+  }
+}
+
+function safeRenderDrawer(): string {
+  try {
+    return renderDrawer();
+  } catch (err) {
+    console.error('Drawer render failed:', err);
+    return '';
+  }
 }
 
 function bindEvents(): void {
@@ -571,7 +621,14 @@ export async function initApp(): Promise<void> {
   applyThemeToDocument();
   const base = import.meta.env.BASE_URL;
   const res = await fetch(`${base}data/site.json`);
-  site = await res.json();
+  if (!res.ok) throw new Error(`Could not load tracker data (HTTP ${res.status})`);
+  const raw = await res.json();
+  gameById = Object.fromEntries((raw.games ?? []).map((g: Game) => [g.id, g]));
+  site = {
+    ...raw,
+    timelineEvents: normalizeTimelineList(raw.timelineEvents),
+    recentTimeline: normalizeTimelineList(raw.recentTimeline),
+  };
   state = loadState();
   syncState(state);
 

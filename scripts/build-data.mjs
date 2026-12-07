@@ -545,7 +545,14 @@ function main() {
     else exportDateOnly++;
   }
 
-  const timelineDisplay = dropExportNoiseWhenBetterExists(timelineForCoverage);
+  const finalizeTimeline = (list) =>
+    list.map((e) => ({
+      ...e,
+      gameName: e.gameName || gameById[e.gameId]?.name || e.gameId || 'Unknown game',
+      label: e.label || 'Update',
+    }));
+
+  const timelineDisplay = finalizeTimeline(dropExportNoiseWhenBetterExists(timelineForCoverage));
   const timelineEvents = timelineDisplay;
   const recentSorted = [
     ...timelineDisplay.filter((e) => !e.isExportNoise),
