@@ -119,8 +119,16 @@ if (existsSync(sitePath)) {
       failed = true;
     }
   }
+  const importDay = '2026-12-06';
+  const mainDates = (site.games || []).map((g) => g.mainDate || g.anchorDate || '');
+  const onImport = mainDates.filter((d) => d === importDay).length;
+  const pct = site.games?.length ? onImport / site.games.length : 0;
+  if (pct >= 0.15) {
+    console.error('FAIL too many games on bulk import date', { onImport, total: site.games.length, pct });
+    failed = true;
+  }
   if (!failed) {
-    console.log('OK family rollup', { rows, families, statusSum });
+    console.log('OK family rollup', { rows, families, statusSum, importDayGames: onImport, importPct: pct });
   }
 } else {
   console.error('FAIL missing dist/data/site.json');

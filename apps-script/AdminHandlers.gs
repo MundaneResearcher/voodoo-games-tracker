@@ -1,13 +1,34 @@
 function getAdminBootstrap() {
   assertAdmin_();
   var ss = getSpreadsheet_();
+  var gameSh = ss.getSheetByName(TAB_GAMES);
+  var linkSh = ss.getSheetByName(TAB_LINKS);
   return {
-    games: sheetToObjects_(ss.getSheetByName(TAB_GAMES)),
-    links: sheetToObjects_(ss.getSheetByName(TAB_LINKS)),
+    games: sheetToObjects_(gameSh),
+    links: sheetToObjects_(linkSh),
+    gameHeaders: headerRow_(gameSh),
+    linkHeaders: headerRow_(linkSh),
     statuses: readListColumn_(TAB_LISTS, 1, 2, 11),
     people: readListColumn_(TAB_LISTS, 7, 2, 24),
     changeLog: getChangeLogRows_(50),
+    nextGameId: nextGameId_(),
   };
+}
+
+function headerRow_(sheet) {
+  if (!sheet || sheet.getLastColumn() < 1) return [];
+  return sheet
+    .getRange(1, 1, 1, sheet.getLastColumn())
+    .getValues()[0]
+    .map(function (h) {
+      return String(h || '').trim();
+    })
+    .filter(Boolean);
+}
+
+function previewNextGameId() {
+  assertAdmin_();
+  return nextGameId_();
 }
 
 function readListColumn_(tab, col, startRow, endRow) {
@@ -44,21 +65,53 @@ function saveGameRow(payload) {
     var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
     var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
     var id = String(payload.ID || payload.id || '').trim();
+    var isNew = false;
     if (!id) {
       id = nextGameId_();
       payload.ID = id;
+      isNew = true;
     }
     var rowNum = findRowById_(sh, id);
-    var row = headers.map(function (h) {
-      return payload[h] !== undefined ? payload[h] : '';
-    });
+    var row;
     if (rowNum > 0) {
-      var old = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0];
+      row = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0];
+    } else {
+      row = headers.map(function () {
+        return '';
+      });
+      isNew = true;
+    }
+    var action = isNew ? 'create' : 'edit';
+    var statusCol = headers.indexOf('Status');
+    var statusUpdatedCol = headers.indexOf('Status updated');
+    var oldStatus = statusCol >= 0 ? row[statusCol] : '';
+    var newStatus = payload.Status !== undefined ? payload.Status : oldStatus;
+  if (
+      statusCol >= 0 &&
+      statusUpdatedCol >= 0 &&
+      String(oldStatus) !== String(newStatus) &&
+      payload['Status updated'] === undefined
+    ) {
+      payload['Status updated'] = Utilities.formatDate(
+        new Date(),
+        Session.getScriptTimeZone() || 'Etc/GMT',
+        'yyyy-MM-dd',
+      );
+    }
+    for (var c = 0; c < headers.length; c++) {
+      var h = String(headers[c] || '').trim();
+      if (!h || payload[h] === undefined) continue;
+      var newVal = payload[h];
+      var oldVal = row[c];
+      if (String(oldVal) === String(newVal)) continue;
+      logChange_(action, id, h, String(oldVal), String(newVal));
+      row[c] = newVal;
+    }
+    if (String(row[0]).trim() === '') row[0] = id;
+    if (rowNum > 0) {
       sh.getRange(rowNum, 1, 1, headers.length).setValues([row]);
-      logChange_('edit', id, 'row', JSON.stringify(old), JSON.stringify(row));
     } else {
       sh.appendRow(row);
-      logChange_('create', id, 'row', '', JSON.stringify(row));
     }
     invalidatePublicCache_();
     return { ok: true, id: id };
@@ -120,15 +173,30 @@ function saveLinkRow(payload) {
         }
       }
     }
-    var row = headers.map(function (h) {
-      return payload[h] !== undefined ? payload[h] : '';
-    });
+    var isNew = rowNum < 1;
+    var row;
+    if (rowNum > 0) {
+      row = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0];
+    } else {
+      row = headers.map(function () {
+        return '';
+      });
+    }
+    var gameId = payload['Matched game ID'] || '';
+    var action = isNew ? 'create_link' : 'edit_link';
+    for (var c = 0; c < headers.length; c++) {
+      var h = String(headers[c] || '').trim();
+      if (!h || payload[h] === undefined) continue;
+      var newVal = payload[h];
+      var oldVal = row[c];
+      if (String(oldVal) === String(newVal)) continue;
+      logChange_(action, gameId, h, String(oldVal), String(newVal));
+      row[c] = newVal;
+    }
     if (rowNum > 0) {
       sh.getRange(rowNum, 1, 1, headers.length).setValues([row]);
-      logChange_('edit_link', payload['Matched game ID'] || '', 'URL', url, JSON.stringify(row));
     } else {
       sh.appendRow(row);
-      logChange_('create_link', payload['Matched game ID'] || '', 'URL', '', url);
     }
     invalidatePublicCache_();
     return { ok: true };

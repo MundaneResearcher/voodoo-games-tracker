@@ -39,6 +39,8 @@ export interface Game {
   onOfficialList: boolean;
   statusUpdated: string | null;
   stageDate: string | null;
+  stageReason?: string;
+  mainDate?: string | null;
   teamsPostedBy: string;
   teamsFirstPosted: string | null;
   testNotes: string;

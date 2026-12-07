@@ -107,6 +107,29 @@ function parseDateLoose(raw) {
   return null;
 }
 
+/** Mass-import day on Status updated — not a real portfolio date when sheet has Teams/stage dates. */
+const BULK_IMPORT_STATUS_DAY = '2026-12-06';
+
+function parseStageField(raw) {
+  if (!raw) return { date: null, reason: '', raw: '' };
+  const s = String(raw).trim();
+  const pkt = s.match(/^(\d{4}-\d{2}-\d{2})\s*PKT\s*(?:\((.*)\))?\s*$/i);
+  if (pkt) return { date: pkt[1], reason: (pkt[2] || '').trim(), raw: s };
+  const d = parseDateLoose(s);
+  return { date: d, reason: '', raw: s };
+}
+
+function gameHasSheetRealDates(game) {
+  return Boolean(parseDateLoose(game.teamsFirstPosted)) || Boolean(game.stageDate);
+}
+
+function resolveStatusUpdated(raw, game) {
+  const d = parseDateLoose(raw);
+  if (!d) return null;
+  if (d === BULK_IMPORT_STATUS_DAY && gameHasSheetRealDates(game)) return null;
+  return d;
+}
+
 function isExportNoiseHistory(ev) {
   const src = String(ev.source || '');
   const reason = String(ev.reason || '');
@@ -116,6 +139,26 @@ function isExportNoiseHistory(ev) {
     return true;
   }
   return false;
+}
+
+function isHistoryEventNoise(ev, game) {
+  if (isExportNoiseHistory(ev)) return true;
+  if (game && ev.date === BULK_IMPORT_STATUS_DAY && gameHasSheetRealDates(game)) return true;
+  return false;
+}
+
+function mainGameDate(game, extraDates) {
+  const teams = parseDateLoose(game.teamsFirstPosted);
+  if (teams) return teams;
+  const candidates = [];
+  if (game.stageDate) candidates.push(game.stageDate);
+  for (const d of extraDates || []) {
+    const p = parseDateLoose(d);
+    if (p) candidates.push(p);
+  }
+  if (!candidates.length) return null;
+  candidates.sort();
+  return candidates[0];
 }
 
 function timelinePriority(type, ev) {
@@ -226,7 +269,7 @@ function finalizeFamilies(families, gameById) {
     f.pitch = rep.pitch || rep.genre || '';
     f.daysInStatus = rep.daysInStatus ?? null;
     f.statusSince = rep.statusSince ?? null;
-    const dates = versionGames.map((g) => g.anchorDate).filter(Boolean);
+    const dates = versionGames.map((g) => g.mainDate || g.anchorDate).filter(Boolean);
     f.firstVersionDate = dates.length ? dates.sort()[0] : null;
   }
 }
@@ -336,8 +379,8 @@ export function buildSite(input) {
       itchAccount: stripPrivateText(r['Developer / itch account']),
       status: normalizeStatus(r.Status),
       onOfficialList: /^yes$/i.test(String(r['On official list?'] || '').trim()),
-      statusUpdated: parseDateLoose(r['Status updated']) || parseDateLoose(r['Stage date or last update']),
-      stageDate: parseDateLoose(r['Stage date or last update']),
+      statusUpdatedRaw: r['Status updated']?.trim() || null,
+      stageDateRaw: r['Stage date or last update']?.trim() || null,
       teamsPostedBy: normalizePerson(r['Teams posted by']),
       teamsFirstPosted: r['Teams first posted']?.trim() || null,
       repoPath: r['Repo or folder']?.trim() || null,
@@ -357,6 +400,14 @@ export function buildSite(input) {
     g.mechanicDerived = tagsInfo.mechanicDerived;
     g.madeBy = expandMadeBy(g.madeByRaw);
     g.familyKey = versionFamilyKey(g.name);
+  }
+
+  for (const g of games) {
+    const stage = parseStageField(g.stageDateRaw);
+    g.stageDate = stage.date;
+    g.stageReason = stage.reason;
+    g.statusUpdated = resolveStatusUpdated(g.statusUpdatedRaw, g);
+    g.mainDate = null;
   }
 
   const gameById = Object.fromEntries(games.map((g) => [g.id, g]));
@@ -410,28 +461,23 @@ export function buildSite(input) {
     };
     const g = gameById[entry.game_id];
     if (g) {
-      let lastChange = null;
-      for (let i = h.length - 1; i >= 0; i--) {
-        if (!h[i].status) continue;
-        const noise = isExportNoiseHistory(h[i]);
-        if (!noise) {
-          lastChange = h[i].date;
-          break;
-        }
-        if (!lastChange) lastChange = h[i].date;
-      }
-      const nonNoise = h.filter((ev) => ev.status && !isExportNoiseHistory(ev));
-      if (nonNoise.length) lastChange = nonNoise[nonNoise.length - 1].date;
-      if (!lastChange && g.statusUpdated) lastChange = g.statusUpdated;
-      if (lastChange) {
-        const d = new Date(lastChange + 'T00:00:00Z');
+      g.history = h.filter((ev) => !isHistoryEventNoise(ev, g));
+      if (g.stageDate) {
+        const d = new Date(g.stageDate + 'T00:00:00Z');
         g.daysInStatus = Math.max(0, Math.round((today - d) / 86400000));
-        g.statusSince = lastChange;
+        g.statusSince = g.stageDate;
       } else {
-        g.daysInStatus = null;
-        g.statusSince = null;
+        const nonNoise = h.filter((ev) => ev.status && !isHistoryEventNoise(ev, g));
+        const lastChange = nonNoise.length ? nonNoise[nonNoise.length - 1].date : g.statusUpdated;
+        if (lastChange) {
+          const d = new Date(parseDateLoose(lastChange) + 'T00:00:00Z');
+          g.daysInStatus = Math.max(0, Math.round((today - d) / 86400000));
+          g.statusSince = parseDateLoose(lastChange);
+        } else {
+          g.daysInStatus = null;
+          g.statusSince = null;
+        }
       }
-      g.history = h;
     }
   }
 
@@ -503,12 +549,14 @@ export function buildSite(input) {
   }
 
   const timelineRaw = [];
+  const linkDatesByGame = {};
+  const meetingDatesByGame = {};
   for (const g of games) {
-    for (const ev of g.history) {
+    for (const ev of g.history || []) {
       if (!ev.date) continue;
-      const noise = isExportNoiseHistory(ev);
+      const noise = isHistoryEventNoise(ev, g);
       timelineRaw.push({
-        date: ev.date,
+        date: parseDateLoose(ev.date) || ev.date,
         gameId: g.id,
         gameName: g.name,
         status: ev.status,
@@ -533,25 +581,22 @@ export function buildSite(input) {
         });
       }
     }
-    const stage = parseDateLoose(g.stageDate) || g.statusUpdated;
-    if (stage && !g.history.some((ev) => ev.date === stage)) {
-      const pseudo = {
-        source: 'Games tracker: Stage date or last update',
-        reason: 'Stage milestone from tracker',
-      };
-      const noise = isExportNoiseHistory(pseudo);
-      if (!noise) {
-        timelineRaw.push({
-          date: stage,
-          gameId: g.id,
-          gameName: g.name,
-          status: g.status,
-          label: `Milestone · ${g.status}`,
-          type: 'history',
-          priority: timelinePriority('history', pseudo),
-          isExportNoise: false,
-        });
-      }
+    if (g.stageDate) {
+      const label = g.stageReason
+        ? `Stage · ${g.stageReason}`
+        : g.status
+          ? `Stage · ${g.status}`
+          : 'Stage update';
+      timelineRaw.push({
+        date: g.stageDate,
+        gameId: g.id,
+        gameName: g.name,
+        status: g.status,
+        label,
+        type: 'history',
+        priority: timelinePriority('history', { source: 'sheet-stage' }),
+        isExportNoise: false,
+      });
     }
   }
   for (const row of links) {
@@ -560,6 +605,8 @@ export function buildSite(input) {
     if (!d) continue;
     const g = gameById[row.gameId];
     if (!g) continue;
+    if (!linkDatesByGame[g.id]) linkDatesByGame[g.id] = [];
+    linkDatesByGame[g.id].push(d);
     timelineRaw.push({
       date: d,
       gameId: g.id,
@@ -573,6 +620,10 @@ export function buildSite(input) {
   }
   for (const m of meetings) {
     for (const d of m.decisions) {
+      if (d.gameId) {
+        if (!meetingDatesByGame[d.gameId]) meetingDatesByGame[d.gameId] = [];
+        meetingDatesByGame[d.gameId].push(m.date);
+      }
       timelineRaw.push({
         date: m.date,
         gameId: d.gameId,
@@ -588,10 +639,13 @@ export function buildSite(input) {
 
   const timelineForCoverage = collapseTimeline(timelineRaw);
   for (const g of games) {
+    const extras = [...(linkDatesByGame[g.id] || []), ...(meetingDatesByGame[g.id] || [])];
+    g.mainDate = mainGameDate(g, extras);
     const ge = timelineForCoverage.filter((e) => e.gameId === g.id);
     const real = ge.filter((e) => !e.isExportNoise);
-    g.hasRealDate = real.length > 0;
-    g.anchorDate = real.length ? real.map((e) => e.date).sort()[0] : ge.length ? ge[0].date : null;
+    g.hasRealDate = Boolean(g.mainDate) || real.length > 0;
+    g.anchorDate =
+      g.mainDate || (real.length ? real.map((e) => e.date).sort()[0] : ge.length ? ge[0].date : null);
   }
   finalizeFamilies(families, gameById);
 

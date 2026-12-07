@@ -1,19 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="light">
   <head>
     <base target="_top" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Voodoo Tracker Admin</title>
     <style>
-      :root {
+      :root,
+      [data-theme='light'] {
         --bg: #f1f5f9;
         --surface: #fff;
+        --surface-2: #f8fafc;
         --text: #0f172a;
         --muted: #64748b;
         --border: #cbd5e1;
         --accent: #6d28d9;
         --accent-soft: #ede9fe;
+        --danger: #dc2626;
+        --ok: #059669;
+        --changed: #fef08a;
+      }
+      [data-theme='dark'] {
+        --bg: #0f172a;
+        --surface: #1e293b;
+        --surface-2: #334155;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #475569;
+        --accent: #a78bfa;
+        --accent-soft: #4c1d95;
+        --danger: #f87171;
+        --ok: #34d399;
+        --changed: #854d0e;
+      }
+      * {
+        box-sizing: border-box;
       }
       body {
         font-family: Inter, system-ui, sans-serif;
@@ -24,14 +45,16 @@
       header {
         background: var(--surface);
         border-bottom: 1px solid var(--border);
-        padding: 1rem 1.25rem;
+        padding: 0.75rem 1.25rem;
         display: flex;
         justify-content: space-between;
         align-items: center;
+        gap: 1rem;
+        flex-wrap: wrap;
       }
       main {
-        padding: 1rem 1.25rem 2rem;
-        max-width: 1200px;
+        padding: 1rem 1.25rem 3rem;
+        max-width: 1400px;
         margin: 0 auto;
       }
       .panel {
@@ -44,47 +67,221 @@
       table {
         width: 100%;
         border-collapse: collapse;
-        font-size: 0.9rem;
+        font-size: 0.88rem;
       }
       th,
       td {
         border-bottom: 1px solid var(--border);
-        padding: 0.45rem;
+        padding: 0.45rem 0.4rem;
         text-align: left;
+        vertical-align: middle;
+      }
+      th {
+        cursor: pointer;
+        user-select: none;
+        white-space: nowrap;
+      }
+      th.sorted-asc::after {
+        content: ' ▲';
+        font-size: 0.7em;
+      }
+      th.sorted-desc::after {
+        content: ' ▼';
+        font-size: 0.7em;
+      }
+      tr.clickable:hover,
+      tbody tr[data-id]:hover {
+        background: var(--surface-2);
+      }
+      .family-header td {
+        background: var(--accent-soft);
+        font-weight: 600;
+      }
+      label.field {
+        display: block;
+        margin-bottom: 0.85rem;
+      }
+      label.field span.lbl {
+        display: block;
+        font-size: 0.78rem;
+        font-weight: 600;
+        margin-bottom: 0.25rem;
+        color: var(--muted);
       }
       input,
       select,
       textarea {
         width: 100%;
         border: 1px solid var(--border);
-        border-radius: 6px;
-        padding: 0.4rem;
+        border-radius: 8px;
+        padding: 0.45rem 0.55rem;
+        background: var(--surface);
+        color: var(--text);
+        font: inherit;
+      }
+      textarea {
+        min-height: 4.5rem;
+        resize: vertical;
+        field-sizing: content;
+      }
+      input[readonly] {
+        opacity: 0.75;
+        background: var(--surface-2);
+      }
+      .field.changed input,
+      .field.changed select,
+      .field.changed textarea {
+        box-shadow: 0 0 0 2px var(--changed);
       }
       .toolbar {
         display: flex;
         flex-wrap: wrap;
         gap: 0.5rem;
         margin-bottom: 0.75rem;
+        align-items: center;
       }
       button {
         border: 1px solid var(--border);
         background: var(--surface);
+        color: var(--text);
         border-radius: 8px;
         padding: 0.45rem 0.75rem;
         cursor: pointer;
+        font: inherit;
       }
       button.primary {
         background: var(--accent);
         color: #fff;
         border-color: var(--accent);
       }
+      button.danger {
+        background: var(--danger);
+        color: #fff;
+        border-color: var(--danger);
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+      }
       .tabs button.active {
         background: var(--accent-soft);
         border-color: var(--accent);
       }
+      .pill {
+        display: inline-block;
+        padding: 0.15rem 0.45rem;
+        border-radius: 999px;
+        font-size: 0.75rem;
+        background: var(--accent-soft);
+      }
+      .url-row {
+        display: flex;
+        gap: 0.35rem;
+      }
+      .url-row input {
+        flex: 1;
+      }
+      .stage-split {
+        display: grid;
+        gap: 0.35rem;
+      }
+      .yesno {
+        display: flex;
+        gap: 0.5rem;
+      }
+      .yesno label {
+        display: flex;
+        align-items: center;
+        gap: 0.25rem;
+        font-size: 0.9rem;
+      }
       #status {
         color: var(--muted);
         font-size: 0.85rem;
+      }
+      .drawer-backdrop,
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.45);
+        z-index: 40;
+      }
+      .drawer {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: min(520px, 100%);
+        height: 100%;
+        background: var(--surface);
+        border-left: 1px solid var(--border);
+        z-index: 50;
+        display: flex;
+        flex-direction: column;
+        box-shadow: -8px 0 32px rgba(0, 0, 0, 0.15);
+      }
+      .drawer.wide {
+        width: min(720px, 100%);
+      }
+      .drawer-head {
+        padding: 1rem 1.1rem;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+      .drawer-body {
+        flex: 1;
+        overflow: auto;
+        padding: 1rem 1.1rem 2rem;
+      }
+      .drawer-foot {
+        padding: 0.75rem 1.1rem;
+        border-top: 1px solid var(--border);
+        display: flex;
+        gap: 0.5rem;
+        justify-content: flex-end;
+      }
+      .form-section {
+        margin-bottom: 1.25rem;
+      }
+      .form-section h3 {
+        margin: 0 0 0.65rem;
+        font-size: 0.95rem;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 0.35rem;
+      }
+      .modal {
+        position: fixed;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        width: min(440px, calc(100% - 2rem));
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1.1rem;
+        z-index: 50;
+      }
+      .hidden {
+        display: none !important;
+      }
+      #toast {
+        position: fixed;
+        bottom: 1.25rem;
+        right: 1.25rem;
+        z-index: 60;
+        padding: 0.65rem 1rem;
+        border-radius: 8px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+      }
+      #toast.ok {
+        border-color: var(--ok);
+      }
+      #toast.err {
+        border-color: var(--danger);
       }
     </style>
   </head>
@@ -94,32 +291,40 @@
         <strong>Voodoo Games Tracker — Admin</strong>
         <div id="status">Loading…</div>
       </div>
-      <button class="primary" onclick="reload()">Refresh</button>
+      <div class="toolbar" style="margin: 0">
+        <button type="button" id="theme-btn">Dark mode</button>
+        <button type="button" class="primary" id="btn-refresh">Refresh</button>
+      </div>
     </header>
     <main>
       <div class="tabs toolbar">
-        <button class="active" data-tab="games" onclick="showTab('games')">Games</button>
-        <button data-tab="links" onclick="showTab('links')">Links</button>
-        <button data-tab="lists" onclick="showTab('lists')">Lists</button>
-        <button data-tab="log" onclick="showTab('log')">Change log</button>
+        <button type="button" class="active" data-tab="games">Games</button>
+        <button type="button" data-tab="links">Links</button>
+        <button type="button" data-tab="lists">Lists</button>
+        <button type="button" data-tab="log">Change log</button>
       </div>
       <div id="panel-games" class="panel">
         <div class="toolbar">
-          <input id="game-search" placeholder="Search games…" oninput="renderGames()" style="max-width: 280px" />
-          <select id="status-filter" onchange="renderGames()">
+          <input id="game-search" placeholder="Search games…" style="max-width: 280px" />
+          <select id="status-filter" style="max-width: 200px">
             <option value="">All statuses</option>
           </select>
-          <button class="primary" onclick="newGame()">Add game</button>
-          <button onclick="bulkStatus()">Bulk status…</button>
+          <label><input type="checkbox" id="group-families" /> Group version families</label>
+          <label class="bulk-only hidden"><input type="checkbox" id="select-all-games" /> Select all</label>
+          <button type="button" class="primary" id="btn-add-game">Add game</button>
+          <button type="button" id="btn-bulk-status">Bulk status…</button>
         </div>
-        <div style="overflow: auto; max-height: 65vh">
-          <table>
+        <div style="overflow: auto; max-height: 62vh">
+          <table id="games-table">
             <thead>
               <tr>
-                <th>ID</th>
-                <th>Name</th>
-                <th>Status</th>
-                <th>Made by</th>
+                <th class="bulk-col hidden">✓</th>
+                <th data-sort="ID">ID</th>
+                <th data-sort="Game name">Name</th>
+                <th data-sort="Status">Status</th>
+                <th data-sort="Made by">Made by</th>
+                <th data-sort="Teams first posted">First posted</th>
+                <th data-sort="Stage date or last update">Stage date</th>
                 <th></th>
               </tr>
             </thead>
@@ -127,15 +332,15 @@
           </table>
         </div>
       </div>
-      <div id="panel-links" class="panel" style="display: none">
+      <div id="panel-links" class="panel hidden">
         <div class="toolbar">
-          <button class="primary" onclick="newLink()">Add link</button>
+          <button type="button" class="primary" id="btn-add-link">Add link</button>
         </div>
         <table>
           <thead>
             <tr>
               <th>URL</th>
-              <th>Game ID</th>
+              <th>Game</th>
               <th>Category</th>
               <th></th>
             </tr>
@@ -143,14 +348,14 @@
           <tbody id="links-body"></tbody>
         </table>
       </div>
-      <div id="panel-lists" class="panel" style="display: none">
+      <div id="panel-lists" class="panel hidden">
         <h3>Statuses (Lists!A2:A11)</h3>
         <textarea id="list-statuses" rows="10"></textarea>
         <h3>People (Lists!G2:G24)</h3>
         <textarea id="list-people" rows="10"></textarea>
-        <button class="primary" onclick="saveLists()">Save lists</button>
+        <button type="button" class="primary" id="btn-save-lists">Save lists</button>
       </div>
-      <div id="panel-log" class="panel" style="display: none">
+      <div id="panel-log" class="panel hidden">
         <table>
           <thead>
             <tr>
@@ -158,154 +363,808 @@
               <th>Action</th>
               <th>ID</th>
               <th>Field</th>
+              <th>Old → New</th>
             </tr>
           </thead>
           <tbody id="log-body"></tbody>
         </table>
       </div>
     </main>
+
+    <div id="game-drawer-wrap" class="hidden">
+      <div class="drawer-backdrop" id="game-backdrop"></div>
+      <aside class="drawer wide" id="game-drawer" role="dialog" aria-labelledby="drawer-title">
+        <div class="drawer-head">
+          <div>
+            <h2 id="drawer-title" style="margin: 0 0 0.25rem">Edit game</h2>
+            <p id="drawer-sub" class="muted" style="margin: 0; color: var(--muted); font-size: 0.85rem"></p>
+          </div>
+          <button type="button" id="drawer-close">×</button>
+        </div>
+        <span class="drawer-body"><form id="game-form"></form></span>
+        <div class="drawer-foot">
+          <button type="button" id="btn-cancel-game">Cancel</button>
+          <button type="button" class="primary" id="btn-save-game">Save</button>
+        </div>
+      </aside>
+    </div>
+
+    <div id="link-drawer-wrap" class="hidden">
+      <div class="drawer-backdrop" id="link-backdrop"></div>
+      <aside class="drawer" role="dialog">
+        <div class="drawer-head">
+          <h2 style="margin: 0">Edit link</h2>
+          <button type="button" id="link-drawer-close">×</button>
+        </div>
+        <div class="drawer-body"><form id="link-form"></form></div>
+        <div class="drawer-foot">
+          <button type="button" id="btn-cancel-link">Cancel</button>
+          <button type="button" class="primary" id="btn-save-link">Save</button>
+        </div>
+      </aside>
+    </div>
+
+    <div id="delete-modal-wrap" class="hidden">
+      <div class="modal-backdrop" id="delete-backdrop"></div>
+      <div class="modal" role="alertdialog">
+        <h3 style="margin-top: 0">Delete game?</h3>
+        <p id="delete-msg"></p>
+        <div class="toolbar" style="justify-content: flex-end">
+          <button type="button" id="delete-cancel">Cancel</button>
+          <button type="button" class="danger" id="delete-confirm">Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="bulk-modal-wrap" class="hidden">
+      <div class="modal-backdrop" id="bulk-backdrop"></div>
+      <div class="modal">
+        <h3 style="margin-top: 0">Bulk status update</h3>
+        <p id="bulk-count" style="color: var(--muted)"></p>
+        <label class="field"><span class="lbl">New status</span><select id="bulk-status"></select></label>
+        <div class="toolbar" style="justify-content: flex-end">
+          <button type="button" id="bulk-cancel">Cancel</button>
+          <button type="button" class="primary" id="bulk-apply">Apply</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="unsaved-modal-wrap" class="hidden">
+      <div class="modal-backdrop" id="unsaved-backdrop"></div>
+      <div class="modal">
+        <h3 style="margin-top: 0">Unsaved changes</h3>
+        <p>Save or discard your edits before leaving the editor.</p>
+        <div class="toolbar" style="justify-content: flex-end">
+          <button type="button" id="unsaved-stay">Keep editing</button>
+          <button type="button" class="danger" id="unsaved-discard">Discard</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="hidden"></div>
+
     <script>
-      let data = { games: [], links: [], statuses: [], people: [], changeLog: [] };
+      let data = {
+        games: [],
+        links: [],
+        statuses: [],
+        people: [],
+        changeLog: [],
+        gameHeaders: [],
+        linkHeaders: [],
+        nextGameId: '',
+      };
+      let sortKey = 'ID';
+      let sortDir = 1;
+      let editorBaseline = {};
+      let editorDirty = false;
+      let editingGameId = null;
+      let linkBaseline = {};
+      let linkDirty = false;
+      let deleteTargetId = null;
+      let bulkMode = false;
+      const SECTION_MAP = {
+        Basics: ['ID', 'Game name', 'One-line pitch', 'Description', 'Genre', 'Core mechanic'],
+        People: ['Made by', 'Developer / itch account', 'Teams posted by'],
+        Status: ['Status', 'Notion status', 'Status conflict', 'On official list?', 'Status updated', 'Stage date or last update'],
+        Links: ['itch.io / build link', 'Other links', 'Repo or folder'],
+        Notes: ['Test result or KPI notes', 'Next step', 'Notes/source'],
+      };
+
+      function esc(s) {
+        return String(s ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function familyKey(name) {
+        const base = String(name || '')
+          .replace(/\s*\(.*?v\d+.*?\)\s*$/i, '')
+          .replace(/\s+v\d+(\.\d+)?$/i, '')
+          .replace(/\s+V\d+(\.\d+)?$/i, '')
+          .trim();
+        return base || name;
+      }
+
       function setStatus(msg) {
         document.getElementById('status').textContent = msg;
       }
+
+      function showToast(msg, ok) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.className = ok ? 'ok' : 'err';
+        t.classList.remove('hidden');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => t.classList.add('hidden'), 3500);
+      }
+
+      function run(fn, ok) {
+        return function (result) {
+          ok(result);
+        };
+      }
+
+      function runFail(e) {
+        showToast(e.message || String(e), false);
+        setStatus('Error: ' + (e.message || e));
+      }
+
       function reload() {
         setStatus('Loading…');
-        google.script.run
-          .withSuccessHandler(function (d) {
-            data = d;
-            document.getElementById('list-statuses').value = d.statuses.join('\n');
-            document.getElementById('list-people').value = d.people.join('\n');
-            const sf = document.getElementById('status-filter');
-            sf.innerHTML = '<option value="">All statuses</option>' + d.statuses.map((s) => '<option>' + s + '</option>').join('');
-            renderGames();
-            renderLinks();
-            renderLog();
-            setStatus('Ready · ' + d.games.length + ' games');
-          })
-          .withFailureHandler(function (e) {
-            setStatus('Error: ' + e.message);
-          })
-          .getAdminBootstrap();
+        google.script.run.withSuccessHandler(initData).withFailureHandler(runFail).getAdminBootstrap();
       }
+
+      function initData(d) {
+        data = d;
+        document.getElementById('list-statuses').value = d.statuses.join('\n');
+        document.getElementById('list-people').value = d.people.join('\n');
+        const sf = document.getElementById('status-filter');
+        sf.innerHTML =
+          '<option value="">All statuses</option>' + d.statuses.map((s) => '<option>' + esc(s) + '</option>').join('');
+        document.getElementById('bulk-status').innerHTML = d.statuses.map((s) => '<option>' + esc(s) + '</option>').join('');
+        renderGames();
+        renderLinks();
+        renderLog();
+        setStatus('Ready · ' + d.games.length + ' rows · next ID ' + d.nextGameId);
+      }
+
       function showTab(name) {
         ['games', 'links', 'lists', 'log'].forEach((t) => {
-          document.getElementById('panel-' + t).style.display = t === name ? '' : 'none';
+          document.getElementById('panel-' + t).classList.toggle('hidden', t !== name);
           document.querySelector('[data-tab="' + t + '"]').classList.toggle('active', t === name);
         });
       }
-      function renderGames() {
+
+      function filteredGames() {
         const q = document.getElementById('game-search').value.toLowerCase();
         const st = document.getElementById('status-filter').value;
+        return data.games.filter((g) => {
+          const name = String(g['Game name'] || '').toLowerCase();
+          const id = String(g.ID || '').toLowerCase();
+          if (st && g.Status !== st) return false;
+          if (q && !name.includes(q) && !id.includes(q)) return false;
+          return true;
+        });
+      }
+
+      function compareGames(a, b) {
+        const va = String(a[sortKey] ?? '');
+        const vb = String(b[sortKey] ?? '');
+        return va.localeCompare(vb, undefined, { numeric: true }) * sortDir;
+      }
+
+      function renderGames() {
         const tbody = document.getElementById('games-body');
         tbody.innerHTML = '';
-        data.games
-          .filter((g) => {
-            const name = String(g['Game name'] || '').toLowerCase();
-            const id = String(g.ID || '').toLowerCase();
-            if (st && g.Status !== st) return false;
-            if (q && !name.includes(q) && !id.includes(q)) return false;
-            return true;
-          })
-          .forEach((g) => {
-            const tr = document.createElement('tr');
-            tr.innerHTML =
-              '<td>' +
-              g.ID +
-              '</td><td>' +
-              g['Game name'] +
-              '</td><td>' +
-              g.Status +
-              '</td><td>' +
-              (g['Made by'] || '') +
-              '</td><td><button onclick="editGame(\'' +
-              g.ID +
-              "')\">Edit</button> <button onclick=\"delGame('" +
-              g.ID +
-              "')\">Delete</button></td>";
-            tbody.appendChild(tr);
+        const list = filteredGames().sort(compareGames);
+        const group = document.getElementById('group-families').checked;
+        let lastFam = null;
+        list.forEach((g) => {
+          const fam = familyKey(g['Game name']);
+          if (group && fam !== lastFam) {
+            lastFam = fam;
+            const hr = document.createElement('tr');
+            hr.className = 'family-header';
+            hr.innerHTML = '<td colspan="8">' + esc(fam) + '</td>';
+            tbody.appendChild(hr);
+          }
+          const tr = document.createElement('tr');
+          tr.dataset.id = g.ID;
+          tr.className = 'clickable';
+          tr.innerHTML =
+            '<td class="bulk-col' +
+            (bulkMode ? '' : ' hidden') +
+            '"><input type="checkbox" class="bulk-pick" data-id="' +
+            esc(g.ID) +
+            '" /></td><td class="mono">' +
+            esc(g.ID) +
+            '</td><td>' +
+            esc(g['Game name']) +
+            '</td><td><span class="pill">' +
+            esc(g.Status) +
+            '</span></td><td>' +
+            esc(g['Made by']) +
+            '</td><td class="mono small">' +
+            esc(g['Teams first posted']) +
+            '</td><td class="mono small">' +
+            esc(String(g['Stage date or last update'] || '').slice(0, 16)) +
+            '</td><td><button type="button" class="btn-edit" data-id="' +
+            esc(g.ID) +
+            '">Edit</button> <button type="button" class="btn-del" data-id="' +
+            esc(g.ID) +
+            '">Delete</button></td>';
+          tr.addEventListener('click', (ev) => {
+            if (ev.target.closest('button') || ev.target.closest('input')) return;
+            openGameEditor(g.ID);
           });
+          tbody.appendChild(tr);
+        });
+        document.querySelectorAll('th[data-sort]').forEach((th) => {
+          th.classList.remove('sorted-asc', 'sorted-desc');
+          if (th.dataset.sort === sortKey) th.classList.add(sortDir > 0 ? 'sorted-asc' : 'sorted-desc');
+        });
       }
+
+      function headersBySection(headers) {
+        const used = new Set();
+        const sections = [];
+        Object.keys(SECTION_MAP).forEach((title) => {
+          const cols = SECTION_MAP[title].filter((h) => headers.includes(h));
+          cols.forEach((c) => used.add(c));
+          if (cols.length) sections.push({ title, cols });
+        });
+        const other = headers.filter((h) => !used.has(h) && h !== 'ID');
+        if (other.length) sections.push({ title: 'Other', cols: other });
+        return sections;
+      }
+
+      function fieldType(header) {
+        if (header === 'ID') return 'readonly';
+        if (header === 'Status' || header === 'Notion status') return 'status';
+        if (header === 'Made by') return 'people-multi';
+        if (header === 'Teams posted by' || header === 'Posted by') return 'people';
+        if (header === 'On official list?' || header === 'Status conflict') return 'yesno';
+        if (header === 'Stage date or last update') return 'stage';
+        if (header === 'Status updated' || header === 'Teams first posted' || header === 'Date') return 'datetime';
+        if (header.indexOf('itch.io') >= 0 || header === 'Other links' || header === 'URL' || header === 'Repo or folder')
+          return 'url';
+        if (header === 'Description' || header === 'Notes/source' || header === 'Test result or KPI notes' || header === 'Next step')
+          return 'textarea';
+        if (header === 'Matched game ID') return 'game-id';
+        return 'text';
+      }
+
+      function parseStage(raw) {
+        const s = String(raw || '');
+        const m = s.match(/^(\d{4}-\d{2}-\d{2})\s*PKT\s*(?:\((.*)\))?/i);
+        if (m) return { date: m[1], reason: m[2] || '' };
+        const d = s.match(/(\d{4}-\d{2}-\d{2})/);
+        return { date: d ? d[1] : '', reason: s.replace(/^\d{4}-\d{2}-\d{2}\s*PKT\s*/i, '').replace(/^\(|\)$/g, '') };
+      }
+
+      function buildGameForm(record) {
+        const form = document.getElementById('game-form');
+        form.innerHTML = '';
+        const headers = data.gameHeaders.length ? data.gameHeaders : Object.keys(record);
+        headersBySection(headers).forEach(({ title, cols }) => {
+          const sec = document.createElement('div');
+          sec.className = 'form-section';
+          sec.innerHTML = '<h3>' + esc(title) + '</h3>';
+          cols.forEach((h) => {
+            const wrap = document.createElement('label');
+            wrap.className = 'field';
+            wrap.dataset.header = h;
+            wrap.innerHTML = '<span class="lbl">' + esc(h) + '</span>';
+            const val = record[h] ?? '';
+            const type = fieldType(h);
+            let control = '';
+            if (type === 'readonly') {
+              control = '<input name="' + esc(h) + '" value="' + esc(val) + '" readonly />';
+            } else if (type === 'status') {
+              control =
+                '<select name="' +
+                esc(h) +
+                '">' +
+                data.statuses
+                  .map((s) => '<option' + (s === val ? ' selected' : '') + '>' + esc(s) + '</option>')
+                  .join('') +
+                '<option value="__custom">Other…</option></select>';
+            } else if (type === 'people-multi') {
+              const parts = String(val)
+                .split(/[,/&]/)
+                .map((x) => x.trim())
+                .filter(Boolean);
+              control =
+                '<select name="' +
+                esc(h) +
+                '" multiple size="4">' +
+                data.people
+                  .map((p) => '<option' + (parts.includes(p) ? ' selected' : '') + '>' + esc(p) + '</option>')
+                  .join('') +
+                '</select><input name="' +
+                esc(h) +
+                '_custom" placeholder="Or type custom (e.g. Both)" value="' +
+                esc(val) +
+                '" style="margin-top:0.35rem" />';
+            } else if (type === 'people') {
+              control =
+                '<select name="' +
+                esc(h) +
+                '"><option value="">—</option>' +
+                data.people.map((p) => '<option' + (p === val ? ' selected' : '') + '>' + esc(p) + '</option>').join('') +
+                '<option value="__custom">Type other…</option></select><input name="' +
+                esc(h) +
+                '_custom" style="margin-top:0.35rem;display:none" />';
+            } else if (type === 'yesno') {
+              const yes = /^yes$/i.test(String(val));
+              control =
+                '<div class="yesno"><label><input type="radio" name="' +
+                esc(h) +
+                '" value="Yes"' +
+                (yes ? ' checked' : '') +
+                ' /> Yes</label><label><input type="radio" name="' +
+                esc(h) +
+                '" value="No"' +
+                (!yes ? ' checked' : '') +
+                ' /> No</label></div>';
+            } else if (type === 'stage') {
+              const p = parseStage(val);
+              control =
+                '<div class="stage-split"><input type="date" name="' +
+                esc(h) +
+                '_date" value="' +
+                esc(p.date) +
+                '" /><input name="' +
+                esc(h) +
+                '_reason" placeholder="Reason (optional)" value="' +
+                esc(p.reason) +
+                '" /></div>';
+            } else if (type === 'datetime') {
+              const iso = String(val).replace(' ', 'T').slice(0, 16);
+              control = '<input type="datetime-local" name="' + esc(h) + '" value="' + esc(iso) + '" />';
+            } else if (type === 'url') {
+              control =
+                '<div class="url-row"><input name="' +
+                esc(h) +
+                '" value="' +
+                esc(val) +
+                '" /><button type="button" class="open-url" data-for="' +
+                esc(h) +
+                '">Open</button></div>';
+            } else if (type === 'textarea') {
+              control = '<textarea name="' + esc(h) + '">' + esc(val) + '</textarea>';
+            } else {
+              control = '<input name="' + esc(h) + '" value="' + esc(val) + '" />';
+            }
+            wrap.innerHTML += control;
+            sec.appendChild(wrap);
+          });
+          form.appendChild(sec);
+        });
+        form.querySelectorAll('select[name="Made by"] + input').forEach(() => {});
+        form.querySelectorAll('select').forEach((sel) => {
+          if (sel.name === 'Teams posted by' || sel.name === 'Posted by') {
+            sel.addEventListener('change', () => {
+              const c = form.querySelector('[name="' + sel.name + '_custom"]');
+              if (!c) return;
+              c.style.display = sel.value === '__custom' ? '' : 'none';
+            });
+          }
+        });
+        form.querySelectorAll('.open-url').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const inp = form.querySelector('[name="' + btn.dataset.for + '"]');
+            const u = inp && inp.value;
+            if (u) window.open(u, '_blank');
+          });
+        });
+        form.querySelectorAll('input,select,textarea').forEach((el) => {
+          el.addEventListener('input', markGameDirty);
+          el.addEventListener('change', markGameDirty);
+        });
+      }
+
+      function collectGamePayload() {
+        const form = document.getElementById('game-form');
+        const payload = {};
+        data.gameHeaders.forEach((h) => {
+          const type = fieldType(h);
+          if (type === 'readonly') {
+            payload[h] = form.querySelector('[name="' + h + '"]').value;
+            return;
+          }
+          if (type === 'people-multi') {
+            const sel = form.querySelector('[name="' + h + '"]');
+            const custom = form.querySelector('[name="' + h + '_custom"]');
+            let picked = [];
+            if (sel) picked = Array.from(sel.selectedOptions).map((o) => o.value);
+            if (custom && custom.value.trim()) payload[h] = custom.value.trim();
+            else payload[h] = picked.join(', ');
+            return;
+          }
+          if (type === 'people') {
+            const sel = form.querySelector('[name="' + h + '"]');
+            const custom = form.querySelector('[name="' + h + '_custom"]');
+            if (sel && sel.value === '__custom' && custom) payload[h] = custom.value.trim();
+            else if (sel) payload[h] = sel.value;
+            return;
+          }
+          if (type === 'yesno') {
+            const r = form.querySelector('[name="' + h + '"]:checked');
+            payload[h] = r ? r.value : 'No';
+            return;
+          }
+          if (type === 'stage') {
+            const d = form.querySelector('[name="' + h + '_date"]');
+            const r = form.querySelector('[name="' + h + '_reason"]');
+            const date = d && d.value;
+            const reason = r && r.value.trim();
+            if (!date) payload[h] = '';
+            else payload[h] = reason ? date + ' PKT (' + reason + ')' : date + ' PKT';
+            return;
+          }
+          if (type === 'datetime') {
+            const el = form.querySelector('[name="' + h + '"]');
+            if (!el || !el.value) payload[h] = '';
+            else payload[h] = el.value.replace('T', ' ').slice(0, 16);
+            return;
+          }
+          const el = form.querySelector('[name="' + h + '"]');
+          if (!el) return;
+          if (type === 'status' && el.value === '__custom') return;
+          payload[h] = el.value;
+        });
+        return payload;
+      }
+
+      function markGameDirty() {
+        editorDirty = true;
+        const payload = collectGamePayload();
+        document.querySelectorAll('#game-form .field').forEach((fld) => {
+          const h = fld.dataset.header;
+          const cur = payload[h];
+          const base = editorBaseline[h];
+          fld.classList.toggle('changed', String(cur ?? '') !== String(base ?? ''));
+        });
+      }
+
+      let pendingCloseAction = null;
+
+      function requestCloseEditor(onDiscard) {
+        if (!editorDirty) {
+          onDiscard();
+          return;
+        }
+        pendingCloseAction = onDiscard;
+        document.getElementById('unsaved-modal-wrap').classList.remove('hidden');
+      }
+
+      function openGameEditor(id) {
+        if (editorDirty) {
+          requestCloseEditor(() => openGameEditor(id));
+          return;
+        }
+        const isNew = id === '__new__';
+        const record = isNew
+          ? { ID: data.nextGameId, Status: data.statuses[0] || 'New Proposal', 'On official list?': 'No' }
+          : Object.assign({}, data.games.find((x) => x.ID === id));
+        if (!record && !isNew) return;
+        editingGameId = isNew ? null : id;
+        editorBaseline = JSON.parse(JSON.stringify(record));
+        editorDirty = false;
+        document.getElementById('drawer-title').textContent = isNew ? 'Add game' : 'Edit game';
+        document.getElementById('drawer-sub').textContent = isNew ? 'New row · ID ' + record.ID : record.ID + ' · ' + record['Game name'];
+        buildGameForm(record);
+        document.getElementById('game-drawer-wrap').classList.remove('hidden');
+      }
+
+      function closeGameEditor(force) {
+        const hide = () => {
+          document.getElementById('game-drawer-wrap').classList.add('hidden');
+          editorDirty = false;
+        };
+        if (!force && editorDirty) {
+          requestCloseEditor(hide);
+          return;
+        }
+        hide();
+      }
+
+      function saveGameEditor() {
+        const payload = collectGamePayload();
+        if (!payload['Game name'] || !String(payload['Game name']).trim()) {
+          showToast('Game name is required', false);
+          return;
+        }
+        document.getElementById('btn-save-game').disabled = true;
+        google.script.run
+          .withSuccessHandler(function () {
+            document.getElementById('btn-save-game').disabled = false;
+            showToast('Saved', true);
+            closeGameEditor(true);
+            reload();
+          })
+          .withFailureHandler(function (e) {
+            document.getElementById('btn-save-game').disabled = false;
+            runFail(e);
+          })
+          .saveGameRow(payload);
+      }
+
+      function openDeleteModal(id) {
+        const g = data.games.find((x) => x.ID === id);
+        deleteTargetId = id;
+        document.getElementById('delete-msg').textContent =
+          'Remove ' + id + ' — ' + (g && g['Game name'] ? g['Game name'] : '') + '? This cannot be undone.';
+        document.getElementById('delete-modal-wrap').classList.remove('hidden');
+      }
+
       function renderLinks() {
         const tbody = document.getElementById('links-body');
         tbody.innerHTML = '';
         data.links.forEach((l) => {
           const tr = document.createElement('tr');
           tr.innerHTML =
-            '<td>' +
-            (l.URL || '') +
+            '<td class="mono small">' +
+            esc(l.URL) +
             '</td><td>' +
-            (l['Matched game ID'] || '') +
+            esc(l['Matched game ID']) +
+            ' · ' +
+            esc(l['Game name']) +
             '</td><td>' +
-            (l.Category || '') +
-            '</td><td><button onclick="editLink(' +
-            JSON.stringify(l.URL).replace(/"/g, '&quot;') +
-            ')">Edit</button></td>';
+            esc(l.Category) +
+            '</td><td><button type="button" class="btn-edit-link" data-url="' +
+            esc(l.URL) +
+            '">Edit</button></td>';
           tbody.appendChild(tr);
         });
       }
+
+      function buildLinkForm(record) {
+        const form = document.getElementById('link-form');
+        form.innerHTML = '';
+        const headers = data.linkHeaders.length ? data.linkHeaders : Object.keys(record);
+        headers.forEach((h) => {
+          const wrap = document.createElement('label');
+          wrap.className = 'field';
+          wrap.dataset.header = h;
+          wrap.innerHTML = '<span class="lbl">' + esc(h) + '</span>';
+          const val = record[h] ?? '';
+          const type = fieldType(h);
+          if (type === 'game-id') {
+            let opts =
+              '<option value="Not a game">Not a game</option>' +
+              data.games.map((g) => {
+                const label = g.ID + ' · ' + g['Game name'];
+                return '<option value="' + esc(g.ID) + '"' + (g.ID === val ? ' selected' : '') + '>' + esc(label) + '</option>';
+              });
+            wrap.innerHTML += '<select name="' + esc(h) + '">' + opts + '</select>';
+          } else if (type === 'url') {
+            wrap.innerHTML +=
+              '<motion class="url-row"><input name="' +
+              esc(h) +
+              '" value="' +
+              esc(val) +
+              '" /><button type="button" class="open-url" data-for="' +
+              esc(h) +
+              '">Open</button></motion>';
+          } else if (type === 'textarea') {
+            wrap.innerHTML += '<textarea name="' + esc(h) + '">' + esc(val) + '</textarea>';
+          } else {
+            wrap.innerHTML += '<input name="' + esc(h) + '" value="' + esc(val) + '" />';
+          }
+          form.appendChild(wrap);
+        });
+        form.querySelectorAll('input,select,textarea').forEach((el) => {
+          el.addEventListener('input', () => {
+            linkDirty = true;
+          });
+        });
+        form.querySelectorAll('.open-url').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const inp = form.querySelector('[name="' + btn.dataset.for + '"]');
+            if (inp && inp.value) window.open(inp.value, '_blank');
+          });
+        });
+      }
+
+      function openLinkEditor(url) {
+        const isNew = url === '__new__';
+        const record = isNew ? { URL: '', 'Matched game ID': 'Not a game', Category: 'Team prototype' } : Object.assign({}, data.links.find((x) => x.URL === url));
+        linkBaseline = JSON.parse(JSON.stringify(record));
+        linkDirty = false;
+        buildLinkForm(record);
+        document.getElementById('link-drawer-wrap').classList.remove('hidden');
+      }
+
+      function collectLinkPayload() {
+        const form = document.getElementById('link-form');
+        const payload = {};
+        data.linkHeaders.forEach((h) => {
+          const el = form.querySelector('[name="' + h + '"]');
+          if (el) payload[h] = el.value;
+        });
+        return payload;
+      }
+
+      function saveLinkEditor() {
+        google.script.run
+          .withSuccessHandler(function () {
+            showToast('Link saved', true);
+            document.getElementById('link-drawer-wrap').classList.add('hidden');
+            linkDirty = false;
+            reload();
+          })
+          .withFailureHandler(runFail)
+          .saveLinkRow(collectLinkPayload());
+      }
+
       function renderLog() {
         const tbody = document.getElementById('log-body');
         tbody.innerHTML = '';
         data.changeLog.forEach((r) => {
           const tr = document.createElement('tr');
           tr.innerHTML =
-            '<td>' + r.timestamp + '</td><td>' + r.action + '</td><td>' + r.id + '</td><td>' + r.field + '</td>';
+            '<td class="mono small">' +
+            esc(r.timestamp) +
+            '</td><td>' +
+            esc(r.action) +
+            '</td><td>' +
+            esc(r.id) +
+            '</td><td>' +
+            esc(r.field) +
+            '</td><td class="small">' +
+            esc(String(r.oldValue).slice(0, 40)) +
+            ' → ' +
+            esc(String(r.newValue).slice(0, 40)) +
+            '</td>';
           tbody.appendChild(tr);
         });
       }
-      function newGame() {
-        const id = prompt('Leave blank to auto-generate VD-###');
-        const name = prompt('Game name');
-        if (!name) return;
+
+      function toggleBulkMode(on) {
+        bulkMode = on;
+        document.querySelectorAll('.bulk-col,.bulk-only').forEach((el) => el.classList.toggle('hidden', !on));
+        document.getElementById('btn-bulk-status').textContent = on ? 'Apply bulk status…' : 'Bulk status…';
+      }
+
+      function selectedIds() {
+        return Array.from(document.querySelectorAll('.bulk-pick:checked')).map((c) => c.dataset.id);
+      }
+
+      document.getElementById('btn-refresh').addEventListener('click', reload);
+      document.getElementById('theme-btn').addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        root.dataset.theme = dark ? 'dark' : 'light';
+        document.getElementById('theme-btn').textContent = dark ? 'Light mode' : 'Dark mode';
+      });
+      document.querySelectorAll('[data-tab]').forEach((btn) =>
+        btn.addEventListener('click', () => showTab(btn.dataset.tab)),
+      );
+      document.getElementById('game-search').addEventListener('input', renderGames);
+      document.getElementById('status-filter').addEventListener('change', renderGames);
+      document.getElementById('group-families').addEventListener('change', renderGames);
+      document.getElementById('games-table').addEventListener('click', (ev) => {
+        const th = ev.target.closest('th[data-sort]');
+        if (th) {
+          const k = th.dataset.sort;
+          if (sortKey === k) sortDir *= -1;
+          else {
+            sortKey = k;
+            sortDir = 1;
+          }
+          renderGames();
+        }
+      });
+      document.getElementById('games-body').addEventListener('click', (ev) => {
+        const edit = ev.target.closest('.btn-edit');
+        const del = ev.target.closest('.btn-del');
+        if (edit) openGameEditor(edit.dataset.id);
+        if (del) openDeleteModal(del.dataset.id);
+      });
+      document.getElementById('btn-add-game').addEventListener('click', () => openGameEditor('__new__'));
+      document.getElementById('btn-bulk-status').addEventListener('click', () => {
+        if (!bulkMode) {
+          toggleBulkMode(true);
+          return;
+        }
+        const ids = selectedIds();
+        if (!ids.length) {
+          showToast('Select at least one game', false);
+          return;
+        }
+        document.getElementById('bulk-count').textContent = ids.length + ' game(s) selected';
+        document.getElementById('bulk-modal-wrap').classList.remove('hidden');
+      });
+      document.getElementById('bulk-cancel').addEventListener('click', () => {
+        document.getElementById('bulk-modal-wrap').classList.add('hidden');
+        toggleBulkMode(false);
+        renderGames();
+      });
+      document.getElementById('bulk-backdrop').addEventListener('click', () => document.getElementById('bulk-cancel').click());
+      document.getElementById('bulk-apply').addEventListener('click', () => {
+        const ids = selectedIds();
+        const status = document.getElementById('bulk-status').value;
         google.script.run
-          .withSuccessHandler(reload)
-          .saveGameRow({ ID: id || '', 'Game name': name, Status: data.statuses[0] || 'New Proposal' });
-      }
-      function editGame(id) {
-        const g = data.games.find((x) => x.ID === id);
-        if (!g) return;
-        const status = prompt('Status', g.Status || '');
-        if (status === null) return;
-        g.Status = status;
-        google.script.run.withSuccessHandler(reload).saveGameRow(g);
-      }
-      function delGame(id) {
-        if (!confirm('Delete ' + id + '?')) return;
-        google.script.run.withSuccessHandler(reload).deleteGameById(id);
-      }
-      function bulkStatus() {
-        const ids = prompt('Comma-separated game IDs');
-        const status = prompt('New status');
-        if (!ids || !status) return;
+          .withSuccessHandler(function () {
+            document.getElementById('bulk-modal-wrap').classList.add('hidden');
+            toggleBulkMode(false);
+            showToast('Bulk status updated', true);
+            reload();
+          })
+          .withFailureHandler(runFail)
+          .bulkSetStatus(ids, status);
+      });
+      document.getElementById('select-all-games').addEventListener('change', (e) => {
+        document.querySelectorAll('.bulk-pick').forEach((c) => (c.checked = e.target.checked));
+      });
+      document.getElementById('drawer-close').addEventListener('click', () => closeGameEditor(false));
+      document.getElementById('game-backdrop').addEventListener('click', () => closeGameEditor(false));
+      document.getElementById('btn-cancel-game').addEventListener('click', () => closeGameEditor(false));
+      document.getElementById('btn-save-game').addEventListener('click', saveGameEditor);
+      document.getElementById('delete-cancel').addEventListener('click', () => {
+        document.getElementById('delete-modal-wrap').classList.add('hidden');
+        deleteTargetId = null;
+      });
+      document.getElementById('delete-backdrop').addEventListener('click', () => document.getElementById('delete-cancel').click());
+      document.getElementById('delete-confirm').addEventListener('click', () => {
+        const id = deleteTargetId;
+        document.getElementById('delete-modal-wrap').classList.add('hidden');
         google.script.run
-          .withSuccessHandler(reload)
-          .bulkSetStatus(
-            ids.split(',').map((s) => s.trim()),
-            status,
-          );
-      }
-      function newLink() {
-        const url = prompt('URL');
-        const gameId = prompt('Matched game ID (or "Not a game")');
-        if (!url) return;
-        google.script.run.withSuccessHandler(reload).saveLinkRow({ URL: url, 'Matched game ID': gameId, Category: 'Team prototype' });
-      }
-      function editLink(url) {
-        const l = data.links.find((x) => x.URL === url);
-        if (!l) return;
-        const gameId = prompt('Matched game ID', l['Matched game ID'] || '');
-        if (gameId === null) return;
-        l['Matched game ID'] = gameId;
-        google.script.run.withSuccessHandler(reload).saveLinkRow(l);
-      }
-      function saveLists() {
-        const statuses = document.getElementById('list-statuses').value.split('\n').map((s) => s.trim()).filter(Boolean);
-        const people = document.getElementById('list-people').value.split('\n').map((s) => s.trim()).filter(Boolean);
-        google.script.run.withSuccessHandler(function () {
-          google.script.run.withSuccessHandler(reload).updateListValues('people', people);
-        }).updateListValues('status', statuses);
-      }
+          .withSuccessHandler(function () {
+            showToast('Deleted', true);
+            reload();
+          })
+          .withFailureHandler(runFail)
+          .deleteGameById(id);
+      });
+      document.getElementById('btn-add-link').addEventListener('click', () => openLinkEditor('__new__'));
+      document.getElementById('links-body').addEventListener('click', (ev) => {
+        const b = ev.target.closest('.btn-edit-link');
+        if (b) openLinkEditor(b.dataset.url);
+      });
+      document.getElementById('link-drawer-close').addEventListener('click', () => document.getElementById('link-drawer-wrap').classList.add('hidden'));
+      document.getElementById('link-backdrop').addEventListener('click', () => document.getElementById('link-drawer-wrap').classList.add('hidden'));
+      document.getElementById('btn-cancel-link').addEventListener('click', () => document.getElementById('link-drawer-wrap').classList.add('hidden'));
+      document.getElementById('btn-save-link').addEventListener('click', saveLinkEditor);
+      document.getElementById('btn-save-lists').addEventListener('click', () => {
+        const statuses = document
+          .getElementById('list-statuses')
+          .value.split('\n')
+          .map((s) => s.trim())
+          .filter(Boolean);
+        const people = document
+          .getElementById('list-people')
+          .value.split('\n')
+          .map((s) => s.trim())
+          .filter(Boolean);
+        google.script.run
+          .withSuccessHandler(function () {
+            google.script.run.withSuccessHandler(function () {
+              showToast('Lists saved', true);
+              reload();
+            }).updateListValues('people', people);
+          })
+          .withFailureHandler(runFail)
+          .updateListValues('status', statuses);
+      });
+      document.getElementById('unsaved-stay').addEventListener('click', () => {
+        document.getElementById('unsaved-modal-wrap').classList.add('hidden');
+        pendingCloseAction = null;
+      });
+      document.getElementById('unsaved-discard').addEventListener('click', () => {
+        document.getElementById('unsaved-modal-wrap').classList.add('hidden');
+        editorDirty = false;
+        const fn = pendingCloseAction;
+        pendingCloseAction = null;
+        if (fn) fn();
+      });
+      document.getElementById('unsaved-backdrop').addEventListener('click', () =>
+        document.getElementById('unsaved-stay').click(),
+      );
       reload();
     </script>
   </body>
