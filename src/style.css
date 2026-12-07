@@ -264,9 +264,12 @@ body {
   background: var(--surface-muted);
 }
 
-.chip.active {
+.chip.active,
+.btn.secondary.active {
   border-color: var(--accent);
   background: var(--accent-soft);
+  color: var(--text);
+  font-weight: 600;
 }
 
 .chip.official {

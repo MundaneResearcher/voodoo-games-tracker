@@ -143,8 +143,8 @@ function gameFeedTotal(): number {
   return site.gameRowCount ?? site.games.length;
 }
 
+/** Denominator for “N shown of total” — always full sheet row count. */
 function gameListUniverseTotal(): number {
-  if (state.latestVersionOnly) return latestVersionIdSet.size;
   return gameFeedTotal();
 }
 
@@ -752,7 +752,11 @@ function renderSearchResultsHtml(q: string): string {
   if (!q) return '<p class="muted">Type to search games, people, links, and meeting notes.</p>';
   const ordered = sortGameList(games, loadViewSort('search'), site.statuses, versionCountByFamily);
   const total = gameListUniverseTotal();
-  return `${`<h3>Games (${games.length}${state.latestVersionOnly ? ` of ${total}` : ''})</h3>${sortToolbarHtml('search')}<div class="card-grid">${ordered.slice(0, 48).map(gameCard).join('')}</div>`}
+  const gamesHeading =
+    state.latestVersionOnly && games.length !== total
+      ? `Games (${games.length} of ${total})`
+      : `Games (${games.length})`;
+  return `${`<h3>${gamesHeading}</h3>${sortToolbarHtml('search')}<div class="card-grid">${ordered.slice(0, 48).map(gameCard).join('')}</div>`}
     ${people.length ? `<h3>People</h3><div class="chip-row">${people.map((p) => `<button type="button" class="chip" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>${esc(p.name)}</button>`).join('')}</div>` : ''}
     ${meetingHits.length ? `<h3>Meeting notes</h3><ul>${meetingHits.slice(0, 10).map(({ m, d }) => `<li class="reason">${esc(m.date)} — <button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button>: ${esc(d.reason)}</li>`).join('')}</ul>` : ''}
     ${linkHits && linkHits.length ? `<h3>Links</h3><ul>${linkHits.slice(0, 12).map((l) => `<li>${l.gameId ? `<button type="button" class="linkish" data-game="${l.gameId}">${esc(l.gameName)}</button>` : esc(l.label)} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a>` : ''}</li>`).join('')}</ul>` : ''}`;
