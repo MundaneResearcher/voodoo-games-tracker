@@ -18,16 +18,15 @@ import {
 const STATUSES = [
   'New Proposal',
   'To Validate',
-  'Submitted',
   'Green Lit',
   'Iterate',
-  'Shelved',
-  'Rejected',
-  'Not Submitted',
   'In development',
   'Prototype ready',
   'In QA',
   'On hold',
+  'Shelved',
+  'Killed',
+  'Not Submitted',
 ];
 
 const STATUS_ALIASES = {
@@ -40,9 +39,8 @@ const STATUS_ALIASES = {
   'in qa': 'In QA',
   'new proposal': 'New Proposal',
   'to validate': 'To Validate',
-  submitted: 'Submitted',
-  rejected: 'Rejected',
   shelved: 'Shelved',
+  killed: 'Killed',
   iterate: 'Iterate',
   'not submitted': 'Not Submitted',
 };
@@ -229,19 +227,18 @@ function versionFamilyKey(name) {
 }
 
 /** Highest rank among all versions becomes the family status (not “latest row wins” unless tied low). */
-/** Family rollup: highest precedence among versions wins (success/active beats terminal Rejected). */
+/** Family rollup: highest precedence among versions wins (active beats terminal Killed/Shelved). */
 const STATUS_PRECEDENCE = {
   'Green Lit': 100,
   'In QA': 90,
   'Prototype ready': 85,
   'In development': 80,
-  Submitted: 75,
   'To Validate': 70,
   Iterate: 60,
   'On hold': 50,
   'New Proposal': 40,
   Shelved: 30,
-  Rejected: 28,
+  Killed: 25,
   'Not Submitted': 10,
 };
 
@@ -432,15 +429,14 @@ function deriveGenreMechanic(game, overrides) {
 function submittedStatuses() {
   return new Set([
     'Green Lit',
-    'Submitted',
     'Iterate',
-    'Shelved',
-    'Rejected',
     'To Validate',
     'In development',
     'Prototype ready',
     'In QA',
     'On hold',
+    'Shelved',
+    'Killed',
   ]);
 }
 

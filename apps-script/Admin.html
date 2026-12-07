@@ -538,7 +538,7 @@
       const SECTION_MAP = {
         Basics: ['ID', 'Game name', 'One-line pitch', 'Description', 'Genre', 'Core mechanic'],
         People: ['Made by', 'Developer / itch account', 'Teams posted by'],
-        Status: ['Status', 'Notion status', 'Status conflict', 'On official list?', 'Status updated', 'Stage date or last update'],
+        Status: ['Status', 'On official list?', 'Status updated', 'Stage date or last update'],
         Links: ['itch.io / build link', 'Other links', 'Repo or folder'],
         Notes: ['Test result or KPI notes', 'Next step', 'Notes/source'],
       };
@@ -732,7 +732,13 @@
           if (cols.length) sections.push({ title, cols });
         });
         const other = headers.filter(
-          (h) => !used.has(h) && h !== 'ID' && h !== 'Previous version IDs' && h !== 'Next version IDs',
+          (h) =>
+            !used.has(h) &&
+            h !== 'ID' &&
+            h !== 'Previous version IDs' &&
+            h !== 'Next version IDs' &&
+            h !== 'Notion status' &&
+            h !== 'Status conflict',
         );
         if (other.length) sections.push({ title: 'Other', cols: other });
         return sections;
@@ -740,10 +746,10 @@
 
       function fieldType(header) {
         if (header === 'ID') return 'readonly';
-        if (header === 'Status' || header === 'Notion status') return 'status';
+        if (header === 'Status') return 'status';
         if (header === 'Made by') return 'people-multi';
         if (header === 'Teams posted by' || header === 'Posted by') return 'people';
-        if (header === 'On official list?' || header === 'Status conflict') return 'yesno';
+        if (header === 'On official list?') return 'yesno';
         if (header === 'Stage date or last update') return 'stage';
         if (header === 'Status updated' || header === 'Teams first posted' || header === 'Date') return 'datetime';
         if (header.indexOf('itch.io') >= 0 || header === 'Other links' || header === 'URL' || header === 'Repo or folder')
