@@ -653,7 +653,7 @@ function renderDays(): string {
   return `<section class="panel">
     <h2>Days in current status</h2>
     <p class="muted">From <code>game_history.json</code> — days since the last status change (as of site build).</p>
-    <table class="data-table"><thead><tr>${sortableTh('days', 'name', 'Game')}${sortableTh('days', 'status', 'Status')}${sortableTh('days', 'statusUpdated', 'Since')}${sortableTh('days', 'daysInStatus', 'Days')}</tr></thead><tbody>
+    <div class="table-scroll"><table class="data-table"><thead><tr>${sortableTh('days', 'name', 'Game')}${sortableTh('days', 'status', 'Status')}${sortableTh('days', 'statusUpdated', 'Since')}${sortableTh('days', 'daysInStatus', 'Days')}</tr></thead><tbody>
     ${games
       .map(
         (g) => `<tr>
@@ -664,7 +664,7 @@ function renderDays(): string {
     </tr>`,
       )
       .join('')}
-    </tbody></table>
+    </tbody></table></div>
   </section>`;
 }
 
