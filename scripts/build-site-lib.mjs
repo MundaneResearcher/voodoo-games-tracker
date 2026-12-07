@@ -464,7 +464,7 @@ function buildStatusOrder(input, games) {
 }
 
 export function buildSite(input) {
-  const gameRows = input.gameRows;
+  const gameRows = (input.gameRows || []).filter((r) => cellStr(r.ID) || cellStr(r['Game name']));
   const linkRows = input.linkRows;
   const meetingsRaw = input.meetingsRaw;
   const historyRaw = input.historyRaw;

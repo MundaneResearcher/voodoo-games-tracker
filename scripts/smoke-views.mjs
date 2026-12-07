@@ -127,6 +127,11 @@ if (existsSync(sitePath)) {
     console.error('FAIL too many games on bulk import date', { onImport, total: site.games.length, pct });
     failed = true;
   }
+  const blankGames = (site.games || []).filter((g) => !String(g.id || '').trim() && !String(g.name || '').trim());
+  if (blankGames.length) {
+    console.error('FAIL phantom games with empty id and name', blankGames.length);
+    failed = true;
+  }
   const gpFieldOk = (site.games || []).every((g) => typeof g.goodPotential === 'boolean');
   if (!gpFieldOk) {
     console.error('FAIL games missing boolean goodPotential');

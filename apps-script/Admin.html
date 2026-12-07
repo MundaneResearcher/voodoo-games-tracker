@@ -390,6 +390,7 @@
           <button type="button" class="primary" id="btn-add-game">Add game</button>
           <button type="button" id="btn-bulk-status">Bulk status…</button>
           <button type="button" id="btn-seed-versions" title="Linear chains from name families (skips rows with links)">Seed version chains</button>
+          <button type="button" id="btn-cleanup-blank-rows" title="Clear empty ID/name rows that only hold checkbox FALSE">Clean blank rows</button>
         </div>
         <div style="overflow: auto; max-height: 62vh">
           <table id="games-table">
@@ -1562,6 +1563,24 @@
       document.getElementById('game-backdrop').addEventListener('click', () => closeGameEditor(false));
       document.getElementById('btn-cancel-game').addEventListener('click', () => closeGameEditor(false));
       document.getElementById('btn-save-game').addEventListener('click', saveGameEditor);
+      document.getElementById('btn-cleanup-blank-rows').addEventListener('click', function () {
+        if (
+          !confirm(
+            'Clear game rows that have no ID and no name but may contain checkbox FALSE values? Real game rows are not removed.',
+          )
+        )
+          return;
+        setStatus('Cleaning blank rows…');
+        google.script.run
+          .withSuccessHandler(function (raw) {
+            parseRpc(raw, function (res) {
+              showToast('Cleared ' + (res.cleared || 0) + ' blank row(s)', true);
+              reload();
+            });
+          })
+          .withFailureHandler(runFail)
+          .cleanupBlankGameRows();
+      });
       document.getElementById('btn-seed-versions').addEventListener('click', function () {
         if (!confirm('Fill linear Previous/Next chains from name families (date order)? Skips rows that already have links.')) return;
         setStatus('Seeding version chains…');

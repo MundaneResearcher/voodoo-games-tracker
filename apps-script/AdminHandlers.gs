@@ -116,7 +116,6 @@ function saveGameRow(payload) {
 
 function saveGameRow_(payload) {
     ensureGameVersionColumns_();
-    ensureGoodPotentialColumn_();
     var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
     var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
     var id = String(payload.ID || payload.id || '').trim();

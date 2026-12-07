@@ -29,20 +29,45 @@ function cellToString_(v) {
   return String(v);
 }
 
+/** Last sheet row with a non-empty game ID (column A). Ignores checkbox-only trailing rows. */
+function lastGamesIdRow_(sheet) {
+  if (!sheet) return 1;
+  var col = sheet.getRange('A:A').getValues();
+  for (var i = col.length - 1; i >= 1; i--) {
+    if (String(col[i][0] || '').trim()) return i + 1;
+  }
+  return 1;
+}
+
 function sheetToObjects_(sheet) {
   if (!sheet) return [];
   var values = sheet.getDataRange().getValues();
   if (values.length < 2) return [];
   var headers = values[0];
+  var isGames = sheet.getName() === TAB_GAMES;
+  var idIdx = -1;
+  var nameIdx = -1;
+  if (isGames) {
+    for (var h = 0; h < headers.length; h++) {
+      var hn = cellToString_(headers[h]).trim();
+      if (hn === 'ID') idIdx = h;
+      if (hn === 'Game name') nameIdx = h;
+    }
+  }
   var out = [];
   for (var i = 1; i < values.length; i++) {
+    if (isGames && idIdx >= 0 && nameIdx >= 0) {
+      var id = cellToString_(values[i][idIdx]).trim();
+      var gname = cellToString_(values[i][nameIdx]).trim();
+      if (!id && !gname) continue;
+    }
     var row = {};
     var empty = true;
     for (var j = 0; j < headers.length; j++) {
-      var h = cellToString_(headers[j]);
-      if (!h) continue;
+      var header = cellToString_(headers[j]);
+      if (!header) continue;
       var cell = cellToString_(values[i][j]);
-      row[h] = cell;
+      row[header] = cell;
       if (cell !== '') empty = false;
     }
     if (!empty) out.push(row);
