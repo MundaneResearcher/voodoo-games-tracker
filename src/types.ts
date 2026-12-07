@@ -36,6 +36,9 @@ export interface Game {
   mechanicDerived: boolean;
   madeBy: string[];
   madeByRaw: string;
+  itchAccount?: string;
+  teamsPostedBy?: string;
+  repoPath?: string | null;
   status: string;
   onOfficialList: boolean;
   goodPotential?: boolean;
@@ -166,6 +169,7 @@ export interface TimelineEvent {
 
 export type ViewId =
   | 'dashboard'
+  | 'games'
   | 'timeline'
   | 'pipeline'
   | 'meetings'

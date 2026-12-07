@@ -15,12 +15,24 @@ import {
   snapshotKanbanPositions,
 } from './animations';
 import { mascotSvg } from './mascot';
+import { itchProfileLinks, isPublicHttpUrl, linkifyPrivateText, stripPrivateText } from './privacy';
+import {
+  buildVersionCountMap,
+  GAME_SORT_OPTIONS,
+  loadViewSort,
+  saveViewSort,
+  sortFamilyList,
+  sortGameList,
+  toggleSort,
+  type GameSortKey,
+} from './sortGames';
 
 let site: SiteData;
 let state: AppState;
 let themeDark = false;
 let siteConfig: SiteConfig = { readApiUrl: '', adminPanelUrl: '' };
 let searchDebounceTimer: ReturnType<typeof setTimeout> | undefined;
+let gamesSearchDebounceTimer: ReturnType<typeof setTimeout> | undefined;
 
 function esc(s: string | null | undefined): string {
   return String(s ?? '')
@@ -31,6 +43,63 @@ function esc(s: string | null | undefined): string {
 }
 
 let gameById: Record<string, Game> = {};
+let versionCountByFamily: Record<string, number> = {};
+
+function sortedGames(games: Game[], view: string): Game[] {
+  return sortGameList(games, loadViewSort(view), site.statuses, versionCountByFamily);
+}
+
+function sortedFamilies(fams: Family[], view: string): Family[] {
+  return sortFamilyList(fams, loadViewSort(view), site.statuses, gameById);
+}
+
+function sortToolbarHtml(view: string): string {
+  const cur = loadViewSort(view);
+  const opts = GAME_SORT_OPTIONS.map(
+    (o) =>
+      `<option value="${o.key}"${cur.key === o.key ? ' selected' : ''}>${esc(o.label)}</option>`,
+  ).join('');
+  return `<div class="sort-toolbar">
+      <label class="sort-label">Sort
+        <select class="vgt-sort-select" data-sort-view="${esc(view)}">${opts}</select>
+      </label>
+      <button type="button" class="btn secondary vgt-sort-dir" data-sort-view="${esc(view)}" aria-label="Toggle sort direction">${cur.dir > 0 ? '↑ Asc' : '↓ Desc'}</button>
+    </div>`;
+}
+
+function sortableTh(view: string, key: GameSortKey, label: string): string {
+  const cur = loadViewSort(view);
+  const active = cur.key === key;
+  const arrow = active ? (cur.dir > 0 ? ' ↑' : ' ↓') : '';
+  return `<th scope="col"><button type="button" class="th-sort${active ? ' active' : ''}" data-sort-view="${esc(view)}" data-sort-key="${key}">${esc(label)}${arrow}</button></th>`;
+}
+
+function sortRowsByGame<T extends { gameId: string }>(rows: T[], view: string): T[] {
+  const order = new Map(
+    sortedGames(
+      site.games.filter((g) => rows.some((r) => r.gameId === g.id)),
+      view,
+    ).map((g, i) => [g.id, i]),
+  );
+  return [...rows].sort((a, b) => (order.get(a.gameId) ?? 999) - (order.get(b.gameId) ?? 999));
+}
+
+function versionLinkList(ids: string[] | undefined, label: string): string {
+  if (!ids?.length) return '';
+  return `<p><strong>${esc(label)}</strong> ${ids
+    .map((id) => {
+      const g = gameById[id];
+      const name = g?.name || id;
+      return `<button type="button" class="linkish" data-game="${esc(id)}">${esc(id)} · ${esc(name)}</button>`;
+    })
+    .join(' ')}</p>`;
+}
+
+function publicLinkAnchor(url: string, label?: string): string {
+  const u = stripPrivateText(url);
+  if (!u || !isPublicHttpUrl(u)) return esc(label || u);
+  return `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(label || u)}</a>`;
+}
 
 function normalizeTimelineList(events: TimelineEvent[] | undefined): TimelineEvent[] {
   return (events ?? []).map((e) => normalizeTimelineEvent(e, gameById));
@@ -71,7 +140,7 @@ function filterGames(): Game[] {
   if (state.buildType) list = list.filter((g) => g.buildTypes.includes(state.buildType!));
   if (state.family) list = list.filter((g) => g.familyKey === state.family);
   if (state.goodPotentialOnly) list = list.filter((g) => g.goodPotential);
-  if (state.q && state.view === 'search') {
+  if (state.q && (state.view === 'search' || state.view === 'games')) {
     const q = state.q.toLowerCase();
     list = list.filter(
       (g) =>
@@ -79,7 +148,9 @@ function filterGames(): Game[] {
         g.id.toLowerCase().includes(q) ||
         g.madeBy.some((m) => m.toLowerCase().includes(q)) ||
         g.notes.toLowerCase().includes(q) ||
-        g.pitch.toLowerCase().includes(q),
+        g.pitch.toLowerCase().includes(q) ||
+        (g.itchAccount || '').toLowerCase().includes(q) ||
+        g.familyKey.toLowerCase().includes(q),
     );
   }
   return list;
@@ -297,8 +368,70 @@ function renderTimeline(): string {
   </section>`;
 }
 
+function renderGames(): string {
+  const q = state.q || '';
+  const games = sortedGames(filterGames(), 'games');
+  const sort = loadViewSort('games');
+  return `<section class="panel games-panel">
+    <h2>All games</h2>
+    <p class="muted">Every sheet row in the feed (${site.gameRowCount ?? site.games.length} games) — search and filter like the rest of the site.</p>
+    <input type="search" id="games-search" class="search-input" placeholder="Search ID, name, people, family…" autocomplete="off" spellcheck="false" value="${esc(q)}" />
+  <p class="toolbar">
+    <span class="muted small">${games.length} shown</span>
+    <button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'games' })}'>★ Good potential only</button>
+  </p>
+    <div class="chip-row status-filter-row">
+      <button type="button" class="chip${!state.status ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'games', status: null })}'>All statuses</button>
+      ${site.statuses
+        .filter((s) => (site.statusCounts[s] || 0) > 0)
+        .map(
+          (s) =>
+            `<button type="button" class="chip${state.status === s ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'games', status: s })}'>${esc(s)}</button>`,
+        )
+        .join('')}
+    </div>
+    <div class="table-scroll">
+    <table class="data-table games-table">
+      <thead><tr>
+        ${sortableTh('games', 'id', 'ID')}
+        ${sortableTh('games', 'name', 'Name')}
+        ${sortableTh('games', 'status', 'Status')}
+        ${sortableTh('games', 'goodPotential', '★')}
+        ${sortableTh('games', 'madeBy', 'Made by')}
+        ${sortableTh('games', 'developer', 'Developer')}
+        ${sortableTh('games', 'family', 'Family')}
+        ${sortableTh('games', 'teamsFirstPosted', 'First posted')}
+        ${sortableTh('games', 'statusUpdated', 'Status updated')}
+      </tr></thead>
+      <tbody>
+      ${
+        games.length === 0
+          ? '<tr><td colspan="9" class="muted">No games match.</td></tr>'
+          : games
+              .map(
+                (g) => `<tr class="games-row clickable" data-game="${g.id}" tabindex="0">
+          <td class="mono">${esc(g.id)}</td>
+          <td><button type="button" class="linkish" data-game="${g.id}">${esc(g.name)}</button></td>
+          <td>${statusPill(g.status)}</td>
+          <td>${g.goodPotential ? '<span class="gp-star" title="Good potential">★</span>' : ''}</td>
+          <td class="small">${g.madeBy.map(esc).join(', ')}</td>
+          <td class="small">${esc(stripPrivateText(g.itchAccount || ''))}</td>
+          <td class="small"><button type="button" class="linkish" data-nav='${JSON.stringify({ view: 'families', family: g.familyKey })}'>${esc(g.familyKey)}</button></td>
+          <td class="mono small">${g.teamsFirstPosted ? esc(g.teamsFirstPosted.slice(0, 10)) : '—'}</td>
+          <td class="mono small">${g.statusUpdated ? esc(g.statusUpdated.slice(0, 10)) : '—'}</td>
+        </tr>`,
+              )
+              .join('')
+      }
+      </tbody>
+    </table>
+    </div>
+    <p class="muted small">Sorted by ${esc(GAME_SORT_OPTIONS.find((o) => o.key === sort.key)?.label || sort.key)} (${sort.dir > 0 ? 'asc' : 'desc'}). Click a column header to re-sort.</p>
+  </section>`;
+}
+
 function renderPipeline(): string {
-  const fams = filterFamilies();
+  const fams = sortedFamilies(filterFamilies(), 'pipeline');
   const columns = site.statuses.map((s) => {
     const colFamilies = fams.filter((f) => f.status === s);
     const c = statusColor(s, themeDark);
@@ -314,7 +447,7 @@ function renderPipeline(): string {
     <h2>Status pipeline</h2>
     <p class="muted">Kanban by status — click a column header to filter.</p>
     ${state.status ? `<p>Filter: ${statusPill(state.status)} <button type="button" class="linkish" data-nav='${JSON.stringify({ status: null })}'>Show all columns</button></p>` : ''}
-    <p class="toolbar"><button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'pipeline' })}'>★ Good potential only</button></p>
+    <p class="toolbar">${sortToolbarHtml('pipeline')}<button type="button" class="btn secondary${state.goodPotentialOnly ? ' active' : ''}" data-nav='${JSON.stringify({ goodPotentialOnly: !state.goodPotentialOnly, view: 'pipeline' })}'>★ Good potential only</button></p>
     <div class="kanban-board">${columns.join('')}</div>
   </section>`;
 }
@@ -417,20 +550,21 @@ function renderMeetings(): string {
     : '';
   return `<section class="panel">
     <h2>Meeting log</h2>
+    ${sortToolbarHtml('meetings')}
     ${replay}
     ${site.meetings
       .map(
         (m) => `<article class="meeting">
       <header><h3>${esc(m.title)}</h3><time>${esc(m.date)}</time></header>
-      <p>${esc(m.summary)}</p>
-      ${m.docUrl ? `<p><a href="${esc(m.docUrl)}" target="_blank" rel="noopener">Meeting notes (Google Doc)</a></p>` : ''}
-      <table class="data-table"><thead><tr><th>Game</th><th>Decision</th><th>Reason</th></tr></thead><tbody>
-      ${m.decisions
+      <p>${linkifyPrivateText(m.summary)}</p>
+      ${m.docUrl && isPublicHttpUrl(m.docUrl) ? `<p>${publicLinkAnchor(m.docUrl, 'Meeting notes (Google Doc)')}</p>` : ''}
+      <table class="data-table"><thead><tr>${sortableTh('meetings', 'name', 'Game')}${sortableTh('meetings', 'status', 'Decision')}<th>Reason</th></tr></thead><tbody>
+      ${sortRowsByGame(m.decisions, 'meetings')
         .map(
           (d) => `<tr>
         <td><button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button></td>
         <td>${d.oldStatus ? statusPill(d.oldStatus) + ' → ' : ''}${statusPill(d.newStatus)}</td>
-        <td class="reason">${esc(d.reason)}${d.requiredChanges.length ? '<ul>' + d.requiredChanges.map((r) => `<li>${esc(r)}</li>`).join('') + '</ul>' : ''}</td>
+        <td class="reason">${linkifyPrivateText(d.reason)}${d.requiredChanges.length ? '<ul>' + d.requiredChanges.map((r) => `<li>${linkifyPrivateText(r)}</li>`).join('') + '</ul>' : ''}</td>
       </tr>`,
         )
         .join('')}
@@ -443,10 +577,12 @@ function renderMeetings(): string {
 
 function renderFamilies(): string {
   const multi = site.families.filter((f) => f.gameIds.length > 1);
+  const famList = sortedFamilies(site.families, 'families');
   return `<section class="panel">
     <h2>Version families</h2>
     <p class="muted">${multi.length} families with multiple versions (e.g. Cookie Shift V1–V5).</p>
-    ${site.families
+    ${sortToolbarHtml('families')}
+    ${famList
       .map((f) => {
         const active = state.family === f.familyKey;
         return `<div class="family-block${active ? ' active' : ''}">
@@ -465,7 +601,7 @@ function renderFamilies(): string {
     </div>`;
       })
       .join('')}
-    ${state.family ? `<h3>Family: ${esc(state.family)}</h3><div class="card-grid">${filterGames().map(gameCard).join('')}</div>` : ''}
+    ${state.family ? `<h3>Family: ${esc(state.family)}</h3>${sortToolbarHtml('families-detail')}<div class="card-grid">${sortedGames(filterGames(), 'families-detail').map(gameCard).join('')}</div>` : ''}
   </section>`;
 }
 
@@ -504,7 +640,8 @@ function renderPeople(): string {
       sel
         ? `<h3>${esc(sel.name)}</h3>
     <div class="chip-row">${site.statuses.map((s) => (sel.statusCounts[s] ? `<span class="chip static">${esc(s)}: ${sel.statusCounts[s]}</span>` : '')).join('')}</div>
-    <div class="card-grid">${site.families.filter((f) => f.madeBy.includes(sel.name)).map((f) => familyCard(f)).join('')}</div>`
+    ${sortToolbarHtml('people')}
+    <div class="card-grid">${sortedFamilies(site.families.filter((f) => f.madeBy.includes(sel.name)), 'people').map((f) => familyCard(f)).join('')}</div>`
         : ''
     }
   </section>`;
@@ -518,7 +655,7 @@ function renderFilters(): string {
     <div class="chip-row">${site.genres.map((g) => `<button type="button" class="chip${state.genre === g ? ' active' : ''}" data-nav='${JSON.stringify({ genre: g, view: 'filters' })}'>${esc(g)}</button>`).join('')}</div>
     <h3>Mechanic</h3>
     <div class="chip-row">${site.mechanics.map((m) => `<button type="button" class="chip${state.mechanic === m ? ' active' : ''}" data-nav='${JSON.stringify({ mechanic: m, view: 'filters' })}'>${esc(m)}</button>`).join('')}</div>
-    ${state.genre || state.mechanic ? `<div class="card-grid">${filterGames().map(gameCard).join('')}</div>` : '<p class="muted">Select a tag to filter.</p>'}
+    ${state.genre || state.mechanic ? `${sortToolbarHtml('filters')}<div class="card-grid">${sortedGames(filterGames(), 'filters').map(gameCard).join('')}</div>` : '<p class="muted">Select a tag to filter.</p>'}
   </section>`;
 }
 
@@ -535,11 +672,11 @@ function renderThemes(): string {
 }
 
 function renderDays(): string {
-  const games = [...site.games].sort((a, b) => (b.daysInStatus ?? -1) - (a.daysInStatus ?? -1));
+  const games = sortedGames([...site.games], 'days');
   return `<section class="panel">
     <h2>Days in current status</h2>
     <p class="muted">From <code>game_history.json</code> — days since the last status change (as of site build).</p>
-    <table class="data-table sortable"><thead><tr><th>Game</th><th>Status</th><th>Since</th><th>Days</th></tr></thead><tbody>
+    <table class="data-table"><thead><tr>${sortableTh('days', 'name', 'Game')}${sortableTh('days', 'status', 'Status')}${sortableTh('days', 'statusUpdated', 'Since')}${sortableTh('days', 'daysInStatus', 'Days')}</tr></thead><tbody>
     ${games
       .map(
         (g) => `<tr>
@@ -559,7 +696,7 @@ function renderBuilds(): string {
     <h2>Build types</h2>
     <p class="muted">Derived from itch, Drive APK, web, and repo links.</p>
     <div class="chip-row">${site.buildTypes.map((b) => `<button type="button" class="chip${state.buildType === b ? ' active' : ''}" data-nav='${JSON.stringify({ buildType: b, view: 'builds' })}'>${esc(b)}</button>`).join('')}</div>
-    ${state.buildType ? `<div class="card-grid">${filterGames().map(gameCard).join('')}</div>` : ''}
+    ${state.buildType ? `${sortToolbarHtml('builds')}<div class="card-grid">${sortedGames(filterGames(), 'builds').map(gameCard).join('')}</div>` : ''}
   </section>`;
 }
 
@@ -583,7 +720,8 @@ function renderSearchResultsHtml(q: string): string {
     );
   state.q = savedQ;
   if (!q) return '<p class="muted">Type to search games, people, links, and meeting notes.</p>';
-  return `${`<h3>Games (${games.length})</h3><div class="card-grid">${games.slice(0, 24).map(gameCard).join('')}</div>`}
+  const ordered = sortGameList(games, loadViewSort('search'), site.statuses, versionCountByFamily);
+  return `${`<h3>Games (${games.length})</h3>${sortToolbarHtml('search')}<div class="card-grid">${ordered.slice(0, 48).map(gameCard).join('')}</div>`}
     ${people.length ? `<h3>People</h3><div class="chip-row">${people.map((p) => `<button type="button" class="chip" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>${esc(p.name)}</button>`).join('')}</div>` : ''}
     ${meetingHits.length ? `<h3>Meeting notes</h3><ul>${meetingHits.slice(0, 10).map(({ m, d }) => `<li class="reason">${esc(m.date)} — <button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button>: ${esc(d.reason)}</li>`).join('')}</ul>` : ''}
     ${linkHits && linkHits.length ? `<h3>Links</h3><ul>${linkHits.slice(0, 12).map((l) => `<li>${l.gameId ? `<button type="button" class="linkish" data-game="${l.gameId}">${esc(l.gameName)}</button>` : esc(l.label)} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a>` : ''}</li>`).join('')}</ul>` : ''}`;
@@ -608,7 +746,58 @@ function updateSearchResultsOnly(): void {
   if (results) {
     results.innerHTML = renderSearchResultsHtml(state.q);
     bindInteractive(results);
+    bindSortControls(results);
   }
+}
+
+function setupGamesSearch(): void {
+  const input = document.getElementById('games-search') as HTMLInputElement | null;
+  if (!input) return;
+  if (document.activeElement !== input) {
+    input.value = state.q || '';
+  }
+  if (input.dataset.vgtSearchBound === '1') return;
+  input.dataset.vgtSearchBound = '1';
+  input.addEventListener('input', () => {
+    clearTimeout(gamesSearchDebounceTimer);
+    gamesSearchDebounceTimer = setTimeout(() => {
+      state = navigate({ q: input.value, view: 'games' }, state);
+      render();
+    }, 150);
+  });
+}
+
+function bindSortControls(root: ParentNode = document): void {
+  root.querySelectorAll<HTMLSelectElement>('.vgt-sort-select').forEach((el) => {
+    if (el.dataset.vgtSortBound === '1') return;
+    el.dataset.vgtSortBound = '1';
+    el.addEventListener('change', () => {
+      const view = el.dataset.sortView || 'games';
+      const key = el.value as GameSortKey;
+      saveViewSort(view, { key, dir: loadViewSort(view).dir });
+      render();
+    });
+  });
+  root.querySelectorAll<HTMLButtonElement>('.vgt-sort-dir').forEach((el) => {
+    if (el.dataset.vgtSortBound === '1') return;
+    el.dataset.vgtSortBound = '1';
+    el.addEventListener('click', () => {
+      const view = el.dataset.sortView || 'games';
+      const cur = loadViewSort(view);
+      saveViewSort(view, { key: cur.key, dir: cur.dir > 0 ? -1 : 1 });
+      render();
+    });
+  });
+  root.querySelectorAll<HTMLButtonElement>('[data-sort-key]').forEach((el) => {
+    if (el.dataset.vgtSortBound === '1') return;
+    el.dataset.vgtSortBound = '1';
+    el.addEventListener('click', () => {
+      const view = el.dataset.sortView || 'games';
+      const key = el.dataset.sortKey as GameSortKey;
+      toggleSort(view, key);
+      render();
+    });
+  });
 }
 
 function setupSearchInput(): void {
@@ -636,33 +825,53 @@ function renderDrawer(): string {
   const meetingDecs = site.meetings.flatMap((m) =>
     m.decisions.filter((d) => d.gameId === g.id).map((d) => ({ m, d })),
   );
-  return `<aside class="drawer open" role="dialog" aria-label="Game detail">
+  const itchHtml = itchProfileLinks(g.itchAccount);
+  const primaryLines = g.primaryUrls
+    .filter((u) => isPublicHttpUrl(u))
+    .map((u) => `<li>${publicLinkAnchor(u, 'itch.io / build')}</li>`)
+    .join('');
+  return `<aside class="drawer open" role="dialog" aria-label="Game detail" aria-modal="true">
     <div class="drawer-inner">
       <header class="drawer-head">
         <div><span class="mono muted">${esc(g.id)}</span><h2>${esc(g.name)}</h2>${statusPill(g.status)} ${goodPotentialBadge(Boolean(g.goodPotential))}</div>
         <button type="button" class="icon-btn" id="drawer-close" aria-label="Close">×</button>
       </header>
-      <p>${esc(g.pitch)}</p>
-      <p class="muted small">${esc(g.description)}</p>
+      ${g.pitch ? `<p>${linkifyPrivateText(g.pitch)}</p>` : ''}
+      ${g.description ? `<p class="muted small rich-text">${linkifyPrivateText(g.description)}</p>` : ''}
       <p><strong>Made by</strong> ${g.madeBy.map(esc).join(', ')}</p>
+      ${itchHtml ? `<p><strong>Developer / itch</strong> ${itchHtml}</p>` : ''}
+      ${g.teamsPostedBy ? `<p><strong>Posted by</strong> ${esc(stripPrivateText(g.teamsPostedBy))}</p>` : ''}
+      <p class="small"><strong>On official list</strong> ${g.onOfficialList ? 'Yes' : 'No'}
+        ${g.teamsFirstPosted ? ` · <strong>First posted</strong> ${esc(g.teamsFirstPosted.slice(0, 16))}` : ''}
+        ${g.statusUpdated ? ` · <strong>Status updated</strong> ${esc(g.statusUpdated.slice(0, 16))}` : ''}
+        ${g.stageDate ? ` · <strong>Stage date</strong> ${esc(g.stageDate.slice(0, 16))}` : ''}</p>
+      <p><strong>Family</strong> <button type="button" class="linkish" data-nav='${JSON.stringify({ view: 'families', family: g.familyKey })}'>${esc(g.familyKey)}</button> <span class="muted">(${versionCountByFamily[g.familyKey] ?? family?.versionCount ?? 1} version${(versionCountByFamily[g.familyKey] ?? 1) > 1 ? 's' : ''})</span></p>
+      ${versionLinkList(g.previousVersionIds, 'Previous versions')}
+      ${versionLinkList(g.nextVersionIds, 'Next versions')}
       <p><strong>Genre</strong> ${esc(g.genre)} ${g.genreDerived ? '<span class="tag">derived</span>' : ''} · <strong>Mechanic</strong> ${esc(g.mechanic)} ${g.mechanicDerived ? '<span class="tag">derived</span>' : ''}</p>
       ${g.daysInStatus != null ? `<p><strong>Days in status</strong> ${g.daysInStatus} (since ${esc(g.statusSince || '')})</p>` : ''}
+      ${g.testNotes ? `<h3>Test / KPI notes</h3><p class="small rich-text">${linkifyPrivateText(g.testNotes)}</p>` : ''}
+      ${g.nextStep ? `<h3>Next step</h3><p class="small rich-text">${linkifyPrivateText(g.nextStep)}</p>` : ''}
       <h3>Links</h3>
       <ul class="link-list">
+        ${primaryLines}
         ${g.links
           .map((l) =>
-            l.url
-              ? `<li><span class="tag">${esc(l.buildType || 'Link')}</span> <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`
-              : `<li><span class="muted">${esc(l.label)}</span></li>`,
+            l.url && isPublicHttpUrl(l.url)
+              ? `<li><span class="tag">${esc(l.buildType || 'Link')}</span> ${publicLinkAnchor(l.url, l.label)}</li>`
+              : l.label
+                ? `<li><span class="muted">${esc(stripPrivateText(l.label))}</span></li>`
+                : '',
           )
           .join('')}
-        ${g.otherUrls.map((u) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join('')}
+        ${g.otherUrls.filter(isPublicHttpUrl).map((u) => `<li>${publicLinkAnchor(u)}</li>`).join('')}
+        ${g.repoPath ? `<li><span class="tag">Repo / folder</span> <span class="rich-text">${linkifyPrivateText(g.repoPath)}</span></li>` : ''}
       </ul>
       <h3>History</h3>
       <ol class="history">${g.history.map((h) => `<li><time>${esc(h.date)}</time> ${h.status ? statusPill(h.status) : ''} <span class="small">${esc(historyLabel(h))}</span></li>`).join('')}</ol>
-      ${meetingDecs.length ? `<h3>Meeting decisions</h3>${meetingDecs.map(({ m, d }) => `<div class="row-item"><strong>${esc(m.date)}</strong> ${statusPill(d.newStatus)}<p class="small">${esc(d.reason)}</p></div>`).join('')}` : ''}
-      ${family && family.gameIds.length > 1 ? `<h3>Versions</h3>${family.statuses.map((s) => `<div class="family-step-inline"><span class="version-tag">${esc(s.versionLabel || '')}</span><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}</div>`).join('')}` : ''}
-      ${g.notes ? `<h3>Notes</h3><p class="small notes">${esc(g.notes)}</p>` : ''}
+      ${meetingDecs.length ? `<h3>Meeting decisions</h3>${meetingDecs.map(({ m, d }) => `<div class="row-item"><strong>${esc(m.date)}</strong> ${statusPill(d.newStatus)}<p class="small rich-text">${linkifyPrivateText(d.reason)}</p></div>`).join('')}` : ''}
+      ${family && family.gameIds.length > 1 ? `<h3>Family versions</h3>${family.statuses.map((s) => `<div class="family-step-inline"><span class="version-tag">${esc(s.versionLabel || '')}</span><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}</div>`).join('')}` : ''}
+      ${g.notes ? `<h3>Notes</h3><p class="small notes rich-text">${linkifyPrivateText(g.notes)}</p>` : ''}
     </div>
     <button type="button" class="drawer-backdrop" id="drawer-backdrop" aria-label="Close overlay"></button>
   </aside>`;
@@ -670,6 +879,7 @@ function renderDrawer(): string {
 
 const NAV: { id: AppState['view']; label: string }[] = [
   { id: 'dashboard', label: 'Home' },
+  { id: 'games', label: 'Games' },
   { id: 'timeline', label: 'Timeline' },
   { id: 'pipeline', label: 'Pipeline' },
   { id: 'meetings', label: 'Meetings' },
@@ -700,6 +910,9 @@ function renderMainInner(): string {
   switch (state.view) {
     case 'dashboard':
       body = renderDashboard();
+      break;
+    case 'games':
+      body = renderGames();
       break;
     case 'timeline':
       body = renderTimeline();
@@ -894,6 +1107,8 @@ function bindEvents(): void {
   });
 
   setupSearchInput();
+  setupGamesSearch();
+  bindSortControls();
 }
 
 export async function initApp(): Promise<void> {
@@ -906,6 +1121,7 @@ export async function initApp(): Promise<void> {
   siteConfig = await loadConfig(base);
   site = await loadSiteData(base, siteConfig);
   gameById = buildGameById(site.games);
+  versionCountByFamily = buildVersionCountMap(site.families);
   state = loadState();
   syncState(state);
 
@@ -926,6 +1142,11 @@ export async function initApp(): Promise<void> {
       state = navigate({ view: 'search' }, state);
       render();
       setTimeout(() => document.getElementById('global-search')?.focus(), 0);
+    }
+    if (e.key === 'Escape' && state.gameId) {
+      e.preventDefault();
+      state = navigate({ gameId: null }, state);
+      render();
     }
   });
 

@@ -49,6 +49,8 @@ await new Promise((resolve) => server.listen(port, '127.0.0.1', resolve));
 const origin = `http://127.0.0.1:${port}${basePath}`;
 const views = [
   'dashboard',
+  'games',
+  'games&game=VD-012',
   'timeline&from=2026-11-01&to=2026-12-07',
   'pipeline',
   'meetings',

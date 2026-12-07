@@ -425,6 +425,73 @@ body {
   color: var(--text);
 }
 
+.th-sort {
+  border: none;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text-secondary);
+  padding: 0;
+  text-align: left;
+}
+
+.th-sort:hover,
+.th-sort.active {
+  color: var(--accent);
+}
+
+.sort-toolbar {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+.sort-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.88rem;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+
+.games-table .games-row {
+  cursor: pointer;
+}
+
+.games-table .games-row:hover {
+  background: var(--surface-muted);
+}
+
+.games-row:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.rich-text a {
+  color: var(--accent);
+  word-break: break-word;
+}
+
+.gp-star {
+  color: #ca8a04;
+  font-weight: 700;
+}
+
+html[data-theme='dark'] .gp-star {
+  color: #facc15;
+}
+
+.status-filter-row {
+  margin-bottom: 0.75rem;
+}
+
 .meeting {
   margin-bottom: 2rem;
 }

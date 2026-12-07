@@ -22,6 +22,7 @@ const DEFAULT: AppState = {
 
 const VIEWS: ViewId[] = [
   'dashboard',
+  'games',
   'timeline',
   'pipeline',
   'meetings',
@@ -62,6 +63,8 @@ function parseHash(): Partial<AppState> {
   }
   const g = params.get('group');
   if (g === 'week' || g === 'day') out.group = g;
+  const gameParam = params.get('game') || params.get('gameId');
+  if (gameParam) out.gameId = decodeURIComponent(gameParam);
   const mr = params.get('meetingReplay');
   const rs = params.get('replayStep');
   if (mr != null && mr !== '') out.meetingReplay = Number(mr);
@@ -84,7 +87,10 @@ export function syncState(state: AppState): void {
   if (state.buildType) params.set('buildType', state.buildType);
   if (state.family) params.set('family', state.family);
   if (state.theme) params.set('theme', state.theme);
-  if (state.gameId) params.set('gameId', state.gameId);
+  if (state.gameId) {
+    params.set('game', state.gameId);
+    params.delete('gameId');
+  }
   if (state.date) params.set('date', state.date);
   if (state.from) params.set('from', state.from);
   if (state.to) params.set('to', state.to);

@@ -11,7 +11,7 @@ export function setAnimationTheme(dark: boolean): void {
 
 export function runPostRenderAnimations(view: string, site: SiteData, state: Record<string, unknown>): void {
   if (!motionEnabled()) return;
-  if (view === 'dashboard') animateDashboard();
+  if (view === 'dashboard' || view === 'games') animateDashboard();
   if (view === 'pipeline') animateKanbanFlip();
   if (view === 'timeline') observeTimelineGroups();
   if (view === 'families') animateFamilyPaths();
