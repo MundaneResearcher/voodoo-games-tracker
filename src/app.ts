@@ -1,6 +1,7 @@
-import type { AppState, Game, SiteData, TimelineEvent } from './types';
+import type { AppState, Game, HistoryEvent, SiteData, TimelineEvent } from './types';
 import { loadState, navigate, syncState } from './router';
 import { statusColor } from './statusColors';
+import { collapseTimelineEvents, filterExportNoiseWhenBetterExists } from './timeline';
 
 let site: SiteData;
 let state: AppState;
@@ -60,7 +61,36 @@ function timelineEventsFiltered(): TimelineEvent[] {
   ) {
     ev = ev.filter((e) => gameIds.has(e.gameId));
   }
-  return ev;
+  return collapseTimelineEvents(filterExportNoiseWhenBetterExists(ev));
+}
+
+function timelineRow(e: TimelineEvent): string {
+  return `<div class="row-item timeline-row">
+    <time class="mono muted">${esc(e.date)}</time>
+    <div class="timeline-main">
+      <button type="button" class="linkish" data-game="${e.gameId}">${esc(e.gameName)}</button>
+      ${e.status ? statusPill(e.status) : ''}
+      <span class="tag">${esc(e.type)}</span>
+    </div>
+    <p class="timeline-label muted small">${esc(e.label)}</p>
+  </div>`;
+}
+
+function applyThemeToDocument(): void {
+  document.documentElement.dataset.theme = themeDark ? 'dark' : 'light';
+}
+
+function historyLabel(h: HistoryEvent): string {
+  if (/Tracker last recorded Status/i.test(h.reason)) {
+    return h.status ? `Status: ${h.status}` : 'Status update recorded';
+  }
+  if (/Tracker stage date or last update/i.test(h.reason)) {
+    return h.status ? `Milestone · ${h.status}` : 'Stage milestone';
+  }
+  if (/First posted in the Voodoo/i.test(h.reason)) return 'First posted on Teams';
+  if (/meeting/i.test(h.source) && h.status) return `Voodoo review → ${h.status}`;
+  if (h.status) return `Status → ${h.status}`;
+  return 'Activity recorded';
 }
 
 function statusPill(status: string): string {
@@ -80,10 +110,18 @@ function gameCard(g: Game): string {
   </button>`;
 }
 
+function statusOfficialCounts(status: string): { official: number; unofficial: number } {
+  const games = site.games.filter((g) => g.status === status);
+  const official = games.filter((g) => g.onOfficialList).length;
+  return { official, unofficial: games.length - official };
+}
+
 function renderDashboard(): string {
   const official = site.games.filter((g) => g.onOfficialList).length;
   const green = site.statusCounts['Green Lit'] || 0;
   const meetings = site.meetings.length;
+  const recent = site.recentTimeline?.length ? site.recentTimeline : site.timelineEvents.slice(0, 12);
+  const dc = site.dateCoverage;
   return `<section class="panel">
     <h2>Dashboard</h2>
     <p class="lead">Office tracker for Voodoo mobile game prototypes — organized by dates, status, and review meetings.</p>
@@ -93,25 +131,25 @@ function renderDashboard(): string {
       <div class="stat"><span class="stat-n">${green}</span><span class="stat-l">Green Lit</span></div>
       <div class="stat"><span class="stat-n">${meetings}</span><span class="stat-l">Review meetings</span></div>
     </div>
+    ${
+      dc
+        ? `<p class="small muted">Date coverage in data: <strong>${dc.withRealDate}</strong> games with a meaningful activity date, <strong>${dc.exportDateOnly}</strong> with only sheet-export metadata.</p>`
+        : ''
+    }
     <h3>Quick views</h3>
+    <p class="official-split-legend">Each status shows <span class="mono">official</span> (on Voodoo list) vs <span class="mono">other</span> counts.</p>
     <div class="chip-row">
       ${site.statuses
         .filter((s) => (site.statusCounts[s] || 0) > 0)
-        .map(
-          (s) =>
-            `<button type="button" class="chip" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>${esc(s)} (${site.statusCounts[s]})</button>`,
-        )
+        .map((s) => {
+          const { official: o, unofficial: u } = statusOfficialCounts(s);
+          return `<button type="button" class="chip" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>${esc(s)} · ${o} official / ${u} other</button>`;
+        })
         .join('')}
     </div>
     <h3>Recent timeline</h3>
     <div class="list-compact">
-      ${site.timelineEvents
-        .slice(0, 8)
-        .map(
-          (e) =>
-            `<div class="row-item"><span class="mono">${esc(e.date)}</span> <button type="button" class="linkish" data-game="${e.gameId}">${esc(e.gameName)}</button> ${e.status ? statusPill(e.status) : ''}<span class="muted small">${esc(e.reason.slice(0, 80))}</span></div>`,
-        )
-        .join('')}
+      ${recent.map((e) => timelineRow(e)).join('')}
     </div>
   </section>`;
 }
@@ -146,7 +184,7 @@ function renderTimeline(): string {
         const label = state.group === 'week' ? `Week of ${k}` : k;
         const items = groups.get(k)!;
         return `<div class="day-group"><h3>${esc(label)} <span class="muted">(${items.length})</span></h3>
-      ${items.map((e) => `<div class="row-item"><span class="tag">${esc(e.type)}</span> <button type="button" class="linkish" data-game="${e.gameId}">${esc(e.gameName)}</button> ${e.status ? statusPill(e.status) : ''}<p class="small muted">${esc(e.reason)}</p></div>`).join('')}
+      ${items.map((e) => timelineRow(e)).join('')}
     </div>`;
       })
       .join('')}
@@ -331,7 +369,7 @@ function renderSearch(): string {
     <input type="search" id="global-search" class="search-input" placeholder="Games, people, links, meeting notes…" value="${esc(q)}" autofocus />
     ${q ? `<h3>Games (${games.length})</h3><div class="card-grid">${games.slice(0, 24).map(gameCard).join('')}</div>
     ${people.length ? `<h3>People</h3><div class="chip-row">${people.map((p) => `<button type="button" class="chip" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>${esc(p.name)}</button>`).join('')}</div>` : ''}
-    ${meetingHits.length ? `<h3>Meeting notes</h3><ul>${meetingHits.slice(0, 10).map(({ m, d }) => `<li>${esc(m.date)} — <button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button>: ${esc(d.reason.slice(0, 160))}…</li>`).join('')}</ul>` : ''}
+    ${meetingHits.length ? `<h3>Meeting notes</h3><ul>${meetingHits.slice(0, 10).map(({ m, d }) => `<li class="reason">${esc(m.date)} — <button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button>: ${esc(d.reason)}</li>`).join('')}</ul>` : ''}
     ${linkHits && linkHits.length ? `<h3>Links</h3><ul>${linkHits.slice(0, 12).map((l) => `<li>${l.gameId ? `<button type="button" class="linkish" data-game="${l.gameId}">${esc(l.gameName)}</button>` : esc(l.label)} ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a>` : ''}</li>`).join('')}</ul>` : ''}` : ''}
   </section>`;
 }
@@ -367,7 +405,7 @@ function renderDrawer(): string {
         ${g.otherUrls.map((u) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a></li>`).join('')}
       </ul>
       <h3>History</h3>
-      <ol class="history">${g.history.map((h) => `<li><time>${esc(h.date)}</time> ${h.status ? statusPill(h.status) : ''} <span class="small">${esc(h.reason)}</span></li>`).join('')}</ol>
+      <ol class="history">${g.history.map((h) => `<li><time>${esc(h.date)}</time> ${h.status ? statusPill(h.status) : ''} <span class="small">${esc(historyLabel(h))}</span></li>`).join('')}</ol>
       ${meetingDecs.length ? `<h3>Meeting decisions</h3>${meetingDecs.map(({ m, d }) => `<div class="row-item"><strong>${esc(m.date)}</strong> ${statusPill(d.newStatus)}<p class="small">${esc(d.reason)}</p></div>`).join('')}` : ''}
       ${family && family.gameIds.length > 1 ? `<h3>Versions</h3>${family.statuses.map((s) => `<div><button type="button" class="linkish" data-game="${s.id}">${esc(s.name)}</button> ${statusPill(s.status)}</div>`).join('')}` : ''}
       ${g.notes ? `<h3>Notes</h3><p class="small notes">${esc(g.notes)}</p>` : ''}
@@ -431,19 +469,25 @@ function renderMain(): string {
 }
 
 export function render(): void {
+  applyThemeToDocument();
   const root = document.getElementById('app');
   if (!root) return;
+  const themeNext = themeDark ? 'light' : 'dark';
   root.innerHTML = `
-    <div class="shell ${themeDark ? 'dark' : 'light'}">
+    <h1 class="visually-hidden">Voodoo Games Tracker</h1>
+    <div class="shell">
       <header class="topbar">
         <div class="brand">
-          <span class="logo">V</span>
-          <div>
-            <strong>Voodoo Games Tracker</strong>
+          <span class="logo" aria-hidden="true">V</span>
+          <div class="brand-text">
+            <span class="brand-title">Voodoo Games Tracker</span>
             <a class="small muted" href="${esc(site.sourceSheet)}" target="_blank" rel="noopener">Source sheet</a>
           </div>
         </div>
-        <button type="button" class="btn secondary" id="theme-toggle">${themeDark ? 'Light' : 'Dark'}</button>
+        <button type="button" class="btn secondary theme-toggle" id="theme-toggle" aria-label="Switch to ${themeNext} mode">
+          <span aria-hidden="true">${themeDark ? '☀️' : '🌙'}</span>
+          <span>${themeDark ? 'Light mode' : 'Dark mode'}</span>
+        </button>
       </header>
       <nav class="sidenav" aria-label="Views">
         ${NAV.map((n) => `<button type="button" class="nav-item${state.view === n.id ? ' active' : ''}" data-nav='${JSON.stringify({ view: n.id })}'>${n.label}</button>`).join('')}
@@ -520,9 +564,11 @@ function bindEvents(): void {
 }
 
 export async function initApp(): Promise<void> {
-  themeDark =
-    localStorage.getItem('vgt-theme') === 'dark' ||
-    (!localStorage.getItem('vgt-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  const stored = localStorage.getItem('vgt-theme');
+  if (stored === 'dark') themeDark = true;
+  else if (stored === 'light') themeDark = false;
+  else themeDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyThemeToDocument();
   const base = import.meta.env.BASE_URL;
   const res = await fetch(`${base}data/site.json`);
   site = await res.json();

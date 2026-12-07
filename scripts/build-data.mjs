@@ -96,12 +96,82 @@ function buildTypeFromUrl(url) {
   return 'Link';
 }
 
+const MONTHS = {
+  jan: '01',
+  feb: '02',
+  mar: '03',
+  apr: '04',
+  may: '05',
+  jun: '06',
+  jul: '07',
+  aug: '08',
+  sep: '09',
+  oct: '10',
+  nov: '11',
+  dec: '12',
+};
+
 function parseDateLoose(raw) {
   if (!raw) return null;
-  const s = String(raw);
-  const m = s.match(/(\d{4})-(\d{2})-(\d{2})/);
+  const s = String(raw).trim();
+  let m = s.match(/(\d{4})-(\d{2})-(\d{2})/);
   if (m) return m[0];
+  m = s.match(/(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})/);
+  if (m) {
+    const mon = MONTHS[m[2].toLowerCase()];
+    if (mon) return `${m[3]}-${mon}-${String(m[1]).padStart(2, '0')}`;
+  }
   return null;
+}
+
+function isExportNoiseHistory(ev) {
+  const src = String(ev.source || '');
+  const reason = String(ev.reason || '');
+  if (src === 'Games tracker: Status updated') return true;
+  if (/Tracker last recorded Status/i.test(reason)) return true;
+  if (src === 'Games tracker: Stage date or last update' && /Tracker stage date or last update/i.test(reason)) {
+    return true;
+  }
+  return false;
+}
+
+function timelinePriority(type, ev) {
+  if (type === 'meeting') return 100;
+  if (type === 'posted') return 80;
+  if (type === 'link') return 70;
+  if (type === 'history' && !isExportNoiseHistory(ev)) return 60;
+  if (type === 'history') return 10;
+  return 40;
+}
+
+function timelineLabel(type, ev, status) {
+  if (type === 'meeting') return 'Voodoo portfolio review';
+  if (type === 'posted') return 'First posted on Teams';
+  if (type === 'link') return ev.linkLabel || 'Prototype link shared';
+  if (status && isExportNoiseHistory(ev)) return `Status: ${status}`;
+  if (status) return `Status → ${status}`;
+  if (type === 'history' && /meeting/i.test(ev.source || '')) return 'Status change (review)';
+  return 'Activity update';
+}
+
+function collapseTimeline(events) {
+  const byKey = new Map();
+  for (const e of events) {
+    const key = `${e.date}|${e.gameId}`;
+    const prev = byKey.get(key);
+    if (!prev || e.priority > prev.priority) byKey.set(key, e);
+  }
+  return [...byKey.values()].sort(
+    (a, b) => b.date.localeCompare(a.date) || a.gameName.localeCompare(b.gameName),
+  );
+}
+
+function dropExportNoiseWhenBetterExists(events) {
+  const hasReal = new Set();
+  for (const e of events) {
+    if (!e.isExportNoise) hasReal.add(e.gameId);
+  }
+  return events.filter((e) => !e.isExportNoise || !hasReal.has(e.gameId));
 }
 
 function versionFamilyKey(name) {
@@ -266,11 +336,16 @@ function main() {
     if (g) {
       let lastChange = null;
       for (let i = h.length - 1; i >= 0; i--) {
-        if (h[i].status) {
+        if (!h[i].status) continue;
+        const noise = isExportNoiseHistory(h[i]);
+        if (!noise) {
           lastChange = h[i].date;
           break;
         }
+        if (!lastChange) lastChange = h[i].date;
       }
+      const nonNoise = h.filter((ev) => ev.status && !isExportNoiseHistory(ev));
+      if (nonNoise.length) lastChange = nonNoise[nonNoise.length - 1].date;
       if (!lastChange && g.statusUpdated) lastChange = g.statusUpdated;
       if (lastChange) {
         const d = new Date(lastChange + 'T00:00:00Z');
@@ -374,47 +449,105 @@ function main() {
     }
   }
 
-  const timelineEvents = [];
+  const timelineRaw = [];
   for (const g of games) {
     for (const ev of g.history) {
-      if (ev.date) {
-        timelineEvents.push({
-          date: ev.date,
-          gameId: g.id,
-          gameName: g.name,
-          status: ev.status,
-          reason: ev.reason,
-          type: 'history',
-        });
-      }
+      if (!ev.date) continue;
+      const noise = isExportNoiseHistory(ev);
+      timelineRaw.push({
+        date: ev.date,
+        gameId: g.id,
+        gameName: g.name,
+        status: ev.status,
+        label: timelineLabel('history', ev, ev.status),
+        type: 'history',
+        priority: timelinePriority('history', ev),
+        isExportNoise: noise,
+      });
     }
     if (g.teamsFirstPosted) {
       const d = parseDateLoose(g.teamsFirstPosted);
       if (d) {
-        timelineEvents.push({
+        timelineRaw.push({
           date: d,
           gameId: g.id,
           gameName: g.name,
           status: null,
-          reason: 'First posted on Teams',
+          label: 'First posted on Teams',
           type: 'posted',
+          priority: timelinePriority('posted', {}),
+          isExportNoise: false,
+        });
+      }
+    }
+    const stage = parseDateLoose(g.stageDate) || g.statusUpdated;
+    if (stage && !g.history.some((ev) => ev.date === stage)) {
+      const pseudo = {
+        source: 'Games tracker: Stage date or last update',
+        reason: 'Stage milestone from tracker',
+      };
+      const noise = isExportNoiseHistory(pseudo);
+      if (!noise) {
+        timelineRaw.push({
+          date: stage,
+          gameId: g.id,
+          gameName: g.name,
+          status: g.status,
+          label: `Milestone · ${g.status}`,
+          type: 'history',
+          priority: timelinePriority('history', pseudo),
+          isExportNoise: false,
         });
       }
     }
   }
+  for (const row of links) {
+    if (!row.gameId || !row.date) continue;
+    const d = parseDateLoose(row.date);
+    if (!d) continue;
+    const g = gameById[row.gameId];
+    if (!g) continue;
+    timelineRaw.push({
+      date: d,
+      gameId: g.id,
+      gameName: g.name,
+      status: null,
+      label: `Link · ${row.buildType || row.label}`,
+      type: 'link',
+      priority: timelinePriority('link', { linkLabel: row.label }),
+      isExportNoise: false,
+    });
+  }
   for (const m of meetings) {
     for (const d of m.decisions) {
-      timelineEvents.push({
+      timelineRaw.push({
         date: m.date,
         gameId: d.gameId,
         gameName: d.game,
         status: d.newStatus,
-        reason: d.reason?.slice(0, 120) || 'Meeting decision',
+        label: 'Voodoo portfolio review',
         type: 'meeting',
+        priority: timelinePriority('meeting', {}),
+        isExportNoise: false,
       });
     }
   }
-  timelineEvents.sort((a, b) => b.date.localeCompare(a.date) || a.gameName.localeCompare(b.gameName));
+
+  const timelineForCoverage = collapseTimeline(timelineRaw);
+  let withRealDate = 0;
+  let exportDateOnly = 0;
+  for (const g of games) {
+    const ge = timelineForCoverage.filter((e) => e.gameId === g.id);
+    const real = ge.filter((e) => !e.isExportNoise);
+    g.hasRealDate = real.length > 0;
+    g.anchorDate = real.length ? real.map((e) => e.date).sort()[0] : ge.length ? ge[0].date : null;
+    if (g.hasRealDate) withRealDate++;
+    else exportDateOnly++;
+  }
+
+  const timelineDisplay = dropExportNoiseWhenBetterExists(timelineForCoverage);
+  const timelineEvents = timelineDisplay;
+  const recentTimeline = timelineDisplay.slice(0, 12);
 
   const statusCounts = Object.fromEntries(STATUSES.map((s) => [s, 0]));
   for (const g of games) statusCounts[g.status] = (statusCounts[g.status] || 0) + 1;
@@ -432,6 +565,12 @@ function main() {
     families: Object.values(families).sort((a, b) => a.familyKey.localeCompare(b.familyKey)),
     people: Object.values(people).sort((a, b) => a.name.localeCompare(b.name)),
     timelineEvents,
+    recentTimeline,
+    dateCoverage: {
+      withRealDate,
+      exportDateOnly,
+      total: games.length,
+    },
     genres: [...new Set(games.map((g) => g.genre))].filter(Boolean).sort(),
     mechanics: [...new Set(games.map((g) => g.mechanic))].filter(Boolean).sort(),
     buildTypes: [...new Set(games.flatMap((g) => g.buildTypes))].sort(),
@@ -439,7 +578,12 @@ function main() {
 
   fs.mkdirSync(OUT, { recursive: true });
   fs.writeFileSync(path.join(OUT, 'site.json'), JSON.stringify(site, null, 2));
-  console.log(`Wrote ${site.games.length} games, ${site.links.length} links → public/data/site.json`);
+  console.log(
+    `Wrote ${site.games.length} games, ${site.links.length} links → public/data/site.json`,
+  );
+  console.log(
+    `Date coverage: ${withRealDate} with real dates, ${exportDateOnly} export-date-only (of ${games.length})`,
+  );
 }
 
 main();

@@ -3,6 +3,7 @@ export interface SiteData {
   sourceSheet: string;
   statuses: string[];
   statusCounts: Record<string, number>;
+  dateCoverage: { withRealDate: number; exportDateOnly: number; total: number };
   games: Game[];
   links: LinkRow[];
   meetings: Meeting[];
@@ -10,6 +11,7 @@ export interface SiteData {
   families: Family[];
   people: PersonStats[];
   timelineEvents: TimelineEvent[];
+  recentTimeline: TimelineEvent[];
   genres: string[];
   mechanics: string[];
   buildTypes: string[];
@@ -43,6 +45,8 @@ export interface Game {
   history: HistoryEvent[];
   daysInStatus: number | null;
   statusSince: string | null;
+  anchorDate: string | null;
+  hasRealDate: boolean;
 }
 
 export interface LinkRow {
@@ -107,8 +111,10 @@ export interface TimelineEvent {
   gameId: string;
   gameName: string;
   status: string | null;
-  reason: string;
+  label: string;
   type: string;
+  priority: number;
+  isExportNoise: boolean;
 }
 
 export type ViewId =

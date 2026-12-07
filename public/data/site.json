@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:40:52.841Z",
+  "generatedAt": "2026-12-07T04:56:26.269Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -93,7 +93,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-26"
     },
     {
       "id": "VD-002",
@@ -156,7 +158,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-003",
@@ -170,7 +174,7 @@
       "status": "Not Submitted",
       "onOfficialList": true,
       "statusUpdated": "2026-12-06",
-      "stageDate": null,
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -219,7 +223,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-004",
@@ -282,7 +288,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-005",
@@ -345,7 +353,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-006",
@@ -414,7 +424,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-26"
     },
     {
       "id": "VD-007",
@@ -483,7 +495,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-26"
     },
     {
       "id": "VD-008",
@@ -552,7 +566,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-26"
     },
     {
       "id": "VD-009",
@@ -615,7 +631,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-010",
@@ -628,8 +646,8 @@
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -663,8 +681,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-11-19",
@@ -684,7 +702,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-19"
     },
     {
       "id": "VD-011",
@@ -697,8 +717,8 @@
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -732,8 +752,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
       "history": [
         {
           "date": "2026-11-26",
@@ -753,7 +773,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-26"
     },
     {
       "id": "VD-012",
@@ -766,8 +788,8 @@
       "itchAccount": "mohammadsalman",
       "status": "Green Lit",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": "Also published earlier at https://mohammadsalman.itch.io/cookie-shift (Tester, 19 Nov 2026).",
@@ -881,8 +903,8 @@
         "itch.io / web",
         "Drive artifact"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-11-19",
@@ -902,7 +924,9 @@
           "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-19"
     },
     {
       "id": "VD-013",
@@ -915,8 +939,8 @@
       "itchAccount": "mundaneresearcher67",
       "status": "Green Lit",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": "https://github.com/MundaneResearcher/CookieShift ; local Unity path D:\\Unity\\Github\\CookieShift (Unity 6000.3.27f1). Historical box folders: /workspace/cookie-shift/generator/ and cookie-shift-v2-levels-handoff.tar.gz.",
@@ -950,8 +974,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
       "history": [
         {
           "date": "2026-11-26",
@@ -971,7 +995,9 @@
           "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-26"
     },
     {
       "id": "VD-014",
@@ -984,8 +1010,8 @@
       "itchAccount": "mundaneresearcher67; razzaq94",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": "Original reference: https://razzaq94.itch.io/army-breaker. Design zip named army-breaker-v1-design.zip in Brainstormer attachments.",
@@ -1031,8 +1057,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-11-19",
@@ -1052,7 +1078,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-19"
     },
     {
       "id": "VD-015",
@@ -1065,8 +1093,8 @@
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": "Brainstormer was given C:\\Users\\Sharjeel\\Downloads\\index.html on 24 Nov 2026 as the starting game before the 20-level pass and Developer handoff.",
@@ -1115,7 +1143,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-016",
@@ -1128,8 +1158,8 @@
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -1178,7 +1208,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-017",
@@ -1191,8 +1223,8 @@
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": "Handoff zip Cargo-Tetris-3D-Handoff.zip was copied to Downloads on 2 Dec 2026 (spec, levels.json, build prompt, solver results).",
@@ -1241,7 +1273,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-018",
@@ -1289,7 +1323,9 @@
           "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-019",
@@ -1337,7 +1373,9 @@
           "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-020",
@@ -1385,7 +1423,9 @@
           "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-021",
@@ -1433,7 +1473,9 @@
           "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-022",
@@ -1481,7 +1523,9 @@
           "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-023",
@@ -1529,7 +1573,9 @@
           "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-024",
@@ -1542,8 +1588,8 @@
       "itchAccount": "osama-ts",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Osama Ts",
       "teamsFirstPosted": "2026-10-22 18:47",
       "repoPath": null,
@@ -1577,8 +1623,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-10-22",
@@ -1604,7 +1650,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-22"
     },
     {
       "id": "VD-025",
@@ -1667,7 +1715,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-026",
@@ -1730,7 +1780,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-027",
@@ -1793,7 +1845,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-028",
@@ -1856,7 +1910,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-029",
@@ -1919,7 +1975,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-030",
@@ -1982,7 +2040,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-031",
@@ -1995,8 +2055,8 @@
       "itchAccount": "003zeus",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Sheryar Javed",
       "teamsFirstPosted": "2026-10-19 18:05",
       "repoPath": null,
@@ -2051,7 +2111,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-19"
     },
     {
       "id": "VD-032",
@@ -2120,7 +2182,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-20"
     },
     {
       "id": "VD-033",
@@ -2183,7 +2247,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-034",
@@ -2246,7 +2312,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-035",
@@ -2259,8 +2327,8 @@
       "itchAccount": "fahadshahbaz",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Fahad Shahbaz",
       "teamsFirstPosted": "2026-10-22 17:26",
       "repoPath": null,
@@ -2315,7 +2383,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-22"
     },
     {
       "id": "VD-036",
@@ -2328,8 +2398,8 @@
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -2378,7 +2448,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-037",
@@ -2391,8 +2463,8 @@
       "itchAccount": "mmustafatecshieldio",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Hassaan Mustafa TS",
       "teamsFirstPosted": "2026-10-16 17:28",
       "repoPath": null,
@@ -2447,7 +2519,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-16"
     },
     {
       "id": "VD-038",
@@ -2460,8 +2534,8 @@
       "itchAccount": "noumantec; razzaq94",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Abdul Razaq Ali",
       "teamsFirstPosted": "2026-10-13 17:10",
       "repoPath": null,
@@ -2540,7 +2614,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-13"
     },
     {
       "id": "VD-039",
@@ -2553,8 +2629,8 @@
       "itchAccount": "raheelts",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Raheel Javed",
       "teamsFirstPosted": "2026-10-13 18:37",
       "repoPath": null,
@@ -2609,7 +2685,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-13"
     },
     {
       "id": "VD-040",
@@ -2622,8 +2700,8 @@
       "itchAccount": "raheelts",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Raheel Javed",
       "teamsFirstPosted": "2026-10-13 19:01",
       "repoPath": null,
@@ -2678,7 +2756,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-13"
     },
     {
       "id": "VD-041",
@@ -2692,7 +2772,7 @@
       "status": "Not Submitted",
       "onOfficialList": false,
       "statusUpdated": "2026-12-06",
-      "stageDate": null,
+      "stageDate": "2026-10-19",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -2741,7 +2821,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-042",
@@ -2798,7 +2880,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-043",
@@ -2861,7 +2945,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-15"
     },
     {
       "id": "VD-044",
@@ -2924,7 +3010,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-045",
@@ -2987,7 +3075,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-046",
@@ -3000,8 +3090,8 @@
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Fahad Shahbaz",
       "teamsFirstPosted": "2026-11-17 17:17",
       "repoPath": null,
@@ -3056,7 +3146,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-17"
     },
     {
       "id": "VD-047",
@@ -3069,8 +3161,8 @@
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -3119,7 +3211,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-048",
@@ -3132,8 +3226,8 @@
       "itchAccount": "003zeus",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Sheryar Javed",
       "teamsFirstPosted": "2026-11-18 16:26",
       "repoPath": null,
@@ -3167,8 +3261,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-11-18",
@@ -3194,7 +3288,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-18"
     },
     {
       "id": "VD-049",
@@ -3207,8 +3303,8 @@
       "itchAccount": "ahmed-ts",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Ahmed TS",
       "teamsFirstPosted": "2026-10-15 16:44",
       "repoPath": null,
@@ -3265,8 +3361,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-10-15",
@@ -3292,7 +3388,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-15"
     },
     {
       "id": "VD-050",
@@ -3305,8 +3403,8 @@
       "itchAccount": "",
       "status": "Green Lit",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": "https://drive.google.com/drive/folders/12VewqocTQKI3Id0p-XQG28khSBAh8mCT?usp=sharing",
@@ -3375,8 +3473,8 @@
         "Drive artifact",
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
       "history": [
         {
           "date": "2026-12-03",
@@ -3396,7 +3494,9 @@
           "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-051",
@@ -3409,8 +3509,8 @@
       "itchAccount": "hafiz-airash",
       "status": "Green Lit",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -3444,8 +3544,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
       "history": [
         {
           "date": "2026-12-03",
@@ -3465,7 +3565,9 @@
           "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-052",
@@ -3479,7 +3581,7 @@
       "status": "Green Lit",
       "onOfficialList": true,
       "statusUpdated": "2026-12-06",
-      "stageDate": null,
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -3513,8 +3615,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
       "history": [
         {
           "date": "2026-12-03",
@@ -3534,7 +3636,9 @@
           "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-053",
@@ -3547,8 +3651,8 @@
       "itchAccount": "hafiz-airash",
       "status": "Green Lit",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -3582,8 +3686,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
       "history": [
         {
           "date": "2026-12-03",
@@ -3603,7 +3707,9 @@
           "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-054",
@@ -3616,8 +3722,8 @@
       "itchAccount": "mohammadsalman",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -3651,8 +3757,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
       "history": [
         {
           "date": "2026-12-03",
@@ -3672,7 +3778,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-055",
@@ -3686,7 +3794,7 @@
       "status": "Shelved",
       "onOfficialList": true,
       "statusUpdated": "2026-12-06",
-      "stageDate": null,
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Haris Warraich TS",
       "teamsFirstPosted": "2026-11-30 16:50",
       "repoPath": null,
@@ -3720,8 +3828,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
       "history": [
         {
           "date": "2026-11-30",
@@ -3747,7 +3855,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-30"
     },
     {
       "id": "VD-056",
@@ -3760,8 +3870,8 @@
       "itchAccount": "hafiz-airash",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -3795,8 +3905,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-11-19",
@@ -3816,7 +3926,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-19"
     },
     {
       "id": "VD-057",
@@ -3829,8 +3941,8 @@
       "itchAccount": "ammarts",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Ammar Ali",
       "teamsFirstPosted": "2026-11-18 16:21",
       "repoPath": null,
@@ -3864,8 +3976,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 19,
+      "statusSince": "2026-11-19",
       "history": [
         {
           "date": "2026-11-18",
@@ -3891,7 +4003,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-18"
     },
     {
       "id": "VD-058",
@@ -3904,8 +4018,8 @@
       "itchAccount": "salman-javaid15",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -3939,8 +4053,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
       "history": [
         {
           "date": "2026-11-26",
@@ -3960,7 +4074,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-26"
     },
     {
       "id": "VD-059",
@@ -3973,8 +4089,8 @@
       "itchAccount": "salman-javaid15",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Suleman Javaid",
       "teamsFirstPosted": "2026-11-26 15:47",
       "repoPath": null,
@@ -4008,8 +4124,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
       "history": [
         {
           "date": "2026-11-26",
@@ -4035,7 +4151,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-26"
     },
     {
       "id": "VD-060",
@@ -4048,8 +4166,8 @@
       "itchAccount": "003zeus",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Sheryar Javed",
       "teamsFirstPosted": "2026-12-03 14:46",
       "repoPath": null,
@@ -4104,7 +4222,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-061",
@@ -4117,8 +4237,8 @@
       "itchAccount": "mohsin-zulfiqar",
       "status": "Shelved",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4152,8 +4272,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 5,
+      "statusSince": "2026-12-03",
       "history": [
         {
           "date": "2026-12-03",
@@ -4173,7 +4293,9 @@
           "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-062",
@@ -4186,8 +4308,8 @@
       "itchAccount": "mohsin-zulfiqar",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4236,7 +4358,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-063",
@@ -4249,8 +4373,8 @@
       "itchAccount": "abdul-whab",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Abdul Wahab TS",
       "teamsFirstPosted": "2026-10-15 16:14",
       "repoPath": null,
@@ -4305,7 +4429,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-15"
     },
     {
       "id": "VD-064",
@@ -4318,8 +4444,8 @@
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4368,7 +4494,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-065",
@@ -4381,8 +4509,8 @@
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4431,7 +4559,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-066",
@@ -4444,8 +4574,8 @@
       "itchAccount": "hafiz-airash",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4494,7 +4624,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-067",
@@ -4507,8 +4639,8 @@
       "itchAccount": "mohsin-zulfiqar",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Ahmad Mujahid Hussain",
       "teamsFirstPosted": "2026-12-03 15:24",
       "repoPath": null,
@@ -4563,7 +4695,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-068",
@@ -4576,8 +4710,8 @@
       "itchAccount": "003zeus",
       "status": "Not Submitted",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4626,7 +4760,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-069",
@@ -4639,8 +4775,8 @@
       "itchAccount": "",
       "status": "To Validate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4690,7 +4826,9 @@
           "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-070",
@@ -4703,8 +4841,8 @@
       "itchAccount": "",
       "status": "To Validate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4754,7 +4892,9 @@
           "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-071",
@@ -4767,8 +4907,8 @@
       "itchAccount": "",
       "status": "To Validate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4818,7 +4958,9 @@
           "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-072",
@@ -4831,8 +4973,8 @@
       "itchAccount": "techaris",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Haris Warraich TS",
       "teamsFirstPosted": "2026-11-20 19:05",
       "repoPath": null,
@@ -4878,8 +5020,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
       "history": [
         {
           "date": "2026-11-20",
@@ -4905,7 +5047,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-20"
     },
     {
       "id": "VD-073",
@@ -4918,8 +5062,8 @@
       "itchAccount": "hafiz-airash",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -4953,8 +5097,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
       "history": [
         {
           "date": "2026-11-26",
@@ -4974,7 +5118,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-26"
     },
     {
       "id": "VD-074",
@@ -4987,8 +5133,8 @@
       "itchAccount": "mohammadsalman",
       "status": "Iterate",
       "onOfficialList": true,
-      "statusUpdated": null,
-      "stageDate": null,
+      "statusUpdated": "2026-12-06",
+      "stageDate": "2026-12-06",
       "teamsPostedBy": "Unknown",
       "teamsFirstPosted": null,
       "repoPath": null,
@@ -5022,8 +5168,8 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "daysInStatus": 2,
-      "statusSince": "2026-12-06",
+      "daysInStatus": 12,
+      "statusSince": "2026-11-26",
       "history": [
         {
           "date": "2026-11-26",
@@ -5043,7 +5189,9 @@
           "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-26"
     },
     {
       "id": "VD-075",
@@ -5112,7 +5260,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-13"
     },
     {
       "id": "VD-076",
@@ -5181,7 +5331,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-13"
     },
     {
       "id": "VD-077",
@@ -5250,7 +5402,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-078",
@@ -5319,7 +5473,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-079",
@@ -5388,7 +5544,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-080",
@@ -5457,7 +5615,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-081",
@@ -5526,7 +5686,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-082",
@@ -5595,7 +5757,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-083",
@@ -5664,7 +5828,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-084",
@@ -5733,7 +5899,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-14"
     },
     {
       "id": "VD-085",
@@ -5802,7 +5970,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-15"
     },
     {
       "id": "VD-086",
@@ -5871,7 +6041,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-15"
     },
     {
       "id": "VD-087",
@@ -5940,7 +6112,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-15"
     },
     {
       "id": "VD-088",
@@ -6009,7 +6183,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-15"
     },
     {
       "id": "VD-089",
@@ -6078,7 +6254,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-10-16"
     },
     {
       "id": "VD-090",
@@ -6147,7 +6325,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-04"
     },
     {
       "id": "VD-091",
@@ -6216,7 +6396,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-19"
     },
     {
       "id": "VD-092",
@@ -6285,7 +6467,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-19"
     },
     {
       "id": "VD-093",
@@ -6354,7 +6538,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-11-25"
     },
     {
       "id": "VD-094",
@@ -6423,7 +6609,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": true,
+      "anchorDate": "2026-12-03"
     },
     {
       "id": "VD-095",
@@ -6480,7 +6668,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-096",
@@ -6537,7 +6727,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-097",
@@ -6594,7 +6786,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-098",
@@ -6651,7 +6845,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-099",
@@ -6708,7 +6904,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-100",
@@ -6765,7 +6963,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-101",
@@ -6822,7 +7022,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-102",
@@ -6879,7 +7081,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-103",
@@ -6936,7 +7140,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-104",
@@ -6993,7 +7199,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-105",
@@ -7050,7 +7258,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-106",
@@ -7107,7 +7317,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-107",
@@ -7164,7 +7376,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-108",
@@ -7221,7 +7435,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-109",
@@ -7278,7 +7494,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-110",
@@ -7335,7 +7553,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-111",
@@ -7392,7 +7612,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-112",
@@ -7449,7 +7671,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-113",
@@ -7506,7 +7730,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-114",
@@ -7563,7 +7789,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-115",
@@ -7620,7 +7848,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-116",
@@ -7677,7 +7907,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-117",
@@ -7734,7 +7966,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-118",
@@ -7791,7 +8025,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-119",
@@ -7848,7 +8084,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     },
     {
       "id": "VD-120",
@@ -7905,7 +8143,9 @@
           "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
           "source": "Games tracker: Status updated"
         }
-      ]
+      ],
+      "hasRealDate": false,
+      "anchorDate": "2026-12-06"
     }
   ],
   "links": [
@@ -9791,7 +10031,7 @@
           "id": "VD-014",
           "name": "Army Breaker",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         }
       ]
     },
@@ -9959,7 +10199,7 @@
           "id": "VD-049",
           "name": "Chameleon Escape",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         }
       ]
     },
@@ -10003,19 +10243,19 @@
           "id": "VD-012",
           "name": "Cookie Shift",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         },
         {
           "id": "VD-013",
           "name": "Cookie Shift V2",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-26"
         },
         {
           "id": "VD-059",
           "name": "Cookie Shift V4",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-26"
         }
       ]
     },
@@ -10085,7 +10325,7 @@
           "id": "VD-058",
           "name": "Cookie Shift V3 (Salman itch)",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-26"
         }
       ]
     },
@@ -10099,7 +10339,7 @@
           "id": "VD-050",
           "name": "Cookie Shift V5 (APK)",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-03"
         }
       ]
     },
@@ -10184,7 +10424,7 @@
           "id": "VD-024",
           "name": "Domino Gap",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         },
         {
           "id": "VD-091",
@@ -10358,7 +10598,7 @@
           "id": "VD-057",
           "name": "Hex Exit",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         }
       ]
     },
@@ -10373,13 +10613,13 @@
           "id": "VD-072",
           "name": "Hop Hop V1",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-26"
         },
         {
           "id": "VD-055",
           "name": "Hop Hop V2",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-03"
         }
       ]
     },
@@ -10730,13 +10970,13 @@
           "id": "VD-073",
           "name": "Petal Turn V1",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-26"
         },
         {
           "id": "VD-051",
           "name": "Petal Turn V2",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-03"
         }
       ]
     },
@@ -10750,7 +10990,7 @@
           "id": "VD-056",
           "name": "Picture Turn Puzzle",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         }
       ]
     },
@@ -10806,7 +11046,7 @@
           "id": "VD-053",
           "name": "Popfinity",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-03"
         }
       ]
     },
@@ -10988,7 +11228,7 @@
           "id": "VD-052",
           "name": "Siren Rush",
           "status": "Green Lit",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-03"
         }
       ]
     },
@@ -11002,7 +11242,7 @@
           "id": "VD-048",
           "name": "Slice & Settle",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         }
       ]
     },
@@ -11031,13 +11271,13 @@
           "id": "VD-074",
           "name": "Snacky Zoo V1",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-26"
         },
         {
           "id": "VD-054",
           "name": "Snacky Zoo V2",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-03"
         }
       ]
     },
@@ -11192,13 +11432,13 @@
           "id": "VD-010",
           "name": "Suitcase Close",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-19"
         },
         {
           "id": "VD-011",
           "name": "Suitcase Close V2",
           "status": "Iterate",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-11-26"
         }
       ]
     },
@@ -11226,7 +11466,7 @@
           "id": "VD-061",
           "name": "Sum Snap",
           "status": "Shelved",
-          "statusSince": "2026-12-06"
+          "statusSince": "2026-12-03"
         }
       ]
     },
@@ -11999,2741 +12239,1662 @@
   "timelineEvents": [
     {
       "date": "2026-12-06",
-      "gameId": "VD-014",
-      "gameName": "Army Breaker",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-014",
-      "gameName": "Army Breaker",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-087",
-      "gameName": "Atomix",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
       "gameId": "VD-115",
       "gameName": "Avalanche Ridge",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-030",
       "gameName": "Balloon Garden",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-037",
-      "gameName": "Balloon Pop",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-037",
-      "gameName": "Balloon Pop",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-068",
       "gameName": "Bead Break",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-068",
-      "gameName": "Bead Break",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-119",
       "gameName": "Blast and Deliver",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-018",
       "gameName": "Bloom Guard",
       "status": "Green Lit",
-      "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Green Lit",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-009",
       "gameName": "Breeze Pop",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-033",
       "gameName": "Busted",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-043",
-      "gameName": "Cannon Car Paint",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-017",
       "gameName": "Cargo Tetris 3D (Suitcase Close V3)",
       "status": "Iterate",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-017",
-      "gameName": "Cargo Tetris 3D (Suitcase Close V3)",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-049",
-      "gameName": "Chameleon Escape",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-049",
-      "gameName": "Chameleon Escape",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Iterate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-023",
       "gameName": "Clockwork Lock",
       "status": "New Proposal",
-      "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-031",
-      "gameName": "Cogtune",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-031",
-      "gameName": "Cogtune",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": "Green Lit",
-      "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": "Green Lit",
-      "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-118",
       "gameName": "Cookie Shift (Fahad itch)",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-069",
       "gameName": "Cookie Shift Classic",
       "status": "To Validate",
-      "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-069",
-      "gameName": "Cookie Shift Classic",
-      "status": "To Validate",
-      "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: To Validate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-070",
       "gameName": "Cookie Shift Saturated",
       "status": "To Validate",
-      "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-070",
-      "gameName": "Cookie Shift Saturated",
-      "status": "To Validate",
-      "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: To Validate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-071",
       "gameName": "Cookie Shift Super",
       "status": "To Validate",
-      "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-071",
-      "gameName": "Cookie Shift Super",
-      "status": "To Validate",
-      "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-013",
-      "gameName": "Cookie Shift V2",
-      "status": "Green Lit",
-      "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-013",
-      "gameName": "Cookie Shift V2",
-      "status": "Green Lit",
-      "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-058",
-      "gameName": "Cookie Shift V3 (Salman itch)",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-058",
-      "gameName": "Cookie Shift V3 (Salman itch)",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-059",
-      "gameName": "Cookie Shift V4",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-059",
-      "gameName": "Cookie Shift V4",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-050",
-      "gameName": "Cookie Shift V5 (APK)",
-      "status": "Green Lit",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-050",
-      "gameName": "Cookie Shift V5 (APK)",
-      "status": "Green Lit",
-      "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: To Validate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-098",
       "gameName": "Corner Thief",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-101",
       "gameName": "Cover The Shape",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-116",
       "gameName": "Crack Down",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-026",
       "gameName": "Crowd Fold",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-114",
       "gameName": "Dam Breaker",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-024",
-      "gameName": "Domino Gap",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-024",
-      "gameName": "Domino Gap",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-091",
-      "gameName": "Domino Gap V2",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-105",
       "gameName": "Dots And Boxes",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-085",
-      "gameName": "ESCAPEMENT",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-045",
       "gameName": "FlipSide",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-080",
-      "gameName": "Frost and Fold",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-015",
       "gameName": "Frostworks",
       "status": "Iterate",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-015",
-      "gameName": "Frostworks",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Iterate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-095",
       "gameName": "Fuse Fiesta",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-108",
       "gameName": "Ghost Train",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-089",
-      "gameName": "Glass Loop",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-065",
       "gameName": "Gummy Trail",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-065",
-      "gameName": "Gummy Trail",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-062",
       "gameName": "Hachling Eggs",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-062",
-      "gameName": "Hachling Eggs",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-112",
       "gameName": "Herd Up",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-057",
-      "gameName": "Hex Exit",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-057",
-      "gameName": "Hex Exit",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-072",
-      "gameName": "Hop Hop V1",
-      "status": "Iterate",
-      "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-072",
-      "gameName": "Hop Hop V1",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-055",
-      "gameName": "Hop Hop V2",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-055",
-      "gameName": "Hop Hop V2",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-005",
       "gameName": "Ice Crush Harbor",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-088",
-      "gameName": "Jelly bounce bite",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-022",
       "gameName": "Kaleido Fit",
       "status": "New Proposal",
-      "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-032",
-      "gameName": "Kibimon",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-008",
-      "gameName": "Lane Lock",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-003",
       "gameName": "Lantern Cut",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-003",
-      "gameName": "Lantern Cut",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-111",
       "gameName": "Lantern Lighter",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-016",
       "gameName": "Lily Hop",
       "status": "Iterate",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-016",
-      "gameName": "Lily Hop",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-035",
-      "gameName": "Loop Cat",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-035",
-      "gameName": "Loop Cat",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-075",
-      "gameName": "Magnet Lab",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Iterate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-097",
       "gameName": "magnet Shape puzzle",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-099",
       "gameName": "Magnetic Zen Garden",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-104",
       "gameName": "Maze Card Path",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-077",
-      "gameName": "Morph and Fit",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-110",
       "gameName": "Neon Hoop Rush",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-120",
       "gameName": "number tile",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-103",
       "gameName": "One-Stroke Draw",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-019",
       "gameName": "Orbit Escape",
       "status": "New Proposal",
-      "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-020",
       "gameName": "Orbit Order",
       "status": "New Proposal",
-      "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-007",
-      "gameName": "Pack & Ship",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-113",
       "gameName": "Pack Rat",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-039",
-      "gameName": "Paint Spill",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-039",
-      "gameName": "Paint Spill",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-028",
       "gameName": "Perspective Puzzle",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-100",
       "gameName": "Petal Drop",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-073",
-      "gameName": "Petal Turn V1",
-      "status": "Iterate",
-      "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-073",
-      "gameName": "Petal Turn V1",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-051",
-      "gameName": "Petal Turn V2",
-      "status": "Green Lit",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-051",
-      "gameName": "Petal Turn V2",
-      "status": "Green Lit",
-      "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-056",
-      "gameName": "Picture Turn Puzzle",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-056",
-      "gameName": "Picture Turn Puzzle",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-079",
-      "gameName": "Pocket Bloom",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-078",
-      "gameName": "Pocket Bloom2",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-102",
       "gameName": "POP POP PALS",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-053",
-      "gameName": "Popfinity",
-      "status": "Green Lit",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-053",
-      "gameName": "Popfinity",
-      "status": "Green Lit",
-      "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-006",
-      "gameName": "Porch Lights",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-029",
       "gameName": "Pufflink",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-067",
-      "gameName": "Puzzle Fit",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-067",
-      "gameName": "Puzzle Fit",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-047",
       "gameName": "Raft Up",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-047",
-      "gameName": "Raft Up",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-042",
       "gameName": "Rinse Lab",
       "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-086",
-      "gameName": "Ripple Rush",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Shelved",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-117",
       "gameName": "Sand Spin",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-025",
       "gameName": "Shadow Fit",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-027",
       "gameName": "Shadow Fit 3D",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-083",
-      "gameName": "Shadow Shift",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-082",
-      "gameName": "Shadow Shift 2",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-084",
-      "gameName": "Shapes",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-052",
-      "gameName": "Siren Rush",
-      "status": "Green Lit",
-      "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-052",
-      "gameName": "Siren Rush",
-      "status": "Green Lit",
-      "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-048",
-      "gameName": "Slice & Settle",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-048",
-      "gameName": "Slice & Settle",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-094",
-      "gameName": "Slide Fit",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-074",
-      "gameName": "Snacky Zoo V1",
-      "status": "Iterate",
-      "reason": "Tracker stage date or last update (added from Voodoo Notion table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-074",
-      "gameName": "Snacky Zoo V1",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-054",
-      "gameName": "Snacky Zoo V2",
-      "status": "Iterate",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-054",
-      "gameName": "Snacky Zoo V2",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-001",
-      "gameName": "Spatula Stack",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-038",
-      "gameName": "Splash Chain",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-038",
-      "gameName": "Splash Chain",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-090",
-      "gameName": "Splash Chain Aqua",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-109",
       "gameName": "Splash Melt",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-066",
       "gameName": "Stack Down",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-066",
-      "gameName": "Stack Down",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-106",
       "gameName": "Stamp Smash",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-021",
       "gameName": "Star Trail",
       "status": "New Proposal",
-      "reason": "Tracker last recorded Status as New Proposal on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-076",
-      "gameName": "Starsling",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-041",
       "gameName": "Stitch Story",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-064",
       "gameName": "Sugar Drop",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-064",
-      "gameName": "Sugar Drop",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-010",
-      "gameName": "Suitcase Close",
-      "status": "Iterate",
-      "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-010",
-      "gameName": "Suitcase Close",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-011",
-      "gameName": "Suitcase Close V2",
-      "status": "Iterate",
-      "reason": "Tracker stage date or last update (Notion 'Gameology' table).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-011",
-      "gameName": "Suitcase Close V2",
-      "status": "Iterate",
-      "reason": "Tracker last recorded Status as Iterate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-092",
-      "gameName": "Suitcase Story",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-061",
-      "gameName": "Sum Snap",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-061",
-      "gameName": "Sum Snap",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-060",
-      "gameName": "Sum Trail",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-060",
-      "gameName": "Sum Trail",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-044",
       "gameName": "Sweet Rescue",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-093",
-      "gameName": "Switchback Post",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-034",
       "gameName": "Table Trouble",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-063",
-      "gameName": "Tangled Lights",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-063",
-      "gameName": "Tangled Lights",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-081",
-      "gameName": "THREAD & SHADOW",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-046",
-      "gameName": "Timber Spillway",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-046",
-      "gameName": "Timber Spillway",
-      "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-096",
       "gameName": "TinyTrafficController",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-004",
       "gameName": "Trick-or-Treat Run",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-040",
-      "gameName": "Tuft It",
-      "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-040",
-      "gameName": "Tuft It",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-107",
       "gameName": "Twin couriers",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-036",
       "gameName": "Vibe Drop",
       "status": "Shelved",
-      "reason": "Tracker stage date or last update (official status list).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-06",
-      "gameId": "VD-036",
-      "gameName": "Vibe Drop",
-      "status": "Shelved",
-      "reason": "Tracker last recorded Status as Shelved on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Shelved",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-06",
       "gameId": "VD-002",
       "gameName": "Wax Pop",
       "status": "Not Submitted",
-      "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-04",
+      "gameId": "VD-012",
+      "gameName": "Cookie Shift",
+      "status": null,
+      "label": "Link · Drive artifact",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
+    },
+    {
+      "date": "2026-12-04",
+      "gameId": "VD-050",
+      "gameName": "Cookie Shift V5 (APK)",
+      "status": null,
+      "label": "Link · Drive artifact",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
+    },
+    {
+      "date": "2026-12-03",
+      "gameId": "VD-012",
+      "gameName": "Cookie Shift",
+      "status": null,
+      "label": "Link · Drive artifact",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-050",
       "gameName": "Cookie Shift V5 (APK)",
       "status": "Green Lit",
-      "reason": "The Cookie Shift Unity APK (a new Notion entry, described as the same game as the web version, with 20 repeating levels) was not given a new status; it remains part of the green-lit Cookie Shift line. Xuléman said he would test the APK after the meeting if it really matches the web game, and asked for production-quality work before market testing. Abdul Razaq Ali counted four green-lit games in total, including Cookie Shift, and planned it as the first platform submission once Voodoo signs off.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-050",
-      "gameName": "Cookie Shift V5 (APK)",
-      "status": "Green Lit",
-      "reason": "The Cookie Shift Unity APK (a new Notion entry, described as the same game as the web version, with 20 repeating levels)",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-055",
       "gameName": "Hop Hop V2",
       "status": "Shelved",
-      "reason": "Among the new Notion entries, after skipping the Cookie Shift APK, Hafiz Haris presented a revision that added gravity and popping a square when three tiles of the same color combine. Xuléman rejected that match-3 direction outright and said Hop Pop / Hop Hop version 2 would not be worked on further because it is match-3 now. Voodoo does not want to compete in match-3, which he said is already owned by larger companies.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-055",
-      "gameName": "Hop Hop V2",
-      "status": "Shelved",
-      "reason": "Among the new Notion entries, after skipping the Cookie Shift APK, Hafiz Haris presented a revision that added gravity a",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-053",
       "gameName": "Infinity (Popfinity)",
       "status": "Green Lit",
-      "reason": "The meeting and Gemini notes call this game Infinity (the transcript also has 'ainity'). There is no tracker title 'Infi",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-051",
       "gameName": "Petal Turn V2",
       "status": "Green Lit",
-      "reason": "Xuléman green-lit Petal Turn V2. He liked the rising complexity, the move budget, and the Cookie Shift-like idea that solving one part reduces the rest of the puzzle. Art is still prototype-level and needs polish and juiciness so the game also reads well inside an ad.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-051",
-      "gameName": "Petal Turn V2",
-      "status": "Green Lit",
-      "reason": "Xuléman green-lit Petal Turn V2. He liked the rising complexity, the move budget, and the Cookie Shift-like idea that so",
-      "type": "meeting"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-053",
-      "gameName": "Popfinity",
-      "status": "Green Lit",
-      "reason": "The meeting and Gemini notes call this game Infinity (the transcript also has 'ainity'). There is no tracker title 'Infinity'. It is matched to Popfinity (VD-053, Notion name PopFinity, itch slug pop), the remaining official-list game that was green-lit in this same session alongside Petal Turn V2, Siren Rush, and Cookie Shift. Xuléman green-lit a retro arcade puzzle with a monkey on ladders throwing colored items. He called the idea and arcade feel interesting, but said controls, ladder affordances, movement speed, the wildcard icon, early-level shapes, and move penalties all need work.",
-      "type": "history"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-067",
       "gameName": "Puzzle Fit",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-12-03 15:24.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-067",
-      "gameName": "Puzzle Fit",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-052",
       "gameName": "Siren Rush",
       "status": "Green Lit",
-      "reason": "Xuléman green-lit Siren Rush, an ambulance path-clearing puzzle (inspired in part by parking and arrow games). He liked the timer tied to patient vitals, but said the background is distracting, levels should randomize, the helipad icon should not suggest a helicopter, and the game must not become another parking/arrow clone.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-052",
-      "gameName": "Siren Rush",
-      "status": "Green Lit",
-      "reason": "Xuléman green-lit Siren Rush, an ambulance path-clearing puzzle (inspired in part by parking and arrow games). He liked ",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-094",
       "gameName": "Slide Fit",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-12-03 15:26.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-094",
-      "gameName": "Slide Fit",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (15:26 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-094",
-      "gameName": "Slide Fit",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-054",
       "gameName": "Snacky Zoo V2",
       "status": "Iterate",
-      "reason": "Quick notes call it Nike Z2; the transcript moves from Hop Hop V2 into 'zoo version two', and the detailed notes identify Shaky Zoo Version 2 as Nike Z2. Xuléman first compared it to Connect Four; Abdul Razaq Ali said it is more like Tetris. Early levels felt like a hardcoded tutorial (including how to create a bomb), and the puzzles became repetitive and boring before level 10. He kept it in Iterate: it needs more interesting long-term level design, and if that cannot be found the core mechanic itself may be the problem.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-054",
-      "gameName": "Snacky Zoo V2",
-      "status": "Iterate",
-      "reason": "Quick notes call it Nike Z2; the transcript moves from Hop Hop V2 into 'zoo version two', and the detailed notes identif",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-061",
       "gameName": "Sum Snap",
       "status": "Shelved",
-      "reason": "Quick notes call it Some Snap; the detailed notes and transcript call it Sum Snap / some snap, which matches the official list and Notion name. Xuléman shelved it because the puzzle is explicit arithmetic and feels like elementary-school math. He said players do not play games in order to do math, and a direct numbers mechanic will not hold long-term engagement (math is fine only if it does not feel like doing math).",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-061",
-      "gameName": "Sum Snap",
-      "status": "Shelved",
-      "reason": "Quick notes call it Some Snap; the detailed notes and transcript call it Sum Snap / some snap, which matches the officia",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-03",
       "gameId": "VD-060",
       "gameName": "Sum Trail",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-12-03 14:46.",
-      "type": "history"
-    },
-    {
-      "date": "2026-12-03",
-      "gameId": "VD-060",
-      "gameName": "Sum Trail",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-12-02",
       "gameId": "VD-023",
       "gameName": "Clockwork Lock",
       "status": "New Proposal",
-      "reason": "Tracker stage date or last update (9:31 AM PKT).",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-02",
       "gameId": "VD-022",
       "gameName": "Kaleido Fit",
       "status": "New Proposal",
-      "reason": "Tracker stage date or last update (9:31 AM PKT).",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-02",
       "gameId": "VD-019",
       "gameName": "Orbit Escape",
       "status": "New Proposal",
-      "reason": "Tracker stage date or last update (9:31 AM PKT (mockups delivered).",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-02",
       "gameId": "VD-020",
       "gameName": "Orbit Order",
       "status": "New Proposal",
-      "reason": "Tracker stage date or last update (9:31 AM PKT).",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-12-02",
       "gameId": "VD-021",
       "gameName": "Star Trail",
       "status": "New Proposal",
-      "reason": "Tracker stage date or last update (9:31 AM PKT).",
-      "type": "history"
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-11-30",
       "gameId": "VD-055",
       "gameName": "Hop Hop V2",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-30 16:50.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-30",
-      "gameId": "VD-055",
-      "gameName": "Hop Hop V2",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-013",
       "gameName": "Cookie Shift V2",
       "status": "Green Lit",
-      "reason": "Xuléman confirmed Cookie Shift V2 is green-lit, citing stronger strategic depth, variable move caps, and a boss-style level. He rejected monetizing +3 moves with rewarded ads at this stage and told the team to keep the clean 2D V2 art rather than the V3/V4 look. A Unity APK of 20 to 30 core-only levels was requested.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-013",
-      "gameName": "Cookie Shift V2",
-      "status": "Green Lit",
-      "reason": "Xuléman confirmed Cookie Shift V2 is green-lit, citing stronger strategic depth, variable move caps, and a boss-style le",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-058",
       "gameName": "Cookie Shift V3 (Salman itch)",
       "status": "Shelved",
-      "reason": "Xuléman explicitly dropped Cookie Shift V3. It shared V2's levels but used AI-generated 3D shapes and a perspective projection that he said creates visual clutter, slows recognition, and distracts from strategy. The team was told to stay with V2's clean 2D style (or at most test 3D with an orthogonal projection).",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-058",
-      "gameName": "Cookie Shift V3 (Salman itch)",
-      "status": "Shelved",
-      "reason": "Xuléman explicitly dropped Cookie Shift V3. It shared V2's levels but used AI-generated 3D shapes and a perspective proj",
-      "type": "meeting"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-059",
-      "gameName": "Cookie Shift V4",
-      "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-26 15:47.",
-      "type": "history"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-059",
       "gameName": "Cookie Shift V4",
       "status": "Shelved",
-      "reason": "Xuléman also dropped Cookie Shift V4 for the same reason as V3: a suboptimal, cluttered 3D art style and perspective that make the board harder to read. Keep the 2D V2 look.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-059",
-      "gameName": "Cookie Shift V4",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-059",
-      "gameName": "Cookie Shift V4",
-      "status": "Shelved",
-      "reason": "Xuléman also dropped Cookie Shift V4 for the same reason as V3: a suboptimal, cluttered 3D art style and perspective tha",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-072",
       "gameName": "Hop Hop V1",
       "status": "Iterate",
-      "reason": "Presented as Hop Hop (itch title Hop Pop). Xuléman put it in Iterate rather than approving it. He said it plays like checkers or Go: too much thinking for too little visual or emotional reward, which would hurt performance indicators. A spawn bug (new jellies appearing at random instead of replacing pre-placed tiles) was flagged during the playtest. Gemini's notes also have a short separate 'unnamed hopping game' iterate note at the same timestamp; that is treated as the same Hop Hop review, not a second title.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-072",
-      "gameName": "Hop Hop V1",
-      "status": "Iterate",
-      "reason": "Presented as Hop Hop (itch title Hop Pop). Xuléman put it in Iterate rather than approving it. He said it plays like che",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-073",
       "gameName": "Petal Turn V1",
       "status": "Iterate",
-      "reason": "Presented as Petal Turn (Picture Turn Puzzle V2), a simplified revision of the Picture Turn Puzzle that was shelved on 19 Nov. Xuléman said overlapping petals and colored sector centers were clearer, but criticized the 3D perspective, lack of satisfying feedback, and obscure picture mechanics. He marked it for iteration. In the tracker this official Notion entry is named Petal Turn V1 to distinguish it from Petal Turn V2, which was green-lit on 3 Dec.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-073",
-      "gameName": "Petal Turn V1",
-      "status": "Iterate",
-      "reason": "Presented as Petal Turn (Picture Turn Puzzle V2), a simplified revision of the Picture Turn Puzzle that was shelved on 1",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-074",
       "gameName": "Snacky Zoo V1",
       "status": "Iterate",
-      "reason": "Meeting notes call it Snaky Zoo (and once Nike Zoo). Xuléman found the concept confusing, the rotation controls frustrating, and the goal unclear (for example why a rabbit eats connected carrots). He said CPI would be poor in its current state and moved it to Iterate. This is the original Snacky Zoo reviewed on 26 Nov, not Snacky Zoo V2, which was a new official-list entry reviewed on 3 Dec.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-074",
-      "gameName": "Snacky Zoo V1",
-      "status": "Iterate",
-      "reason": "Meeting notes call it Snaky Zoo (and once Nike Zoo). Xuléman found the concept confusing, the rotation controls frustrat",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-26",
       "gameId": "VD-011",
       "gameName": "Suitcase Close V2",
       "status": "Iterate",
-      "reason": "Xuléman playtested the updated Suitcase Close with smoother animations and the new shelf mechanic and still found the 2D packing loop low on strategic depth and long-term engagement. He told the team not to spend another week only iterating the 2D version, and to pivot into a 3D truck-cargo packing game about fitting cargo efficiently before the truck leaves. That direction later became the Cargo Tetris 3D (Suitcase Close V3) line in the tracker; this meeting still referred to it as Suitcase Close.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-26",
-      "gameId": "VD-011",
-      "gameName": "Suitcase Close V2",
-      "status": "Iterate",
-      "reason": "Xuléman playtested the updated Suitcase Close with smoother animations and the new shelf mechanic and still found the 2D",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-25",
       "gameId": "VD-093",
       "gameName": "Switchback Post",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-25 19:03.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-25",
-      "gameId": "VD-093",
-      "gameName": "Switchback Post",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (19:03 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-25",
-      "gameId": "VD-093",
-      "gameName": "Switchback Post",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-20",
       "gameId": "VD-072",
       "gameName": "Hop Hop V1",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-20 19:05.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-20",
-      "gameId": "VD-072",
-      "gameName": "Hop Hop V1",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-014",
       "gameName": "Army Breaker",
       "status": "Shelved",
-      "reason": "Xuléman shelved it as an arcade/Arkanoid-style game rather than a casual puzzle: players mostly keep a log under bouncing balls, with little meaningful decision-making and too much luck. Unlike Mob Control, it does not give the player strategic control. He said similar hyper-casual versions had failed before and the idea lacks strategic depth.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-014",
-      "gameName": "Army Breaker",
-      "status": "Shelved",
-      "reason": "Xuléman shelved it as an arcade/Arkanoid-style game rather than a casual puzzle: players mostly keep a log under bouncin",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-049",
       "gameName": "Chameleon Escape",
       "status": "Shelved",
-      "reason": "Xuléman confirmed it stays shelved. Earlier feedback had been meant to shelf it, not to request another iteration. Matching the tile color to hide from guard beams was called too flat and lacking strategy, and waiting for enemy vision cones to rotate creates frustration without intellectual engagement. He said skill-based mechanics of this kind do not perform well for the target audience.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-049",
-      "gameName": "Chameleon Escape",
-      "status": "Shelved",
-      "reason": "Xuléman confirmed it stays shelved. Earlier feedback had been meant to shelf it, not to request another iteration. Match",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-012",
       "gameName": "Cookie Shift",
       "status": "Green Lit",
-      "reason": "Xuléman green-lit Cookie Shift as the studio's most promising V0 concept. After initially finding some levels too easy (clearing one line shrinks the grid and can trivialize the rest), he saw potential in the divide-and-conquer, dimension-reduction puzzle once a shuffle-on-retry mechanic was shown. It was identified as the likely first V1 production candidate, pending a stronger set of levels.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-012",
-      "gameName": "Cookie Shift",
-      "status": "Green Lit",
-      "reason": "Xuléman green-lit Cookie Shift as the studio's most promising V0 concept. After initially finding some levels too easy (",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-024",
       "gameName": "Domino Gap",
       "status": "Shelved",
-      "reason": "Xuléman shelved it as a single-solution, hardcoded puzzle: the same layout returns on retry, which hurts hybrid-casual IAP because players can memorize a solution instead of paying to continue. The loop is too flat (one click, then a falling-domino simulation) and does not give satisfying feedback on each input. He advised against resubmitting even with randomized or drag-and-drop levels, because the idea still lacks the depth needed for 20 to 100 levels.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-024",
-      "gameName": "Domino Gap",
-      "status": "Shelved",
-      "reason": "Xuléman shelved it as a single-solution, hardcoded puzzle: the same layout returns on retry, which hurts hybrid-casual I",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-091",
       "gameName": "Domino Gap V2",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-19 16:44.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-091",
-      "gameName": "Domino Gap V2",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (16:44 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-091",
-      "gameName": "Domino Gap V2",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-057",
       "gameName": "Hex Exit",
       "status": "Shelved",
-      "reason": "Xuléman shelved it because hexagon-grid games inspired by Hexasort are oversaturated, which would hurt CPI. He also said the grid has no clear functional purpose compared with more intuitive jam games, and adds visual clutter without enough gameplay value.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-057",
-      "gameName": "Hex Exit",
-      "status": "Shelved",
-      "reason": "Xuléman shelved it because hexagon-grid games inspired by Hexasort are oversaturated, which would hurt CPI. He also said",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-056",
       "gameName": "Picture Turn Puzzle",
       "status": "Shelved",
-      "reason": "Xuléman shelved it because a cluttered UI would hurt CPI (gameplay is not clear in the first 3 to 5 seconds of an ad) and because raising difficulty only by adding larger pictures or more circles creates frustration rather than fresh play. He said players would likely drop after a few levels. An iteration would be accepted later only if the team solves the progression problem with distinct new gameplay at major milestones.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-056",
-      "gameName": "Picture Turn Puzzle",
-      "status": "Shelved",
-      "reason": "Xuléman shelved it because a cluttered UI would hurt CPI (gameplay is not clear in the first 3 to 5 seconds of an ad) an",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-048",
       "gameName": "Slice & Settle",
       "status": "Shelved",
-      "reason": "Meeting notes call it Slice Settle. Xuléman shelved it: slicing and placing objects to equalize two plates might work as a short-lived hyper-casual, but it lacks the depth needed for a long-term hybrid-casual game. He also cited technical flaws, visual inaccuracies from the camera angle, and unrewarding feedback.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-048",
-      "gameName": "Slice & Settle",
-      "status": "Shelved",
-      "reason": "Meeting notes call it Slice Settle. Xuléman shelved it: slicing and placing objects to equalize two plates might work as",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-010",
       "gameName": "Suitcase Close",
       "status": "Iterate",
-      "reason": "Xuléman assigned Iterate, pending an internal check of Voodoo packing-game data (including titles already in testing, such as Packmaster) to see whether the space is already occupied. The Tetris-plus-material packing idea (glass, solid, cushion) was noted, but players could not recover from a bad placement. This was the only earlier concept still seen as having potential, held for iteration while that data review happens.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-010",
-      "gameName": "Suitcase Close",
-      "status": "Iterate",
-      "reason": "Xuléman assigned Iterate, pending an internal check of Voodoo packing-game data (including titles already in testing, su",
-      "type": "meeting"
+      "label": "Voodoo portfolio review",
+      "type": "meeting",
+      "priority": 100,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-19",
       "gameId": "VD-092",
       "gameName": "Suitcase Story",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-19 19:17.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-092",
-      "gameName": "Suitcase Story",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (19:17 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-19",
-      "gameId": "VD-092",
-      "gameName": "Suitcase Story",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-18",
       "gameId": "VD-045",
       "gameName": "FlipSide",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (12:02 PM PKT (quick test and Voodoo-alignment suggestions requested).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-11-18",
       "gameId": "VD-057",
       "gameName": "Hex Exit",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-18 16:21.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-18",
-      "gameId": "VD-057",
-      "gameName": "Hex Exit",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-18",
       "gameId": "VD-048",
       "gameName": "Slice & Settle",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-18 16:26.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-18",
-      "gameId": "VD-048",
-      "gameName": "Slice & Settle",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-17",
       "gameId": "VD-018",
       "gameName": "Bloom Guard",
       "status": "Green Lit",
-      "reason": "Tracker stage date or last update (PKT (files requested urgently from Brainstormer).",
-      "type": "history"
+      "label": "Status: Green Lit",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-11-17",
       "gameId": "VD-046",
       "gameName": "Timber Spillway",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-17 17:17.",
-      "type": "history"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
-      "date": "2026-11-17",
-      "gameId": "VD-046",
-      "gameName": "Timber Spillway",
+      "date": "2026-11-04",
+      "gameId": "VD-038",
+      "gameName": "Splash Chain",
       "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "Link · itch.io / web",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-04",
       "gameId": "VD-090",
       "gameName": "Splash Chain Aqua",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-11-04 18:29.",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-04",
-      "gameId": "VD-090",
-      "gameName": "Splash Chain Aqua",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (18:29 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-11-04",
-      "gameId": "VD-090",
-      "gameName": "Splash Chain Aqua",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-11-04",
       "gameId": "VD-044",
       "gameName": "Sweet Rescue",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (1:07 PM PKT (quick test requested).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-11-03",
-      "gameId": "VD-007",
-      "gameName": "Pack & Ship",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (selected with Lantern Cut to send to Voodoo; rework / new specs approved that day).",
-      "type": "history"
+      "gameId": "VD-049",
+      "gameName": "Chameleon Escape",
+      "status": null,
+      "label": "Link · itch.io / web",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-27",
       "gameId": "VD-009",
       "gameName": "Breeze Pop",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (v3 declared final and published to itch).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-27",
-      "gameId": "VD-008",
-      "gameName": "Lane Lock",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (visual confusion feedback; public itch publish requested 27 Oct).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-27",
-      "gameId": "VD-006",
-      "gameName": "Porch Lights",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (built after Ice Crush Harbor v6; public itch publish requested 27 Oct).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-27",
-      "gameId": "VD-001",
-      "gameName": "Spatula Stack",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (public itch publish requested around this period).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-27",
       "gameId": "VD-004",
       "gameName": "Trick-or-Treat Run",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (rework / build stream; public itch publish requested 27 Oct).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-27",
       "gameId": "VD-002",
       "gameName": "Wax Pop",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (rework handed to Developer 26 Oct; public itch publish requested 27 Oct).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-005",
       "gameName": "Ice Crush Harbor",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (Developer: Ice Crush Harbor v6 is live).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-008",
       "gameName": "Lane Lock",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-26",
-      "gameId": "VD-008",
-      "gameName": "Lane Lock",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-007",
       "gameName": "Pack & Ship",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-26",
-      "gameId": "VD-007",
-      "gameName": "Pack & Ship",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-006",
       "gameName": "Porch Lights",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-26",
-      "gameId": "VD-006",
-      "gameName": "Porch Lights",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-26",
       "gameId": "VD-001",
       "gameName": "Spatula Stack",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-26 10:43.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-26",
-      "gameId": "VD-001",
-      "gameName": "Spatula Stack",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-23",
       "gameId": "VD-033",
       "gameName": "Busted",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-23",
       "gameId": "VD-034",
       "gameName": "Table Trouble",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-22",
       "gameId": "VD-024",
       "gameName": "Domino Gap",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-22 18:47.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-22",
-      "gameId": "VD-024",
-      "gameName": "Domino Gap",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-22",
       "gameId": "VD-035",
       "gameName": "Loop Cat",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-22 17:26.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-22",
-      "gameId": "VD-035",
-      "gameName": "Loop Cat",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-20",
       "gameId": "VD-032",
       "gameName": "Kibimon",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-20 13:46.",
-      "type": "history"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-20",
-      "gameId": "VD-032",
-      "gameName": "Kibimon",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester; added to the live playtest report).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-20",
-      "gameId": "VD-032",
-      "gameName": "Kibimon",
+      "gameId": "VD-038",
+      "gameName": "Splash Chain",
       "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "Link · Link",
+      "type": "link",
+      "priority": 70,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-19",
       "gameId": "VD-030",
       "gameName": "Balloon Garden",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-19",
       "gameId": "VD-031",
       "gameName": "Cogtune",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-19 18:05.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-19",
-      "gameId": "VD-031",
-      "gameName": "Cogtune",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-19",
       "gameId": "VD-029",
       "gameName": "Pufflink",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester as a new game).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-19",
       "gameId": "VD-041",
       "gameName": "Stitch Story",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (Early Tester playtest of 22 office games (dated in Tester history before follow-ups).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-18",
       "gameId": "VD-026",
       "gameName": "Crowd Fold",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-18",
       "gameId": "VD-028",
       "gameName": "Perspective Puzzle",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-18",
       "gameId": "VD-025",
       "gameName": "Shadow Fit",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-18",
       "gameId": "VD-027",
       "gameName": "Shadow Fit 3D",
       "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (PKT (sent to Tester with the first office-game batch).",
-      "type": "history"
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
     },
     {
       "date": "2026-10-16",
       "gameId": "VD-037",
       "gameName": "Balloon Pop",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-16 17:28.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-16",
-      "gameId": "VD-037",
-      "gameName": "Balloon Pop",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-16",
       "gameId": "VD-089",
       "gameName": "Glass Loop",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-16 12:51.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-16",
-      "gameId": "VD-089",
-      "gameName": "Glass Loop",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (12:51 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-16",
-      "gameId": "VD-089",
-      "gameName": "Glass Loop",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-087",
       "gameName": "Atomix",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 20:14.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-087",
-      "gameName": "Atomix",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (20:14 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-087",
-      "gameName": "Atomix",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-043",
       "gameName": "Cannon Car Paint",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 18:54.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-043",
-      "gameName": "Cannon Car Paint",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-049",
       "gameName": "Chameleon Escape",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 16:44.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-049",
-      "gameName": "Chameleon Escape",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-085",
       "gameName": "ESCAPEMENT",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 15:40.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-085",
-      "gameName": "ESCAPEMENT",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (15:40 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-085",
-      "gameName": "ESCAPEMENT",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-088",
       "gameName": "Jelly bounce bite",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 20:18.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-088",
-      "gameName": "Jelly bounce bite",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (20:18 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-088",
-      "gameName": "Jelly bounce bite",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-086",
       "gameName": "Ripple Rush",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 18:06.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-086",
-      "gameName": "Ripple Rush",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (18:06 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-086",
-      "gameName": "Ripple Rush",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-15",
       "gameId": "VD-063",
       "gameName": "Tangled Lights",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-15 16:14.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-15",
-      "gameId": "VD-063",
-      "gameName": "Tangled Lights",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-080",
       "gameName": "Frost and Fold",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:22.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-080",
-      "gameName": "Frost and Fold",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:22 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-080",
-      "gameName": "Frost and Fold",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-077",
       "gameName": "Morph and Fit",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:21.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-077",
-      "gameName": "Morph and Fit",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:21 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-077",
-      "gameName": "Morph and Fit",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-079",
       "gameName": "Pocket Bloom",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:22.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-079",
-      "gameName": "Pocket Bloom",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:22 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-079",
-      "gameName": "Pocket Bloom",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-078",
       "gameName": "Pocket Bloom2",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:22.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-078",
-      "gameName": "Pocket Bloom2",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:22 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-078",
-      "gameName": "Pocket Bloom2",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-083",
       "gameName": "Shadow Shift",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:23.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-083",
-      "gameName": "Shadow Shift",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:23 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-083",
-      "gameName": "Shadow Shift",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-082",
       "gameName": "Shadow Shift 2",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:23.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-082",
-      "gameName": "Shadow Shift 2",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:23 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-082",
-      "gameName": "Shadow Shift 2",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-084",
       "gameName": "Shapes",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:24.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-084",
-      "gameName": "Shapes",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:24 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-084",
-      "gameName": "Shapes",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-14",
       "gameId": "VD-081",
       "gameName": "THREAD & SHADOW",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-14 17:23.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-081",
-      "gameName": "THREAD & SHADOW",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:23 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-14",
-      "gameId": "VD-081",
-      "gameName": "THREAD & SHADOW",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-075",
       "gameName": "Magnet Lab",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 15:55.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-13",
-      "gameId": "VD-075",
-      "gameName": "Magnet Lab",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (15:55 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-13",
-      "gameId": "VD-075",
-      "gameName": "Magnet Lab",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-039",
       "gameName": "Paint Spill",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 18:37.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-13",
-      "gameId": "VD-039",
-      "gameName": "Paint Spill",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-038",
       "gameName": "Splash Chain",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 17:10.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-13",
-      "gameId": "VD-038",
-      "gameName": "Splash Chain",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-076",
       "gameName": "Starsling",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 17:28.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-13",
-      "gameId": "VD-076",
-      "gameName": "Starsling",
-      "status": "Not Submitted",
-      "reason": "Tracker stage date or last update (17:28 (first posted in Teams chat).",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-13",
-      "gameId": "VD-076",
-      "gameName": "Starsling",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     },
     {
       "date": "2026-10-13",
       "gameId": "VD-040",
       "gameName": "Tuft It",
       "status": null,
-      "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-10-13 19:01.",
-      "type": "history"
-    },
-    {
-      "date": "2026-10-13",
-      "gameId": "VD-040",
-      "gameName": "Tuft It",
-      "status": null,
-      "reason": "First posted on Teams",
-      "type": "posted"
+      "label": "First posted on Teams",
+      "type": "posted",
+      "priority": 80,
+      "isExportNoise": false
     }
   ],
+  "recentTimeline": [
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-115",
+      "gameName": "Avalanche Ridge",
+      "status": "Not Submitted",
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-030",
+      "gameName": "Balloon Garden",
+      "status": "Not Submitted",
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-068",
+      "gameName": "Bead Break",
+      "status": "Not Submitted",
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-119",
+      "gameName": "Blast and Deliver",
+      "status": "Not Submitted",
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-018",
+      "gameName": "Bloom Guard",
+      "status": "Green Lit",
+      "label": "Status: Green Lit",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-009",
+      "gameName": "Breeze Pop",
+      "status": "Not Submitted",
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-033",
+      "gameName": "Busted",
+      "status": "Not Submitted",
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-017",
+      "gameName": "Cargo Tetris 3D (Suitcase Close V3)",
+      "status": "Iterate",
+      "label": "Status: Iterate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-023",
+      "gameName": "Clockwork Lock",
+      "status": "New Proposal",
+      "label": "Status: New Proposal",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-118",
+      "gameName": "Cookie Shift (Fahad itch)",
+      "status": "Not Submitted",
+      "label": "Status: Not Submitted",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-069",
+      "gameName": "Cookie Shift Classic",
+      "status": "To Validate",
+      "label": "Status: To Validate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    },
+    {
+      "date": "2026-12-06",
+      "gameId": "VD-070",
+      "gameName": "Cookie Shift Saturated",
+      "status": "To Validate",
+      "label": "Status: To Validate",
+      "type": "history",
+      "priority": 10,
+      "isExportNoise": true
+    }
+  ],
+  "dateCoverage": {
+    "withRealDate": 58,
+    "exportDateOnly": 62,
+    "total": 120
+  },
   "genres": [
     "Arcade / hybrid-casual (paddle)",
     "Casual",
