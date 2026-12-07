@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:28:02.050Z",
+  "generatedAt": "2026-12-07T09:34:15.793Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -41,7 +41,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-27 PKT (public itch publish requested around this period)",
@@ -110,7 +109,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-27 PKT (rework handed to Developer 26 Oct; public itch publish requested 27 Oct)",
@@ -172,7 +170,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -234,7 +231,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-27 PKT (rework / build stream; public itch publish requested 27 Oct)",
@@ -296,7 +292,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-26 PKT (Developer: Ice Crush Harbor v6 is live)",
@@ -358,7 +353,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-27 PKT (built after Ice Crush Harbor v6; public itch publish requested 27 Oct)",
@@ -427,7 +421,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-03 PKT (selected with Lantern Cut to send to Voodoo; rework / new specs approved that day)",
@@ -496,7 +489,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-27 PKT (visual confusion feedback; public itch publish requested 27 Oct)",
@@ -565,7 +557,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-27 PKT (v3 declared final and published to itch)",
@@ -627,7 +618,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (Notion 'Gameology' table)",
@@ -696,7 +686,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (Notion 'Gameology' table)",
@@ -765,7 +754,6 @@
       "madeByRaw": "Both",
       "itchAccount": "mohammadsalman",
       "status": "Green Lit",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (Notion 'Gameology' table)",
@@ -914,7 +902,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Green Lit",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (Notion 'Gameology' table)",
@@ -983,7 +970,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67; razzaq94",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -1064,7 +1050,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -1126,7 +1111,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -1188,7 +1172,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -1250,7 +1233,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "",
       "status": "Green Lit",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-17 PKT (files requested urgently from Brainstormer)",
@@ -1297,7 +1279,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "",
       "status": "New Proposal",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-12-02 9:31 AM PKT (mockups delivered)",
@@ -1344,7 +1325,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "",
       "status": "New Proposal",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-12-02 9:31 AM PKT",
@@ -1391,7 +1371,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "",
       "status": "New Proposal",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-12-02 9:31 AM PKT",
@@ -1438,7 +1417,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "",
       "status": "New Proposal",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-12-02 9:31 AM PKT",
@@ -1485,7 +1463,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "",
       "status": "New Proposal",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-12-02 9:31 AM PKT",
@@ -1532,7 +1509,6 @@
       "madeByRaw": "Osama",
       "itchAccount": "osama-ts",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -1607,7 +1583,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-18 PKT (sent to Tester with the first office-game batch)",
@@ -1669,7 +1644,6 @@
       "madeByRaw": "Saad Aamir",
       "itchAccount": "saad-ts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-18 PKT (sent to Tester with the first office-game batch)",
@@ -1731,7 +1705,6 @@
       "madeByRaw": "Ahmed",
       "itchAccount": "ahmed-ts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-18 PKT (sent to Tester with the first office-game batch)",
@@ -1793,7 +1766,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-18 PKT (sent to Tester with the first office-game batch)",
@@ -1855,7 +1827,6 @@
       "madeByRaw": "Ahmad Mujahid Hussain",
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-19 PKT (sent to Tester as a new game)",
@@ -1917,7 +1888,6 @@
       "madeByRaw": "Hafiz Airash",
       "itchAccount": "hafiz-airash",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-19 PKT (sent to Tester as a new game)",
@@ -1979,7 +1949,6 @@
       "madeByRaw": "Sheryar Javed",
       "itchAccount": "003zeus",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -2048,7 +2017,6 @@
       "madeByRaw": "Sheryar Javed",
       "itchAccount": "003zeus",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-20 PKT (sent to Tester; added to the live playtest report)",
@@ -2117,7 +2085,6 @@
       "madeByRaw": "Abdus Sami",
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-23 PKT (sent to Tester as a new game)",
@@ -2179,7 +2146,6 @@
       "madeByRaw": "Abdus Sami",
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-23 PKT (sent to Tester as a new game)",
@@ -2241,7 +2207,6 @@
       "madeByRaw": "Fahad Shahbaz",
       "itchAccount": "fahadshahbaz",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -2310,7 +2275,6 @@
       "madeByRaw": "Ahmad Mujahid Hussain",
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -2372,7 +2336,6 @@
       "madeByRaw": "Hassaan Mustafa",
       "itchAccount": "mmustafatecshieldio",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -2441,7 +2404,6 @@
       "madeByRaw": "Nouman Amjad",
       "itchAccount": "noumantec; razzaq94",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -2534,7 +2496,6 @@
       "madeByRaw": "Raheel Javed",
       "itchAccount": "raheelts",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -2603,7 +2564,6 @@
       "madeByRaw": "Raheel Javed",
       "itchAccount": "raheelts",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -2672,7 +2632,6 @@
       "madeByRaw": "Raheel Javed",
       "itchAccount": "raheelts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Early Tester playtest of 22 office games (dated in Tester history before 19 Oct 2026 follow-ups)",
@@ -2734,7 +2693,6 @@
       "madeByRaw": "Ahmad Mujahid Hussain",
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Shelved",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Cited in Tester history when discussing why non-puzzle games fail Voodoo's bar (alongside Cannon Car Paint)",
@@ -2796,7 +2754,6 @@
       "madeByRaw": "Ahmad Mujahid Hussain",
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Shelved",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Cited in Tester history together with Rinse Lab as a Voodoo turn-down",
@@ -2865,7 +2822,6 @@
       "madeByRaw": "Ammar Ali",
       "itchAccount": "ammarts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-04 1:07 PM PKT (quick test requested)",
@@ -2927,7 +2883,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-18 12:02 PM PKT (quick test and Voodoo-alignment suggestions requested)",
@@ -2989,7 +2944,6 @@
       "madeByRaw": "Fahad Shahbaz",
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3058,7 +3012,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3120,7 +3073,6 @@
       "madeByRaw": "Sheryar Javed",
       "itchAccount": "003zeus",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3195,7 +3147,6 @@
       "madeByRaw": "Ahmed",
       "itchAccount": "ahmed-ts",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3293,7 +3244,6 @@
       "madeByRaw": "Zaigham",
       "itchAccount": "",
       "status": "Green Lit",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3397,7 +3347,6 @@
       "madeByRaw": "Hafiz Airash",
       "itchAccount": "hafiz-airash",
       "status": "Green Lit",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3466,7 +3415,6 @@
       "madeByRaw": "Fahad Shahbaz",
       "itchAccount": "fahadshahbaz",
       "status": "Green Lit",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "6 Dec 2026 PKT (Notion 'Gameology' table)",
@@ -3535,7 +3483,6 @@
       "madeByRaw": "Hafiz Airash",
       "itchAccount": "hafiz-airash",
       "status": "Green Lit",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3604,7 +3551,6 @@
       "madeByRaw": "Muhammad Salman",
       "itchAccount": "mohammadsalman",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3673,7 +3619,6 @@
       "madeByRaw": "Haris Warraich",
       "itchAccount": "techaris",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "6 Dec 2026 PKT (Notion 'Gameology' table)",
@@ -3748,7 +3693,6 @@
       "madeByRaw": "Hafiz Airash",
       "itchAccount": "hafiz-airash",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3817,7 +3761,6 @@
       "madeByRaw": "Ammar Ali",
       "itchAccount": "ammarts",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3892,7 +3835,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -3961,7 +3903,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4036,7 +3977,6 @@
       "madeByRaw": "Sheryar Javed",
       "itchAccount": "003zeus",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4105,7 +4045,6 @@
       "madeByRaw": "Mohsin Zulfiqar",
       "itchAccount": "mohsin-zulfiqar",
       "status": "Shelved",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4174,7 +4113,6 @@
       "madeByRaw": "Mohsin Zulfiqar",
       "itchAccount": "mohsin-zulfiqar",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4236,7 +4174,6 @@
       "madeByRaw": "Abdul Wahab",
       "itchAccount": "abdul-whab",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4305,7 +4242,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4367,7 +4303,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4429,7 +4364,6 @@
       "madeByRaw": "Hafiz Airash",
       "itchAccount": "hafiz-airash",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4491,7 +4425,6 @@
       "madeByRaw": "Mohsin Zulfiqar",
       "itchAccount": "mohsin-zulfiqar",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4560,7 +4493,6 @@
       "madeByRaw": "Sheryar Javed",
       "itchAccount": "003zeus",
       "status": "Not Submitted",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (official status list)",
@@ -4622,7 +4554,6 @@
       "madeByRaw": "Unknown",
       "itchAccount": "",
       "status": "To Validate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (added from Voodoo Notion table)",
@@ -4685,7 +4616,6 @@
       "madeByRaw": "Unknown",
       "itchAccount": "",
       "status": "To Validate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (added from Voodoo Notion table)",
@@ -4748,7 +4678,6 @@
       "madeByRaw": "Unknown",
       "itchAccount": "",
       "status": "To Validate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (added from Voodoo Notion table)",
@@ -4811,7 +4740,6 @@
       "madeByRaw": "Haris Warraich",
       "itchAccount": "techaris",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (added from Voodoo Notion table)",
@@ -4898,7 +4826,6 @@
       "madeByRaw": "Hafiz Airash",
       "itchAccount": "hafiz-airash",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (added from Voodoo Notion table)",
@@ -4967,7 +4894,6 @@
       "madeByRaw": "Muhammad Salman",
       "itchAccount": "mohammadsalman",
       "status": "Iterate",
-      "onOfficialList": true,
       "goodPotential": false,
       "statusUpdatedRaw": "6 Dec 2026 PKT",
       "stageDateRaw": "6 Dec 2026 PKT (added from Voodoo Notion table)",
@@ -5036,7 +4962,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-13 15:55 (first posted in Teams chat)",
@@ -5105,7 +5030,6 @@
       "madeByRaw": "Abdul Wahab",
       "itchAccount": "abdul-whab",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-13 17:28 (first posted in Teams chat)",
@@ -5174,7 +5098,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:21 (first posted in Teams chat)",
@@ -5243,7 +5166,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:22 (first posted in Teams chat)",
@@ -5312,7 +5234,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:22 (first posted in Teams chat)",
@@ -5381,7 +5302,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:22 (first posted in Teams chat)",
@@ -5450,7 +5370,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:23 (first posted in Teams chat)",
@@ -5519,7 +5438,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:23 (first posted in Teams chat)",
@@ -5588,7 +5506,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:23 (first posted in Teams chat)",
@@ -5657,7 +5574,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-14 17:24 (first posted in Teams chat)",
@@ -5726,7 +5642,6 @@
       "madeByRaw": "Sheryar Javed",
       "itchAccount": "003zeus",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-15 15:40 (first posted in Teams chat)",
@@ -5795,7 +5710,6 @@
       "madeByRaw": "Suleman Javaid",
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-15 18:06 (first posted in Teams chat)",
@@ -5864,7 +5778,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-15 20:14 (first posted in Teams chat)",
@@ -5933,7 +5846,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-15 20:18 (first posted in Teams chat)",
@@ -6002,7 +5914,6 @@
       "madeByRaw": "Abdus Sami",
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-10-16 12:51 (first posted in Teams chat)",
@@ -6071,7 +5982,6 @@
       "madeByRaw": "Nouman Amjad",
       "itchAccount": "noumantec",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-04 18:29 (first posted in Teams chat)",
@@ -6140,7 +6050,6 @@
       "madeByRaw": "Osama",
       "itchAccount": "osama-ts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-19 16:44 (first posted in Teams chat)",
@@ -6209,7 +6118,6 @@
       "madeByRaw": "Haris Warraich",
       "itchAccount": "techaris",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-19 19:17 (first posted in Teams chat)",
@@ -6278,7 +6186,6 @@
       "madeByRaw": "Fahad Shahbaz",
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-11-25 19:03 (first posted in Teams chat)",
@@ -6347,7 +6254,6 @@
       "madeByRaw": "Fahad Shahbaz",
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "2026-12-03 15:26 (first posted in Teams chat)",
@@ -6416,7 +6322,6 @@
       "madeByRaw": "Nouman Amjad",
       "itchAccount": "noumantec",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6478,7 +6383,6 @@
       "madeByRaw": "Ahtasham Abid",
       "itchAccount": "ahtasham",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6540,7 +6444,6 @@
       "madeByRaw": "Hafiz Airash",
       "itchAccount": "hafiz-airash",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6602,7 +6505,6 @@
       "madeByRaw": "Ahmad Mujahid Hussain",
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6664,7 +6566,6 @@
       "madeByRaw": "Abdullah",
       "itchAccount": "abdullah-ts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6726,7 +6627,6 @@
       "madeByRaw": "Ahtasham Abid",
       "itchAccount": "ahtasham",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6788,7 +6688,6 @@
       "madeByRaw": "Ahmed",
       "itchAccount": "ahmed-ts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6850,7 +6749,6 @@
       "madeByRaw": "Ahtasham Abid",
       "itchAccount": "ahtasham",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6912,7 +6810,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -6974,7 +6871,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7036,7 +6932,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7098,7 +6993,6 @@
       "madeByRaw": "Abdus Sami",
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7160,7 +7054,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7222,7 +7115,6 @@
       "madeByRaw": "Ahmad Mujahid Hussain",
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7284,7 +7176,6 @@
       "madeByRaw": "Nouman Amjad",
       "itchAccount": "noumantec",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7346,7 +7237,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7408,7 +7298,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7470,7 +7359,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7532,7 +7420,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7594,7 +7481,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7656,7 +7542,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7718,7 +7603,6 @@
       "madeByRaw": "Ahmad Mujahid Hussain",
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7780,7 +7664,6 @@
       "madeByRaw": "Haris Warraich",
       "itchAccount": "techaris",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7842,7 +7725,6 @@
       "madeByRaw": "Fahad Shahbaz",
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7904,7 +7786,6 @@
       "madeByRaw": "Sharjeel Hussain",
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -7966,7 +7847,6 @@
       "madeByRaw": "Ahmed",
       "itchAccount": "ahmed-ts",
       "status": "Not Submitted",
-      "onOfficialList": false,
       "goodPotential": false,
       "statusUpdatedRaw": "2026-12-06",
       "stageDateRaw": "Date not recorded (URL is only in the Teams export URL appendix)",
@@ -9919,7 +9799,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Drag to slide the log, bounce the ball into a marching stickman army; every kill bursts out a new ball; smash the castle.",
       "daysInStatus": 2,
@@ -9953,7 +9832,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 54,
@@ -9987,7 +9865,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10021,7 +9898,6 @@
       "madeBy": [
         "Hafiz Airash"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 50,
@@ -10055,7 +9931,6 @@
       "madeBy": [
         "Hassaan Mustafa"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Mostly a pool-table mechanic with just a cue ball; Voodoo said it was cluttered and had little decision-making.",
       "daysInStatus": 2,
@@ -10089,7 +9964,6 @@
       "madeBy": [
         "Sheryar Javed"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10123,7 +9997,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10157,7 +10030,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Voodoo phase-1 concept for which Brainstormer was asked to create files (no published build found).",
       "daysInStatus": 21,
@@ -10191,7 +10063,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Fan-and-bubble puzzle: steer falling bubbles into hoops with placed fans.",
       "daysInStatus": 42,
@@ -10225,7 +10096,6 @@
       "madeBy": [
         "Abdus Sami"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 46,
@@ -10259,7 +10129,6 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Turned down by Voodoo because it was not a puzzle.",
       "daysInStatus": null,
@@ -10293,7 +10162,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Pack the truck: drop crates, mind fragile boxes, keep it balanced.",
       "daysInStatus": 2,
@@ -10327,7 +10195,6 @@
       "madeBy": [
         "Ahmed"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10361,7 +10228,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
       "daysInStatus": 6,
@@ -10395,7 +10261,6 @@
       "madeBy": [
         "Sheryar Javed"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Gear / cog puzzle; Voodoo said it was too close to Cogs and played like single-solution guessing.",
       "daysInStatus": 2,
@@ -10453,7 +10318,6 @@
         "Mohammad Salman",
         "Suleman Javaid"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10487,7 +10351,6 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10521,7 +10384,6 @@
       "madeBy": [
         "Unknown"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10555,7 +10417,6 @@
       "madeBy": [
         "Unknown"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10589,7 +10450,6 @@
       "madeBy": [
         "Unknown"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10623,7 +10483,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Shelved Cookie Shift V3 prototype on Salman Javaid15's itch account (cookie-shifter3). This is not the green-lit APK.",
       "daysInStatus": 2,
@@ -10657,7 +10516,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Green-lit Cookie Shift Unity Android APK build (pasted list called it V3 APK; Notion calls it V5 APK); official link is a Google Drive folder.",
       "daysInStatus": 2,
@@ -10691,7 +10549,6 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10725,7 +10582,6 @@
       "madeBy": [
         "Ahmed"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10759,7 +10615,6 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10793,7 +10648,6 @@
       "madeBy": [
         "Saad Aamir"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 51,
@@ -10827,7 +10681,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10872,7 +10725,6 @@
       "madeBy": [
         "Osama"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 19,
@@ -10906,7 +10758,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -10940,7 +10791,6 @@
       "madeBy": [
         "Sheryar Javed"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 54,
@@ -10974,7 +10824,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 20,
@@ -11008,7 +10857,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -11042,7 +10890,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Freeze flowing water into stepping stones across 20 puzzle rooms.",
       "daysInStatus": 2,
@@ -11076,7 +10923,6 @@
       "madeBy": [
         "Nouman Amjad"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11110,7 +10956,6 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11144,7 +10989,6 @@
       "madeBy": [
         "Abdus Sami"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 53,
@@ -11178,7 +11022,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11212,7 +11055,6 @@
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11246,7 +11088,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Swipe the sheepdog and herd the flock into the barn.",
       "daysInStatus": 2,
@@ -11280,7 +11121,6 @@
       "madeBy": [
         "Ammar Ali"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11325,7 +11165,6 @@
       "madeBy": [
         "Haris Warraich"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11359,7 +11198,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle prototype, later rebuilt in a 2.5D Voodoo art style.",
       "daysInStatus": 43,
@@ -11393,7 +11231,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 54,
@@ -11427,7 +11264,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
       "daysInStatus": 6,
@@ -11461,7 +11297,6 @@
       "madeBy": [
         "Sheryar Javed"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 49,
@@ -11495,7 +11330,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle prototype set around parking / floors / an elevator, later flagged as visually confusing.",
       "daysInStatus": 42,
@@ -11529,7 +11363,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Pumpkin-carving puzzle prototype.",
       "daysInStatus": 2,
@@ -11563,7 +11396,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11597,7 +11429,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Catch flies and find your way home across 20 sinking lily-pad puzzles.",
       "daysInStatus": 2,
@@ -11631,7 +11462,6 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11665,7 +11495,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 56,
@@ -11699,7 +11528,6 @@
       "madeBy": [
         "Hafiz Airash"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle",
       "daysInStatus": 2,
@@ -11733,7 +11561,6 @@
       "madeBy": [
         "Abdullah"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11767,7 +11594,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11801,7 +11627,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -11835,7 +11660,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11869,7 +11693,6 @@
       "madeBy": [
         "Ahmed"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11903,7 +11726,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -11937,7 +11759,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "One of six Instagram-inspired concept mockups; called the visually strongest of the set.",
       "daysInStatus": 6,
@@ -11971,7 +11792,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
       "daysInStatus": 6,
@@ -12005,7 +11825,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Delivery-warehouse packing / shipping puzzle (current itch title).",
       "daysInStatus": 35,
@@ -12039,7 +11858,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Grab cheese, stay slim enough for the gaps, haul it home.",
       "daysInStatus": 2,
@@ -12073,7 +11891,6 @@
       "madeBy": [
         "Raheel Javed"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Colour-spill puzzle; Voodoo shelved it and encouraged a containment or expansion pivot with a different theme and deeper mechanics.",
       "daysInStatus": 2,
@@ -12107,7 +11924,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle",
       "daysInStatus": 51,
@@ -12141,7 +11957,6 @@
       "madeBy": [
         "Ahtasham Abid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12186,7 +12001,6 @@
       "madeBy": [
         "Hafiz Airash"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12220,7 +12034,6 @@
       "madeBy": [
         "Hafiz Airash"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual puzzle",
       "daysInStatus": 2,
@@ -12254,7 +12067,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -12288,7 +12100,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -12322,7 +12133,6 @@
       "madeBy": [
         "Ahtasham Abid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12356,7 +12166,6 @@
       "madeBy": [
         "Hafiz Airash"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12390,7 +12199,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle prototype started after an Ice Crush-like idea needed a distinct mechanic.",
       "daysInStatus": 42,
@@ -12424,7 +12232,6 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 50,
@@ -12458,7 +12265,6 @@
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12492,7 +12298,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12526,7 +12331,6 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Wash-bay game that failed to load in QA; Voodoo later turned it down as not a puzzle.",
       "daysInStatus": 2,
@@ -12560,7 +12364,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 54,
@@ -12594,7 +12397,6 @@
       "madeBy": [
         "Haris Warraich"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12628,7 +12430,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 51,
@@ -12662,7 +12463,6 @@
       "madeBy": [
         "Ahmed"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 51,
@@ -12696,7 +12496,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -12730,7 +12529,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -12764,7 +12562,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -12798,7 +12595,6 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12832,7 +12628,6 @@
       "madeBy": [
         "Sheryar Javed"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12866,7 +12661,6 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 5,
@@ -12911,7 +12705,6 @@
       "madeBy": [
         "Muhammad Salman"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -12945,7 +12738,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle prototype published on Zaigham's itch account (page slug is still food-truck-stack).",
       "daysInStatus": 42,
@@ -12979,7 +12771,6 @@
       "madeBy": [
         "Nouman Amjad"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Rejected by Voodoo as too complex for a 5-second video, with high CPI and poor playtime in past tests.",
       "daysInStatus": 2,
@@ -13013,7 +12804,6 @@
       "madeBy": [
         "Nouman Amjad"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 34,
@@ -13047,7 +12837,6 @@
       "madeBy": [
         "Nouman Amjad"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13081,7 +12870,6 @@
       "madeBy": [
         "Hafiz Airash"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13115,7 +12903,6 @@
       "madeBy": [
         "Abdus Sami"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13149,7 +12936,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Instagram-inspired concept mockup (generated image, not gameplay).",
       "daysInStatus": 6,
@@ -13183,7 +12969,6 @@
       "madeBy": [
         "Abdul Wahab"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 56,
@@ -13217,7 +13002,6 @@
       "madeBy": [
         "Raheel Javed"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Early QA front-runner among the first 22 office games tested (later official Voodoo decision not found).",
       "daysInStatus": 50,
@@ -13251,7 +13035,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13296,7 +13079,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Pack the suitcase and close the lid, now with a shelf to fix mistakes.",
       "daysInStatus": 2,
@@ -13330,7 +13112,6 @@
       "madeBy": [
         "Haris Warraich"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Pack smart. Pack everything. Zip it!",
       "daysInStatus": 19,
@@ -13364,7 +13145,6 @@
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13398,7 +13178,6 @@
       "madeBy": [
         "Sheryar Javed"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13432,7 +13211,6 @@
       "madeBy": [
         "Ammar Ali"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 34,
@@ -13466,7 +13244,6 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 13,
@@ -13500,7 +13277,6 @@
       "madeBy": [
         "Abdus Sami"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 46,
@@ -13534,7 +13310,6 @@
       "madeBy": [
         "Abdul Wahab"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13568,7 +13343,6 @@
       "madeBy": [
         "Suleman Javaid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 55,
@@ -13602,7 +13376,6 @@
       "madeBy": [
         "Fahad Shahbaz"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13636,7 +13409,6 @@
       "madeBy": [
         "Ahtasham Abid"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13670,7 +13442,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle prototype from the October / Halloween idea set.",
       "daysInStatus": 42,
@@ -13704,7 +13475,6 @@
       "madeBy": [
         "Raheel Javed"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Early QA lead pitch among the first 22 office games tested (later official Voodoo decision not found).",
       "daysInStatus": 2,
@@ -13738,7 +13508,6 @@
       "madeBy": [
         "Sharjeel Hussain"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual",
       "daysInStatus": 2,
@@ -13772,7 +13541,6 @@
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
-      "onOfficialList": true,
       "goodPotential": false,
       "pitch": "Physics colour-drop game where a blower moves balls; Voodoo said the physics were unpredictable and favoured luck over strategy.",
       "daysInStatus": 2,
@@ -13806,7 +13574,6 @@
       "madeBy": [
         "Zaigham"
       ],
-      "onOfficialList": false,
       "goodPotential": false,
       "pitch": "Casual puzzle prototype; one of the first Voodoo concepts expanded into a full HTML5 spec.",
       "daysInStatus": 42,
@@ -13931,7 +13698,7 @@
         "Killed": 0,
         "Not Submitted": 4
       },
-      "submitted": 1,
+      "submitted": 3,
       "greenLit": 0,
       "hitRate": 0
     },
@@ -14283,9 +14050,9 @@
         "Killed": 0,
         "Not Submitted": 0
       },
-      "submitted": 0,
+      "submitted": 1,
       "greenLit": 0,
-      "hitRate": null
+      "hitRate": 0
     },
     {
       "name": "Raheel Javed",
@@ -14581,9 +14348,9 @@
         "Killed": 0,
         "Not Submitted": 9
       },
-      "submitted": 7,
+      "submitted": 8,
       "greenLit": 3,
-      "hitRate": 42.9
+      "hitRate": 37.5
     }
   ],
   "timelineEvents": [

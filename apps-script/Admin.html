@@ -549,7 +549,7 @@
       const SECTION_MAP = {
         Basics: ['ID', 'Game name', 'One-line pitch', 'Description', 'Genre', 'Core mechanic'],
         People: ['Made by', 'Developer / itch account', 'Teams posted by'],
-        Status: ['Status', 'On official list?', 'Good potential', 'Status updated', 'Stage date or last update'],
+        Status: ['Status', 'Good potential', 'Status updated', 'Stage date or last update'],
         Links: ['itch.io / build link', 'Other links', 'Repo or folder'],
         Notes: ['Test result or KPI notes', 'Next step', 'Notes/source'],
       };
@@ -783,7 +783,8 @@
             h !== 'Previous version IDs' &&
             h !== 'Next version IDs' &&
             h !== 'Notion status' &&
-            h !== 'Status conflict',
+            h !== 'Status conflict' &&
+            h !== 'On official list?',
         );
         if (other.length) sections.push({ title: 'Other', cols: other });
         return sections;
@@ -794,7 +795,7 @@
         if (header === 'Status') return 'status';
         if (header === 'Made by') return 'people-multi';
         if (header === 'Teams posted by' || header === 'Posted by') return 'people';
-        if (header === 'On official list?') return 'yesno';
+        if (header === 'On official list?') return 'hidden';
         if (header === 'Good potential') return 'checkbox';
         if (header === 'Stage date or last update') return 'stage';
         if (header === 'Status updated' || header === 'Teams first posted' || header === 'Date') return 'datetime';
@@ -1063,7 +1064,7 @@
             wrap.innerHTML = '<span class="lbl">' + esc(h) + '</span>';
             const val = record[h] ?? '';
             const type = fieldType(h);
-            if (type === 'version-ids') return;
+            if (type === 'version-ids' || type === 'hidden') return;
             let control = '';
             if (type === 'readonly') {
               control = '<input name="' + esc(h) + '" value="' + esc(val) + '" readonly />';
@@ -1185,6 +1186,7 @@
         const payload = {};
         data.gameHeaders.forEach((h) => {
           const type = fieldType(h);
+          if (type === 'hidden') return;
           if (type === 'readonly') {
             payload[h] = form.querySelector('[name="' + h + '"]').value;
             return;
@@ -1288,7 +1290,7 @@
         }
         if (id === '__new__') {
           showGameRecord(
-            { ID: data.nextGameId, Status: data.statuses[0] || 'New Proposal', 'On official list?': 'No' },
+            { ID: data.nextGameId, Status: data.statuses[0] || 'New Proposal' },
             true,
           );
           return;

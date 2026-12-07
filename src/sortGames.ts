@@ -10,7 +10,6 @@ export type GameSortKey =
   | 'stageDate'
   | 'statusUpdated'
   | 'goodPotential'
-  | 'official'
   | 'family'
   | 'versionCount'
   | 'daysInStatus'
@@ -34,7 +33,6 @@ export const GAME_SORT_OPTIONS: { key: GameSortKey; label: string }[] = [
   { key: 'stageDate', label: 'Stage date' },
   { key: 'statusUpdated', label: 'Status updated' },
   { key: 'goodPotential', label: 'Good potential' },
-  { key: 'official', label: 'Official list' },
   { key: 'family', label: 'Family' },
   { key: 'versionCount', label: 'Versions in family' },
   { key: 'daysInStatus', label: 'Days in status' },
@@ -108,8 +106,6 @@ export function gameSortValue(
       return dateKey(g.statusUpdated);
     case 'goodPotential':
       return Boolean(g.goodPotential);
-    case 'official':
-      return Boolean(g.onOfficialList);
     case 'family':
       return g.familyKey;
     case 'versionCount':
@@ -153,7 +149,6 @@ export function familySortValue(
   if (key === 'family') return f.familyKey;
   if (key === 'status') return statusRank(f.status, statusOrder);
   if (key === 'madeBy') return f.madeBy.join(', ');
-  if (key === 'official') return Boolean(f.onOfficialList);
   if (key === 'goodPotential') return Boolean(f.goodPotential);
   if (key === 'daysInStatus') return f.daysInStatus ?? rep?.daysInStatus ?? -1;
   if (key === 'name') return f.familyKey;

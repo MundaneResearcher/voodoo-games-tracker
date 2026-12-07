@@ -335,7 +335,6 @@ function finalizeFamilies(families, gameById) {
     f.representativeId = rep.id;
     f.versionCount = f.gameIds.length;
     f.madeBy = [...new Set(versionGames.flatMap((g) => g.madeBy))];
-    f.onOfficialList = Boolean(rep.onOfficialList);
     f.goodPotential = versionGames.some((g) => g.goodPotential);
     f.pitch = rep.pitch || rep.genre || '';
     f.daysInStatus = rep.daysInStatus ?? null;
@@ -484,7 +483,6 @@ export function buildSite(input) {
       madeByRaw: r['Made by'],
       itchAccount: stripPrivateText(r['Developer / itch account']),
       status: normalizeStatus(r.Status),
-      onOfficialList: /^yes$/i.test(cellStr(r['On official list?'])),
       goodPotential: parseGoodPotential(r['Good potential']),
       statusUpdatedRaw: cellStr(r['Status updated']) || null,
       stageDateRaw: cellStr(r['Stage date or last update']) || null,
@@ -770,7 +768,7 @@ export function buildSite(input) {
         if (!people[person].gameIds.includes(id)) people[person].gameIds.push(id);
       });
       people[person].statusCounts[f.status] = (people[person].statusCounts[f.status] || 0) + 1;
-      if (submitted.has(f.status) && f.onOfficialList) people[person].submitted++;
+      if (submitted.has(f.status)) people[person].submitted++;
       if (f.status === 'Green Lit') people[person].greenLit++;
     }
   }

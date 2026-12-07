@@ -278,15 +278,8 @@ function familyCard(f: Family): string {
   </div>`;
 }
 
-function statusOfficialCounts(status: string): { official: number; unofficial: number } {
-  const fams = site.families.filter((f) => f.status === status);
-  const official = fams.filter((f) => f.onOfficialList).length;
-  return { official, unofficial: fams.length - official };
-}
-
 function renderDashboard(): string {
   const total = gameFamilyCount();
-  const official = site.families.filter((f) => f.onOfficialList).length;
   const green = site.statusCounts['Green Lit'] || 0;
   const goodPot = site.goodPotentialFamilyCount ?? site.families.filter((f) => f.goodPotential).length;
   const meetings = site.meetings.length;
@@ -300,7 +293,6 @@ function renderDashboard(): string {
     <p class="small muted">Headline = <strong>version families</strong> (one per game line, final version wins). Sheet has <strong>${site.gameRowCount ?? site.games.length} rows</strong> (${site.families.length} family records in JSON). Live vs snapshot can differ by a row or two until the API matches.</p>
     <div class="stat-grid">
       <div class="stat"><span class="stat-n" data-count="${total}">${total}</span><span class="stat-l">Version families</span></div>
-      <div class="stat"><span class="stat-n" data-count="${official}">${official}</span><span class="stat-l">On official list</span></div>
       <div class="stat"><span class="stat-n" data-count="${green}">${green}</span><span class="stat-l">Green Lit</span></div>
       <div class="stat"><span class="stat-n" data-count="${goodPot}">${goodPot}</span><span class="stat-l">Good potential</span></div>
       <div class="stat"><span class="stat-n" data-count="${meetings}">${meetings}</span><span class="stat-l">Review meetings</span></div>
@@ -314,14 +306,13 @@ function renderDashboard(): string {
         : ''
     }
     <h3>Quick views</h3>
-    <p class="official-split-legend">Each status shows <span class="mono">official</span> (on Voodoo list) vs <span class="mono">other</span> counts.</p>
     <div class="chip-row">
       ${site.statuses
         .filter((s) => (site.statusCounts[s] || 0) > 0)
-        .map((s) => {
-          const { official: o, unofficial: u } = statusOfficialCounts(s);
-          return `<button type="button" class="chip" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>${esc(s)} · ${o} official / ${u} other</button>`;
-        })
+        .map(
+          (s) =>
+            `<button type="button" class="chip" data-nav='${JSON.stringify({ view: 'pipeline', status: s })}'>${esc(s)} (${site.statusCounts[s]})</button>`,
+        )
         .join('')}
     </div>
     <h3>Recent timeline</h3>
@@ -842,9 +833,8 @@ function renderDrawer(): string {
       <p><strong>Made by</strong> ${g.madeBy.map(esc).join(', ')}</p>
       ${itchHtml ? `<p><strong>Developer / itch</strong> ${itchHtml}</p>` : ''}
       ${g.teamsPostedBy ? `<p><strong>Posted by</strong> ${esc(stripPrivateText(g.teamsPostedBy))}</p>` : ''}
-      <p class="small"><strong>On official list</strong> ${g.onOfficialList ? 'Yes' : 'No'}
-        ${g.teamsFirstPosted ? ` · <strong>First posted</strong> ${esc(g.teamsFirstPosted.slice(0, 16))}` : ''}
-        ${g.statusUpdated ? ` · <strong>Status updated</strong> ${esc(g.statusUpdated.slice(0, 16))}` : ''}
+      <p class="small">${g.teamsFirstPosted ? `<strong>First posted</strong> ${esc(g.teamsFirstPosted.slice(0, 16))}` : ''}
+        ${g.statusUpdated ? `${g.teamsFirstPosted ? ' · ' : ''}<strong>Status updated</strong> ${esc(g.statusUpdated.slice(0, 16))}` : ''}
         ${g.stageDate ? ` · <strong>Stage date</strong> ${esc(g.stageDate.slice(0, 16))}` : ''}</p>
       <p><strong>Family</strong> <button type="button" class="linkish" data-nav='${JSON.stringify({ view: 'families', family: g.familyKey })}'>${esc(g.familyKey)}</button> <span class="muted">(${versionCountByFamily[g.familyKey] ?? family?.versionCount ?? 1} version${(versionCountByFamily[g.familyKey] ?? 1) > 1 ? 's' : ''})</span></p>
       ${versionLinkList(g.previousVersionIds, 'Previous versions')}

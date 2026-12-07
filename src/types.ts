@@ -40,13 +40,11 @@ export interface Game {
   teamsPostedBy?: string;
   repoPath?: string | null;
   status: string;
-  onOfficialList: boolean;
   goodPotential?: boolean;
   statusUpdated: string | null;
   stageDate: string | null;
   stageReason?: string;
   mainDate?: string | null;
-  teamsPostedBy: string;
   teamsFirstPosted: string | null;
   testNotes: string;
   nextStep: string;
@@ -130,7 +128,6 @@ export interface Family {
   representativeId: string;
   versionCount: number;
   madeBy: string[];
-  onOfficialList: boolean;
   goodPotential?: boolean;
   pitch?: string;
   daysInStatus?: number | null;

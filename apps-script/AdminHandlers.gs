@@ -156,7 +156,7 @@ function saveGameRow_(payload) {
     var versionNextPayload = payload[COL_NEXT_IDS_];
     for (var c = 0; c < headers.length; c++) {
       var h = String(headers[c] || '').trim();
-      if (!h || payload[h] === undefined) continue;
+      if (!h || h === 'On official list?' || payload[h] === undefined) continue;
       if (h === COL_PREV_IDS_ || h === COL_NEXT_IDS_) continue;
       var newVal = payload[h];
       var oldVal = row[c];
