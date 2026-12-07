@@ -27,8 +27,8 @@ function buildSiteJson_() {
 
 /** Shared version DAG helpers (build + tests). IDs are VD-### (case-insensitive). */
 
-var const COL_PREV = 'Previous version IDs';
-var const COL_NEXT = 'Next version IDs';
+const COL_PREV = 'Previous version IDs';
+const COL_NEXT = 'Next version IDs';
 
 const ID_RE = /^VD-\d{3}$/i;
 
@@ -302,17 +302,6 @@ function applyPrevListChange(allRows, gameId, newPrevList) {
  * Transforms raw tracker CSV/JSON into public/data/site.json for the static site.
  * Strips private fields (emails, meet links, payment terms, etc.) at build time.
  */
-  COL_PREV,
-  COL_NEXT,
-  parseIdList,
-  hasExplicitVersionLinks,
-  explicitLinkComponents,
-  topologicalOrder,
-  computeVersionDepths,
-  buildVersionTree,
-  gameSortKey,
-} from './version-graph.mjs';
-
 const STATUSES = [
   'New Proposal',
   'To Validate',

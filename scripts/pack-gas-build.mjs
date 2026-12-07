@@ -5,18 +5,30 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+/** Remove ESM import lines (including multi-line named imports). */
+function stripModuleImports(source) {
+  return source.replace(/^import\s+(?:\{[\s\S]*?\}|\*\s+as\s+[\w$]+|[\w$]+)\s+from\s+['"][^'"]+['"];?\s*\n/gm, '');
+}
+
+/** Apps Script V8: strip export keyword only; keep const/let/arrows. */
+function stripExports(source) {
+  return source.replace(/^export\s+/gm, '');
+}
+
 let vg = fs.readFileSync(path.join(root, 'scripts/version-graph.mjs'), 'utf8');
 vg = vg.replace(/^\/\/.*\n/gm, '');
-vg = vg.replace(/^export\s+(const COL_\w+ =)/gm, 'var $1');
-vg = vg.replace(/^export\s+/gm, '');
+vg = stripExports(vg);
 
 let lib = fs.readFileSync(path.join(root, 'scripts/build-site-lib.mjs'), 'utf8');
 lib = lib.replace(/^\/\/#!.*\n/m, '');
 lib = lib.replace(/^\/\/#\/usr\/bin\/env node\n/m, '');
 lib = lib.replace(/export function buildSite\(input\)/g, 'function buildSiteCore_(input)');
-lib = lib.replace(/^export\s+/gm, '');
-lib = lib.replace(/^import\s+.*\n/gm, '');
-lib = vg + '\n' + lib;
+lib = stripExports(lib);
+lib = stripModuleImports(lib);
+
+const bundle = `${vg}\n${lib}`;
+
 const wrapper = `/**
  * Generated from scripts/build-site-lib.mjs — run: node scripts/pack-gas-build.mjs
  * Apps Script paste-ready (no import/export). sheetToObjects_ lives in SheetConfig.gs.
@@ -44,5 +56,5 @@ function buildSiteJson_() {
   });
 }
 `;
-fs.writeFileSync(path.join(root, 'apps-script/BuildSite.gs'), wrapper + '\n' + lib);
+fs.writeFileSync(path.join(root, 'apps-script/BuildSite.gs'), `${wrapper}\n${bundle}`);
 console.log('Updated apps-script/BuildSite.gs');
