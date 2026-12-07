@@ -1,52 +1,26 @@
 import { chromium } from 'playwright';
-import { createServer } from 'node:http';
 import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createDistServer } from './static-dist-server.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dist = path.join(__dirname, '..', 'dist');
-const basePath = '/voodoo-games-tracker';
 const port = 4174;
 
-function contentType(file) {
-  if (file.endsWith('.html')) return 'text/html';
-  if (file.endsWith('.js')) return 'text/javascript';
-  if (file.endsWith('.css')) return 'text/css';
-  if (file.endsWith('.json')) return 'application/json';
-  if (file.endsWith('.svg')) return 'image/svg+xml';
-  if (file.endsWith('.map')) return 'application/json';
-  return 'application/octet-stream';
-}
-
-const server = createServer((req, res) => {
-  let urlPath = req.url?.split('?')[0] ?? '/';
-  if (urlPath === '/') urlPath = `${basePath}/`;
-  if (!urlPath.startsWith(basePath)) {
-    res.writeHead(404);
-    res.end('Not found');
-    return;
-  }
-  let rel = urlPath.slice(basePath.length) || '/index.html';
-  if (rel.endsWith('/')) rel += 'index.html';
-  if (rel === '/config.json') {
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ readApiUrl: '', adminPanelUrl: '' }));
-    return;
-  }
-  const file = path.join(dist, rel);
-  if (!existsSync(file)) {
-    res.writeHead(404);
-    res.end('Not found');
-    return;
-  }
-  res.writeHead(200, { 'Content-Type': contentType(file) });
-  res.end(readFileSync(file));
-});
-
+const { server, origin } = createDistServer(dist, port);
 await new Promise((resolve) => server.listen(port, '127.0.0.1', resolve));
 
-const origin = `http://127.0.0.1:${port}${basePath}`;
+async function assertStaticAsset(pathname) {
+  const res = await fetch(`${origin}${pathname}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status} for ${pathname}`);
+}
+
+for (const asset of ['/config.json', '/data/site.json', '/favicon.svg']) {
+  await assertStaticAsset(asset);
+}
+console.log('OK static assets', ['/config.json', '/data/site.json', '/favicon.svg']);
+
 const views = [
   'dashboard',
   'games',
@@ -149,7 +123,7 @@ if (existsSync(sitePath)) {
     failed = true;
   }
   for (const f of site.families || []) {
-  if (typeof f.goodPotential !== 'boolean') {
+    if (typeof f.goodPotential !== 'boolean') {
       console.error('FAIL family missing goodPotential', f.familyKey);
       failed = true;
     }

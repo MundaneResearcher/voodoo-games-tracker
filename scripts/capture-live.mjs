@@ -1,7 +1,10 @@
 import { chromium, devices } from 'playwright';
 import path from 'node:path';
 
-const base = 'https://mundaneresearcher.github.io/voodoo-games-tracker/';
+const base =
+  process.env.SITE_PUBLIC_URL?.endsWith('/')
+    ? process.env.SITE_PUBLIC_URL
+    : `${(process.env.SITE_PUBLIC_URL || 'https://voodootracker.tecshield.io').replace(/\/?$/, '')}/`;
 const out = '/opt/cursor/artifacts';
 
 const shots = [

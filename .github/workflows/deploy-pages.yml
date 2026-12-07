@@ -25,7 +25,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check:gas
-      - run: npm run build
+      - name: Build static site (root base for custom domain)
+        env:
+          SITE_BASE: /
+        run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

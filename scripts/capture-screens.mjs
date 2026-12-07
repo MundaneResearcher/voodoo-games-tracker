@@ -1,7 +1,10 @@
 import { chromium, devices } from 'playwright';
 import path from 'node:path';
 
-const base = 'http://127.0.0.1:4173/voodoo-games-tracker/';
+import { siteBasePrefixFromEnv } from './site-base.mjs';
+
+const prefix = siteBasePrefixFromEnv();
+const base = `http://127.0.0.1:4173${prefix}/`;
 const out = '/opt/cursor/artifacts';
 
 const shots = [

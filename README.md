@@ -2,7 +2,9 @@
 
 Public static site for the Gameology team’s Voodoo mobile-game prototype tracker: status pipeline, review meetings, version families, and date-based views.
 
-**Live site:** [https://mundaneresearcher.github.io/voodoo-games-tracker/](https://mundaneresearcher.github.io/voodoo-games-tracker/)
+**Live site:** [https://voodootracker.tecshield.io/](https://voodootracker.tecshield.io/) (GitHub Pages custom domain; `public/CNAME`)
+
+Legacy project URL (`https://mundaneresearcher.github.io/voodoo-games-tracker/`) only works if you build with `SITE_BASE=/voodoo-games-tracker/` — production deploys use root `/` after the custom domain go-live.
 
 **Source Google Sheet:** [Voodoo Games Tracker spreadsheet](https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit)
 
@@ -54,13 +56,27 @@ npm install
 npm run dev
 ```
 
-Open the URL Vite prints (use `npm run preview` to test the GitHub Pages base path).
+Open the URL Vite prints. Default dev/build base is **`/`** (custom domain). To mimic the old GitHub project path locally:
 
-## GitHub Pages
+```bash
+SITE_BASE=/voodoo-games-tracker/ npm run build
+npm run preview
+```
 
-Deployment uses `.github/workflows/deploy-pages.yml` on every push to `main`.
+## GitHub Pages & custom domain
 
-If the site does not appear after the first successful workflow run, in the repo go to **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+Deployment uses `.github/workflows/deploy-pages.yml` on every push to `main` (`SITE_BASE=/` in CI).
+
+**Go-live (order matters):**
+
+1. Merge the custom-domain branch to `main` **only after** DNS and Pages are ready (see below) — merging earlier breaks the legacy `github.io/voodoo-games-tracker/` URL because assets move to `/`.
+2. At InMotion Hosting: **CNAME** `voodootracker` → `mundaneresearcher.github.io` (or the Pages apex target GitHub documents for your setup).
+3. In this repo: **Settings → Pages → Custom domain** → `voodootracker.tecshield.io` (Enforce HTTPS when available).
+4. Wait for DNS + GitHub’s certificate check to pass, then confirm **https://voodootracker.tecshield.io/** loads.
+
+`public/CNAME` is copied into `dist/` on build so Actions deploys document the intended hostname.
+
+If the site does not appear after the first successful workflow run, set **Build and deployment → Source** to **GitHub Actions**.
 
 ## Keyboard shortcuts
 
