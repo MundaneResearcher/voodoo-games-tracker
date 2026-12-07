@@ -1,0 +1,204 @@
+function getAdminBootstrap() {
+  assertAdmin_();
+  var ss = getSpreadsheet_();
+  return {
+    games: sheetToObjects_(ss.getSheetByName(TAB_GAMES)),
+    links: sheetToObjects_(ss.getSheetByName(TAB_LINKS)),
+    statuses: readListColumn_(TAB_LISTS, 1, 2, 11),
+    people: readListColumn_(TAB_LISTS, 7, 2, 24),
+    changeLog: getChangeLogRows_(50),
+  };
+}
+
+function readListColumn_(tab, col, startRow, endRow) {
+  var sh = getSpreadsheet_().getSheetByName(tab);
+  if (!sh) return [];
+  var vals = sh.getRange(startRow, col, endRow - startRow + 1, 1).getValues();
+  return vals.map(function (r) { return String(r[0] || '').trim(); }).filter(Boolean);
+}
+
+function findRowById_(sheet, id) {
+  var col = sheet.getRange('A:A').getValues();
+  for (var i = 1; i < col.length; i++) {
+    if (String(col[i][0]).trim() === id) return i + 1;
+  }
+  return -1;
+}
+
+function nextGameId_() {
+  var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
+  var vals = sh.getRange('A2:A').getValues();
+  var max = 0;
+  vals.forEach(function (r) {
+    var m = String(r[0]).match(/^VD-(\d+)$/i);
+    if (m) max = Math.max(max, parseInt(m[1], 10));
+  });
+  return 'VD-' + String(max + 1).padStart(3, '0');
+}
+
+function saveGameRow(payload) {
+  assertAdmin_();
+  var lock = LockService.getDocumentLock();
+  lock.waitLock(30000);
+  try {
+    var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
+    var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
+    var id = String(payload.ID || payload.id || '').trim();
+    if (!id) {
+      id = nextGameId_();
+      payload.ID = id;
+    }
+    var rowNum = findRowById_(sh, id);
+    var row = headers.map(function (h) {
+      return payload[h] !== undefined ? payload[h] : '';
+    });
+    if (rowNum > 0) {
+      var old = sh.getRange(rowNum, 1, 1, headers.length).getValues()[0];
+      sh.getRange(rowNum, 1, 1, headers.length).setValues([row]);
+      logChange_('edit', id, 'row', JSON.stringify(old), JSON.stringify(row));
+    } else {
+      sh.appendRow(row);
+      logChange_('create', id, 'row', '', JSON.stringify(row));
+    }
+    invalidatePublicCache_();
+    return { ok: true, id: id };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function deleteGameById(id) {
+  assertAdmin_();
+  var lock = LockService.getDocumentLock();
+  lock.waitLock(30000);
+  try {
+    var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
+    var rowNum = findRowById_(sh, id);
+    if (rowNum < 0) throw new Error('Game not found: ' + id);
+    var old = sh.getRange(rowNum, 1, 1, sh.getLastColumn()).getValues()[0];
+    sh.deleteRow(rowNum);
+    logChange_('delete', id, 'row', JSON.stringify(old), '');
+    invalidatePublicCache_();
+    return { ok: true };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function bulkSetStatus(ids, status) {
+  assertAdmin_();
+  ids.forEach(function (id) {
+    var sh = getSpreadsheet_().getSheetByName(TAB_GAMES);
+    var rowNum = findRowById_(sh, id);
+    if (rowNum < 0) return;
+    var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
+    var statusCol = headers.indexOf('Status') + 1;
+    if (statusCol < 1) return;
+    var old = sh.getRange(rowNum, statusCol).getValue();
+    sh.getRange(rowNum, statusCol).setValue(status);
+    logChange_('bulk_status', id, 'Status', String(old), String(status));
+  });
+  invalidatePublicCache_();
+  return { ok: true };
+}
+
+function saveLinkRow(payload) {
+  assertAdmin_();
+  var lock = LockService.getDocumentLock();
+  lock.waitLock(30000);
+  try {
+    var sh = getSpreadsheet_().getSheetByName(TAB_LINKS);
+    var headers = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0];
+    var url = String(payload.URL || '').trim();
+    var rowNum = -1;
+    if (url) {
+      var urls = sh.getRange('A:A').getValues();
+      for (var i = 1; i < urls.length; i++) {
+        if (String(urls[i][0]).trim() === url) {
+          rowNum = i + 1;
+          break;
+        }
+      }
+    }
+    var row = headers.map(function (h) {
+      return payload[h] !== undefined ? payload[h] : '';
+    });
+    if (rowNum > 0) {
+      sh.getRange(rowNum, 1, 1, headers.length).setValues([row]);
+      logChange_('edit_link', payload['Matched game ID'] || '', 'URL', url, JSON.stringify(row));
+    } else {
+      sh.appendRow(row);
+      logChange_('create_link', payload['Matched game ID'] || '', 'URL', '', url);
+    }
+    invalidatePublicCache_();
+    return { ok: true };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function deleteLinkByUrl(url) {
+  assertAdmin_();
+  var sh = getSpreadsheet_().getSheetByName(TAB_LINKS);
+  var urls = sh.getRange('A:A').getValues();
+  for (var i = 1; i < urls.length; i++) {
+    if (String(urls[i][0]).trim() === url) {
+      sh.deleteRow(i + 1);
+      logChange_('delete_link', '', 'URL', url, '');
+      invalidatePublicCache_();
+      return { ok: true };
+    }
+  }
+  throw new Error('Link not found');
+}
+
+function updateListValues(kind, values) {
+  assertAdmin_();
+  var sh = getSpreadsheet_().getSheetByName(TAB_LISTS);
+  var col = kind === 'people' ? 7 : 1;
+  var start = 2;
+  sh.getRange(start, col, 50, 1).clearContent();
+  var rows = values.map(function (v) { return [v]; });
+  if (rows.length) sh.getRange(start, col, start + rows.length - 1, 1).setValues(rows);
+  logChange_('update_list', kind, 'values', '', values.join('|'));
+  invalidatePublicCache_();
+  return { ok: true };
+}
+
+function getChangeLogRows_(limit) {
+  var sh = ensureChangeLogSheet_();
+  var last = sh.getLastRow();
+  if (last < 2) return [];
+  var start = Math.max(2, last - limit + 1);
+  var vals = sh.getRange(start, 1, last, 6).getValues();
+  return vals.map(function (r) {
+    return {
+      timestamp: r[0],
+      action: r[1],
+      id: r[2],
+      field: r[3],
+      oldValue: r[4],
+      newValue: r[5],
+    };
+  }).reverse();
+}
+
+function ensureChangeLogSheet_() {
+  var ss = getSpreadsheet_();
+  var sh = ss.getSheetByName(TAB_CHANGE_LOG);
+  if (!sh) {
+    sh = ss.insertSheet(TAB_CHANGE_LOG);
+    sh.appendRow(['Timestamp', 'Action', 'ID', 'Field', 'Old value', 'New value']);
+  }
+  return sh;
+}
+
+function logChange_(action, id, field, oldVal, newVal) {
+  var sh = ensureChangeLogSheet_();
+  sh.appendRow([new Date(), action, id, field, oldVal, newVal]);
+}
+
+function assertAdmin_() {
+  var email = Session.getActiveUser().getEmail();
+  if (!email) throw new Error('Sign in with your Google account to use admin.');
+}

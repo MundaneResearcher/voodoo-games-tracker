@@ -1,0 +1,33 @@
+name: Refresh data snapshot
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch from read API if configured
+        env:
+          READ_API_URL: ${{ secrets.READ_API_URL }}
+        run: node scripts/fetch-snapshot.mjs
+      - name: Commit snapshot if changed
+        run: |
+          if git diff --quiet public/data/site.json; then
+            echo "No snapshot changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/site.json
+          git commit -m "chore: refresh site.json snapshot from live Sheet API"
+          git push
