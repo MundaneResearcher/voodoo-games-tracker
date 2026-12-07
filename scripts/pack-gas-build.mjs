@@ -1,10 +1,12 @@
 #!/usr/bin/env node
-/** Regenerate apps-script/BuildSite.gs from scripts/build-site-lib.mjs */
+/** Regenerate apps-script/BuildSite.gs from scripts/build-site-lib.mjs (+ imported helpers). */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const scriptsDir = path.join(root, 'scripts');
+const BUILD_ENTRY = 'build-site-lib.mjs';
 
 /** Remove ESM import lines (including multi-line named imports). */
 function stripModuleImports(source) {
@@ -16,22 +18,54 @@ function stripExports(source) {
   return source.replace(/^export\s+/gm, '');
 }
 
-let vg = fs.readFileSync(path.join(root, 'scripts/version-graph.mjs'), 'utf8');
-vg = vg.replace(/^\/\/.*\n/gm, '');
-vg = stripExports(vg);
+function parseLocalImports(source) {
+  const deps = [];
+  const re = /from\s+['"]\.\/([^'"]+)['"]/g;
+  for (const m of source.matchAll(re)) {
+    let name = m[1];
+    if (!name.endsWith('.mjs')) name += '.mjs';
+    deps.push(name);
+  }
+  return deps;
+}
 
-let lib = fs.readFileSync(path.join(root, 'scripts/build-site-lib.mjs'), 'utf8');
-lib = lib.replace(/^\/\/#!.*\n/m, '');
-lib = lib.replace(/^\/\/#\/usr\/bin\/env node\n/m, '');
-lib = lib.replace(/export function buildSite\(input\)/g, 'function buildSiteCore_(input)');
-lib = stripExports(lib);
-lib = stripModuleImports(lib);
+/** Dependency-first order for build-site-lib.mjs and every ./ import it reaches. */
+function collectModuleClosure(entryFile) {
+  const seen = new Set();
+  const order = [];
+  function visit(file) {
+    if (seen.has(file)) return;
+    seen.add(file);
+    const full = path.join(scriptsDir, file);
+    if (!fs.existsSync(full)) {
+      throw new Error(`pack-gas-build: missing module ${file} (required by ${entryFile})`);
+    }
+    const src = fs.readFileSync(full, 'utf8');
+    for (const dep of parseLocalImports(src)) visit(dep);
+    order.push(file);
+  }
+  visit(entryFile);
+  return order;
+}
 
-const bundle = `${vg}\n${lib}`;
+function prepareModule(file) {
+  let src = fs.readFileSync(path.join(scriptsDir, file), 'utf8');
+  if (file === BUILD_ENTRY) {
+    src = src.replace(/^\/\/#!.*\n/m, '');
+    src = src.replace(/^\/\/#\/usr\/bin\/env node\n/m, '');
+    src = src.replace(/export function buildSite\(input\)/g, 'function buildSiteCore_(input)');
+  }
+  src = src.replace(/^\/\/.*\n/gm, '');
+  return stripExports(stripModuleImports(src));
+}
+
+const moduleOrder = collectModuleClosure(BUILD_ENTRY);
+const bundle = moduleOrder.map((f) => prepareModule(f)).join('\n');
 
 const wrapper = `/**
  * Generated from scripts/build-site-lib.mjs — run: node scripts/pack-gas-build.mjs
  * Apps Script paste-ready (no import/export). sheetToObjects_ lives in SheetConfig.gs.
+ * Bundled modules: ${moduleOrder.join(', ')}
  */
 function fetchJson_(url) {
   var res = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
@@ -58,3 +92,4 @@ function buildSiteJson_() {
 `;
 fs.writeFileSync(path.join(root, 'apps-script/BuildSite.gs'), `${wrapper}\n${bundle}`);
 console.log('Updated apps-script/BuildSite.gs');
+console.log('Bundled:', moduleOrder.join(' → '));

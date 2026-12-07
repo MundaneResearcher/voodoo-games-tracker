@@ -1,6 +1,7 @@
 /**
  * Generated from scripts/build-site-lib.mjs — run: node scripts/pack-gas-build.mjs
  * Apps Script paste-ready (no import/export). sheetToObjects_ lives in SheetConfig.gs.
+ * Bundled modules: version-graph.mjs, version-label-lib.mjs, build-site-lib.mjs
  */
 function fetchJson_(url) {
   var res = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
@@ -297,6 +298,38 @@ function applyPrevListChange(allRows, gameId, newPrevList) {
     };
   }
   return out;
+}
+/** Shared with src/versionLabel.ts — keep in sync. */
+function versionLabelFromGameName(name, familyKey) {
+  let rest = String(name || '').trim();
+  const fam = String(familyKey || '').trim();
+  if (fam && rest.toLowerCase().startsWith(fam.toLowerCase())) {
+    rest = rest.slice(fam.length).trim();
+  }
+  if (!rest) return null;
+
+  const paren = rest.match(/^\((.+)\)$/);
+  if (paren) {
+    const inner = paren[1].trim();
+    return inner || null;
+  }
+
+  const apkV = rest.match(/^(APK)\s+[Vv](\d+(?:\.\d+)?)$/i);
+  if (apkV) return `APK V${apkV[2]}`;
+
+  const vOnly = rest.match(/^[Vv](\d+(?:\.\d+)?)$/);
+  if (vOnly) return `V${vOnly[1]}`;
+
+  const prefixedV = rest.match(/^(.+?)\s+[Vv](\d+(?:\.\d+)?)$/);
+  if (prefixedV) {
+    const prefix = prefixedV[1].trim();
+    if (prefix.length <= 24) return `${prefix} V${prefixedV[2]}`;
+  }
+
+  if (rest.length > 0 && rest.length <= 36 && !/^\d+$/.test(rest)) {
+    return rest;
+  }
+  return null;
 }
 /**
  * Transforms raw tracker CSV/JSON into public/data/site.json for the static site.
