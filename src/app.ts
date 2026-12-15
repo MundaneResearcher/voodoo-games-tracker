@@ -1,4 +1,4 @@
-import type { AppState, Family, Game, HistoryEvent, SiteData, TimelineEvent, ViewId } from './types';
+import type { AppState, Family, Game, HistoryEvent, PersonStats, SiteData, TimelineEvent, ViewId } from './types';
 import { loadState, navigate, syncState } from './router';
 import { statusColor } from './statusColors';
 import {
@@ -595,27 +595,58 @@ function renderFamilies(): string {
   </section>`;
 }
 
+const RING_R = 42;
+const RING_C = 2 * Math.PI * RING_R;
+const RING_GAP = 3;
+
+/** Statuses with count > 0, in the site's status order (unknown statuses last). */
+function personStatuses(p: PersonStats): [string, number][] {
+  const order = [...site.statuses, ...Object.keys(p.statusCounts).filter((s) => !site.statuses.includes(s))];
+  return order.filter((s) => (p.statusCounts[s] || 0) > 0).map((s) => [s, p.statusCounts[s]] as [string, number]);
+}
+
+/** Ring split into status-colored segments, clockwise from the top, with small gaps. */
+function personRingSvg(p: PersonStats, parts: [string, number][]): string {
+  const total = parts.reduce((n, [, c]) => n + c, 0);
+  const label = parts.map(([s, c]) => `${c} ${s}`).join(', ');
+  let offset = 0;
+  const arcs = parts
+    .map(([s, c]) => {
+      const share = (c / total) * RING_C;
+      const gap = parts.length > 1 ? RING_GAP : 0;
+      const len = Math.max(share - gap, 0.5);
+      const arc = `<circle class="hit-seg" cx="50" cy="50" r="${RING_R}" fill="none" stroke="${statusColor(s, themeDark)}" stroke-width="8" stroke-dasharray="${len.toFixed(2)} ${(RING_C - len).toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}" transform="rotate(-90 50 50)"><title>${esc(s)}: ${c}</title></circle>`;
+      offset += share;
+      return arc;
+    })
+    .join('');
+  return `<svg class="hit-svg" viewBox="0 0 100 100" width="96" height="96" role="img" aria-label="${esc(`${p.name}: ${label || 'no families'}`)}">
+                <circle cx="50" cy="50" r="${RING_R}" fill="none" stroke="var(--border)" stroke-width="8"/>${arcs}
+              </svg>`;
+}
+
 function renderPeople(): string {
   const sel = state.person ? site.people.find((p) => p.name === state.person) : null;
+  // Alphabetical by name, A-Z, case-insensitive.
+  const people = [...site.people].sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
   return `<section class="panel">
     <h2>Teammates</h2>
     ${activeFiltersHtml('people')}
     <div class="people-grid">
-      ${site.people
+      ${people
         .map((p) => {
           const active = state.person === p.name;
-          const initials = p.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
-          const rate = p.hitRate ?? 0;
-          return `<div class="person-flip${active ? ' active' : ''}" data-hit-rate="${rate}" data-nav-person='${esc(p.name)}'>
+          const parts = personStatuses(p);
+          return `<div class="person-flip${active ? ' active' : ''}" data-nav-person='${esc(p.name)}'>
           <div class="person-flip-inner">
             <button type="button" class="person-face front" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>
-              <svg class="hit-svg" viewBox="0 0 100 100" width="88" height="88">
-                <circle cx="50" cy="50" r="42" fill="none" stroke="var(--border)" stroke-width="8"/>
-                <circle class="hit-ring" cx="50" cy="50" r="42" fill="none" stroke="var(--accent)" stroke-width="8" transform="rotate(-90 50 50)"/>
-              </svg>
-              <span class="avatar">${esc(initials)}</span>
+              <span class="hit-wrap">
+              ${personRingSvg(p, parts)}
+              <span class="hit-center" title="Total game families">${parts.reduce((n, [, c]) => n + c, 0)}</span>
+              </span>
               <strong>${esc(p.name)}</strong>
-              <span class="muted">Hit rate ${p.hitRate != null ? p.hitRate + '%' : '—'}</span>
+              <span class="muted small">${p.greenLit} of ${p.submitted} submitted</span>
+              <span class="person-legend">${parts.map(([s, c]) => `<span class="legend-item"><i style="background:${statusColor(s, themeDark)}"></i>${esc(s)} ${c}</span>`).join('')}</span>
             </button>
             <div class="person-face back">
               <strong>${esc(p.name)}</strong>

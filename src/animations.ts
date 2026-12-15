@@ -132,17 +132,6 @@ function animateFamilyPaths(): void {
 
 function setupPeopleFlips(): void {
   document.querySelectorAll<HTMLElement>('.person-flip').forEach((card) => {
-    const ring = card.querySelector<SVGCircleElement>('.hit-ring');
-    const rate = Number(card.dataset.hitRate || 0);
-    if (ring && rate > 0) {
-      const c = 2 * Math.PI * 42;
-      ring.style.strokeDasharray = String(c);
-      ring.animate([{ strokeDashoffset: c }, { strokeDashoffset: c * (1 - rate / 100) }], {
-        duration: 800,
-        fill: 'forwards',
-        easing: 'ease-out',
-      });
-    }
     card.addEventListener('click', () => card.classList.toggle('flipped'));
   });
 }
