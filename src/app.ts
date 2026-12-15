@@ -627,11 +627,8 @@ function personRingSvg(p: PersonStats, parts: [string, number][]): string {
 
 function renderPeople(): string {
   const sel = state.person ? site.people.find((p) => p.name === state.person) : null;
-  // Highest hit rate first; people without a rate go last. Ties: more submitted first.
-  const people = [...site.people].sort(
-    (a, b) =>
-      (b.hitRate ?? -1) - (a.hitRate ?? -1) || b.submitted - a.submitted || a.name.localeCompare(b.name),
-  );
+  // Alphabetical by name, A-Z, case-insensitive.
+  const people = [...site.people].sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
   return `<section class="panel">
     <h2>Teammates</h2>
     ${activeFiltersHtml('people')}
