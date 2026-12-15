@@ -645,7 +645,7 @@ function renderPeople(): string {
             <button type="button" class="person-face front" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>
               <span class="hit-wrap">
               ${personRingSvg(p, parts)}
-              <span class="hit-center">${p.hitRate != null ? p.hitRate + '%' : '—'}</span>
+              <span class="hit-center" title="Total game families">${parts.reduce((n, [, c]) => n + c, 0)}</span>
               </span>
               <strong>${esc(p.name)}</strong>
               <span class="muted small">${p.greenLit} of ${p.submitted} submitted</span>
