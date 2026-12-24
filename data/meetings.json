@@ -523,5 +523,194 @@
       "Prefer familiar, already-learned UI conventions (for example a rainbow/multicolor wild) instead of inventing new icons that need a tutorial; extra onboarding steps lose players.",
       "Keep strict versioning of builds rather than silently overwriting links, except where Xuléman explicitly said to update the untested Cookie Shift APK link."
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Gameology × GA/Voodoo - 2026/12/24",
+    "doc_url": "https://docs.google.com/document/d/1T1bvSDR_o-f4nrmoKymiiImgfo6lhcaI-84dd1IyvcA/edit?usp=sharing",
+    "summary": "Review of the updated Cookie Shift build, ad-video requirements, and several games in review. Shepherds was shelved as uninteresting. PopFinity's direction was approved ('you can go with it'). Petal Turn (called Paddle Turn / Battle Paddle in the notes) got feedback on its new 3D perspective camera and onboarding; a test-only camera toggle was agreed for side-by-side QA. Hop Hop (called Popularity in the notes) has frustrating touch controls and a monkey that moves so fast it looks like teleporting. Stick Rescue lacks strategic depth and touch-friendly controls. Warehouse Loading needs more mechanics and variety every 8 or 9 levels. Difficulty pacing was standardized: target an 80/20 win-to-loss ratio, first hard level at level 8 and every 8 levels after, new mechanic on the next level, and no star ratings.",
+    "decisions": [
+      {
+        "game": "Cookie Shift Final V1",
+        "game_id": "VD-127",
+        "new_status": "In Review",
+        "reason": "Updated build uploaded to the Voodoo platform adds the Tiny SDK, Facebook SDK and Game Analytics, plus code that keeps the screen awake. Mechanics unchanged; the previously requested single-cookie elimination on the last row is present. Xuléman said Cookie Shift is currently too hard for players and needs rebalancing. Four gameplay ad videos without CTAs or overlays are being made; Xuléman wants to review them on Slack before testing is requested, and gameplay should read clearly within seconds. 4:5 (1080x1350) was confirmed as the most widely supported ad aspect ratio.",
+        "required_changes": [
+          "Rebalance move counts to an 80/20 win-to-loss ratio.",
+          "Move hard levels from every 5th level to every 8th level and extend the top progress bar to 8 levels.",
+          "Send the 4 gameplay videos to Xuléman on Slack for review before requesting Voodoo platform testing.",
+          "Get approval before uploading any new build to the platform."
+        ],
+        "reason_themes": [
+          "difficulty",
+          "level design",
+          "ads / creatives",
+          "SDK / publishing"
+        ]
+      },
+      {
+        "game": "Petal Turn Final V1 (notes: Paddle Turn / Battle Paddle / Battleton)",
+        "game_id": "VD-130",
+        "new_status": "No status decision stated",
+        "reason": "Prioritized for the next test. Xuléman felt the new 3D perspective camera looks worse than the earlier orthogonal itch.io version and creates ambiguity; he had asked only for lighting and model tweaks. Onboarding was unclear about the goal of bringing four petals together; the stone (immovable) petals are not intuitive. Agreed to add a test-only camera toggle and compare in QA.",
+        "required_changes": [
+          "Add a camera-angle toggle (orthogonal vs perspective) in the settings/debug panel for testing.",
+          "Run internal QA with the test group on which camera players prefer.",
+          "Make immovable stone petals intuitive.",
+          "Onboarding overlay: tutorial hand on top of the overlay, darker circular overlay, softer cutout edges.",
+          "No 3-star/2-star/1-star ratings.",
+          "Build out 20 to 30 levels (Razzaq said 30 levels already exist)."
+        ],
+        "reason_themes": [
+          "camera / visuals",
+          "tutorial / onboarding",
+          "controls / UX"
+        ]
+      },
+      {
+        "game": "Popfinity Final V1",
+        "game_id": "VD-136",
+        "new_status": "In Review",
+        "reason": "Xuléman: 'affinity is fine. You can go with it.' He asked about level progression. Razzaq explained: solid unbreakable stone blocks at level 6, wrapper blocks needing two hits at level 11, decreasing timer blocks at level 16, interconnected portals at level 21.",
+        "required_changes": [
+          "Progression is every 5 levels, which conflicts with the new rule that hard levels come no earlier than level 8 and new mechanics follow; confirm whether PopFinity must be re-paced."
+        ],
+        "reason_themes": [
+          "level design",
+          "core mechanic"
+        ]
+      },
+      {
+        "game": "Hop Hop V5 (notes: Popularity / monkey game)",
+        "game_id": "VD-128",
+        "new_status": "No status decision stated ('overall the game is fine')",
+        "reason": "Touch controls are frustrating and unclear; input works with keyboard but not touch. The monkey moves so fast it appears to teleport. Avoid ambiguous elements such as ladders. Spring and bomb jellies are introduced at levels 5 and 6, with the hard level at level 5, which is too early.",
+        "required_changes": [
+          "Let players tap directly on blocks; fix touch controls.",
+          "Slow the monkey so its movement is visible (within a fraction of a second).",
+          "Remove ambiguous elements such as ladders.",
+          "Re-pace: hard level at 8 or later, new mechanic on level 9; no star ratings; extend top progress bar."
+        ],
+        "reason_themes": [
+          "controls / UX",
+          "clarity",
+          "difficulty",
+          "level design"
+        ]
+      },
+      {
+        "game": "Shepherds",
+        "game_id": "VD-132",
+        "new_status": "Shelved",
+        "reason": "Xuléman: 'The shepherd is uh it's not a good game like it it's not interesting. So that one is not really something that I'll go for.' Decision recorded: shelve Shepherds and not proceed with its development.",
+        "required_changes": [],
+        "reason_themes": [
+          "engagement"
+        ]
+      },
+      {
+        "game": "Snacky Zoo V4 (notes: Snaky Zoo / Nike Zoom)",
+        "game_id": "VD-129",
+        "new_status": "No status decision stated; review deferred",
+        "reason": "Many levels were rebalanced and the input was changed so a box drops when the finger is released from a lane. Xuléman will review Snacky Zoo again after its levels are rebalanced to the new 80/20 ratio and level-8 hard-level cadence.",
+        "required_changes": [
+          "Rebalance all levels to 80/20 and the level-8 hard-level cadence, then send for re-review."
+        ],
+        "reason_themes": [
+          "difficulty",
+          "level design",
+          "controls / UX"
+        ]
+      },
+      {
+        "game": "Stick Rescue V2",
+        "game_id": "VD-137",
+        "new_status": "In Review",
+        "reason": "Looks nice but plays like 'find the needle in a haystack' with no strategy; narrow touch targets need a mouse. Tabletop/nostalgic mechanics do not automatically make good mobile games. Xuléman would reconsider if it becomes a puzzle with strategy where players think a few moves ahead.",
+        "required_changes": [
+          "Add strategic puzzle mechanics and make touch areas forgiving."
+        ],
+        "reason_themes": [
+          "strategy depth",
+          "controls / UX",
+          "engagement"
+        ]
+      },
+      {
+        "game": "Warehouse Loading",
+        "game_id": "VD-131",
+        "new_status": "No status decision stated",
+        "reason": "3D box-sorting into trucks. Shuffling boxes without more depth gets repetitive and risks churn. Later levels add rolling ball luggage, but Xuléman wants more environmental mechanics introduced every 8th or 9th level.",
+        "required_changes": [
+          "Add strategic puzzle mechanics and gameplay variety, with new mechanics every 8th or 9th level."
+        ],
+        "reason_themes": [
+          "engagement",
+          "level design",
+          "strategy depth"
+        ]
+      }
+    ],
+    "action_items": [
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Send the 4 Cookie Shift gameplay videos to Xuléman on Slack for review once rendering finishes, before requesting testing on the Voodoo platform.",
+        "game": "Cookie Shift Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Add a camera-angle toggle to the settings or debug panel in Petal Turn so testers can switch between orthogonal and perspective views during QA.",
+        "game": "Petal Turn Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "QA with the internal test group on Petal Turn to see whether players prefer the orthogonal or perspective camera.",
+        "game": "Petal Turn Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Improve Petal Turn UI/onboarding: intuitive immovable stone petals, tutorial hand above a darker circular overlay with softer cutout edges, no star ratings.",
+        "game": "Petal Turn Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Rebalance Cookie Shift move counts for an 80/20 win-to-loss ratio, hard levels every 8th level instead of every 5th, top progress bar extended to 8 levels.",
+        "game": "Cookie Shift Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Update level pacing across all green-lit games, including Hop Hop and Snacky Zoo: hard levels at level 8 or later, new mechanics on level 9, no star ratings.",
+        "game": null
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Update the review statuses of the reviewed games on the tracking board after the meeting.",
+        "game": null
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Review Snacky Zoo after the team rebalances its levels to the 80/20 ratio and level-8 hard-level cadence.",
+        "game": "Snacky Zoo V4"
+      },
+      {
+        "owner": "Unassigned",
+        "task": "Fix Hop Hop touch controls and monkey animation: tap directly on blocks, remove ambiguous elements like ladders, slow the monkey so it is visible.",
+        "game": "Hop Hop V5"
+      },
+      {
+        "owner": "Unassigned",
+        "task": "Add strategic puzzle mechanics and variety to Stick Rescue and Warehouse Loading, with new mechanics every 8th or 9th level in Warehouse Loading.",
+        "game": "Stick Rescue V2; Warehouse Loading"
+      }
+    ],
+    "general_guidance": [
+      "Target an average 80% win / 20% loss ratio per level.",
+      "Hard levels no earlier than level 8, then every 8 levels (8, 16, 24); introduce the new mechanic on the level after the hard level. Not a hard rule: sometimes level 10 can be the hard level.",
+      "Remove the 3-star/2-star/1-star rating system.",
+      "Extend the top progress bar milestones from 5 to 8 levels.",
+      "Ad creatives: 4:5 (1080x1350) is the most universally supported aspect ratio; plain gameplay recordings with no CTA or overlays should be understandable within seconds.",
+      "Never upload a new build to the Voodoo platform before getting approval.",
+      "Use the team's own company analytics and Facebook accounts; Voodoo added as a collaborator."
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:54:43.706Z",
+  "generatedAt": "2026-12-24T13:16:52.293Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -9597,6 +9597,142 @@
           ]
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Gameology × GA/Voodoo - 2026/12/24",
+      "docUrl": "https://docs.google.com/document/d/1T1bvSDR_o-f4nrmoKymiiImgfo6lhcaI-84dd1IyvcA/edit?usp=sharing",
+      "summary": "Review of the updated Cookie Shift build, ad-video requirements, and several games in review. Shepherds was shelved as uninteresting. PopFinity's direction was approved ('you can go with it'). Petal Turn (called Paddle Turn / Battle Paddle in the notes) got feedback on its new 3D perspective camera and onboarding; a test-only camera toggle was agreed for side-by-side QA. Hop Hop (called Popularity in the notes) has frustrating touch controls and a monkey that moves so fast it looks like teleporting. Stick Rescue lacks strategic depth and touch-friendly controls. Warehouse Loading needs more mechanics and variety every 8 or 9 levels. Difficulty pacing was standardized: target an 80/20 win-to-loss ratio, first hard level at level 8 and every 8 levels after, new mechanic on the next level, and no star ratings.",
+      "decisions": [
+        {
+          "game": "Cookie Shift Final V1",
+          "gameId": "VD-127",
+          "oldStatus": null,
+          "newStatus": "In Review",
+          "reason": "Updated build uploaded to the Voodoo platform adds the Tiny SDK, Facebook SDK and Game Analytics, plus code that keeps the screen awake. Mechanics unchanged; the previously requested single-cookie elimination on the last row is present. Xuléman said Cookie Shift is currently too hard for players and needs rebalancing. Four gameplay ad videos without CTAs or overlays are being made; Xuléman wants to review them on Slack before testing is requested, and gameplay should read clearly within seconds. 4:5 (1080x1350) was confirmed as the most widely supported ad aspect ratio.",
+          "requiredChanges": [
+            "Rebalance move counts to an 80/20 win-to-loss ratio.",
+            "Move hard levels from every 5th level to every 8th level and extend the top progress bar to 8 levels.",
+            "Send the 4 gameplay videos to Xuléman on Slack for review before requesting Voodoo platform testing.",
+            "Get approval before uploading any new build to the platform."
+          ],
+          "reasonThemes": [
+            "difficulty",
+            "Level design",
+            "ads / creatives",
+            "SDK / publishing"
+          ]
+        },
+        {
+          "game": "Petal Turn Final V1 (notes: Paddle Turn / Battle Paddle / Battleton)",
+          "gameId": "VD-130",
+          "oldStatus": null,
+          "newStatus": "No status decision stated",
+          "reason": "Prioritized for the next test. Xuléman felt the new 3D perspective camera looks worse than the earlier orthogonal itch.io version and creates ambiguity; he had asked only for lighting and model tweaks. Onboarding was unclear about the goal of bringing four petals together; the stone (immovable) petals are not intuitive. Agreed to add a test-only camera toggle and compare in QA.",
+          "requiredChanges": [
+            "Add a camera-angle toggle (orthogonal vs perspective) in the settings/debug panel for testing.",
+            "Run internal QA with the test group on which camera players prefer.",
+            "Make immovable stone petals intuitive.",
+            "Onboarding overlay: tutorial hand on top of the overlay, darker circular overlay, softer cutout edges.",
+            "No 3-star/2-star/1-star ratings.",
+            "Build out 20 to 30 levels (Razzaq said 30 levels already exist)."
+          ],
+          "reasonThemes": [
+            "camera / visuals",
+            "tutorial / onboarding",
+            "Controls / UX"
+          ]
+        },
+        {
+          "game": "Popfinity Final V1",
+          "gameId": "VD-136",
+          "oldStatus": null,
+          "newStatus": "In Review",
+          "reason": "Xuléman: 'affinity is fine. You can go with it.' He asked about level progression. Razzaq explained: solid unbreakable stone blocks at level 6, wrapper blocks needing two hits at level 11, decreasing timer blocks at level 16, interconnected portals at level 21.",
+          "requiredChanges": [
+            "Progression is every 5 levels, which conflicts with the new rule that hard levels come no earlier than level 8 and new mechanics follow; confirm whether PopFinity must be re-paced."
+          ],
+          "reasonThemes": [
+            "Level design",
+            "Core mechanic concerns"
+          ]
+        },
+        {
+          "game": "Hop Hop V5 (notes: Popularity / monkey game)",
+          "gameId": "VD-128",
+          "oldStatus": null,
+          "newStatus": "No status decision stated ('overall the game is fine')",
+          "reason": "Touch controls are frustrating and unclear; input works with keyboard but not touch. The monkey moves so fast it appears to teleport. Avoid ambiguous elements such as ladders. Spring and bomb jellies are introduced at levels 5 and 6, with the hard level at level 5, which is too early.",
+          "requiredChanges": [
+            "Let players tap directly on blocks; fix touch controls.",
+            "Slow the monkey so its movement is visible (within a fraction of a second).",
+            "Remove ambiguous elements such as ladders.",
+            "Re-pace: hard level at 8 or later, new mechanic on level 9; no star ratings; extend top progress bar."
+          ],
+          "reasonThemes": [
+            "Controls / UX",
+            "clarity",
+            "difficulty",
+            "Level design"
+          ]
+        },
+        {
+          "game": "Shepherds",
+          "gameId": "VD-132",
+          "oldStatus": null,
+          "newStatus": "Shelved",
+          "reason": "Xuléman: 'The shepherd is uh it's not a good game like it it's not interesting. So that one is not really something that I'll go for.' Decision recorded: shelve Shepherds and not proceed with its development.",
+          "requiredChanges": [],
+          "reasonThemes": [
+            "Weak hook / engagement"
+          ]
+        },
+        {
+          "game": "Snacky Zoo V4 (notes: Snaky Zoo / Nike Zoom)",
+          "gameId": "VD-129",
+          "oldStatus": null,
+          "newStatus": "No status decision stated; review deferred",
+          "reason": "Many levels were rebalanced and the input was changed so a box drops when the finger is released from a lane. Xuléman will review Snacky Zoo again after its levels are rebalanced to the new 80/20 ratio and level-8 hard-level cadence.",
+          "requiredChanges": [
+            "Rebalance all levels to 80/20 and the level-8 hard-level cadence, then send for re-review."
+          ],
+          "reasonThemes": [
+            "difficulty",
+            "Level design",
+            "Controls / UX"
+          ]
+        },
+        {
+          "game": "Stick Rescue V2",
+          "gameId": "VD-137",
+          "oldStatus": null,
+          "newStatus": "In Review",
+          "reason": "Looks nice but plays like 'find the needle in a haystack' with no strategy; narrow touch targets need a mouse. Tabletop/nostalgic mechanics do not automatically make good mobile games. Xuléman would reconsider if it becomes a puzzle with strategy where players think a few moves ahead.",
+          "requiredChanges": [
+            "Add strategic puzzle mechanics and make touch areas forgiving."
+          ],
+          "reasonThemes": [
+            "Weak strategic depth",
+            "Controls / UX",
+            "Weak hook / engagement"
+          ]
+        },
+        {
+          "game": "Warehouse Loading",
+          "gameId": "VD-131",
+          "oldStatus": null,
+          "newStatus": "No status decision stated",
+          "reason": "3D box-sorting into trucks. Shuffling boxes without more depth gets repetitive and risks churn. Later levels add rolling ball luggage, but Xuléman wants more environmental mechanics introduced every 8th or 9th level.",
+          "requiredChanges": [
+            "Add strategic puzzle mechanics and gameplay variety, with new mechanics every 8th or 9th level."
+          ],
+          "reasonThemes": [
+            "Weak hook / engagement",
+            "Level design",
+            "Weak strategic depth"
+          ]
+        }
+      ]
     }
   ],
   "reasonThemes": [
@@ -9612,19 +9748,8 @@
       ]
     },
     {
-      "label": "Core mechanic concerns",
-      "count": 16,
-      "examples": [
-        "Chameleon Escape",
-        "Suitcase Close",
-        "Army Breaker",
-        "Hex Exit",
-        "Cookie Shift"
-      ]
-    },
-    {
       "label": "Weak hook / engagement",
-      "count": 14,
+      "count": 17,
       "examples": [
         "Domino Gap",
         "Picture Turn Puzzle",
@@ -9634,8 +9759,19 @@
       ]
     },
     {
+      "label": "Core mechanic concerns",
+      "count": 17,
+      "examples": [
+        "Chameleon Escape",
+        "Suitcase Close",
+        "Army Breaker",
+        "Hex Exit",
+        "Cookie Shift"
+      ]
+    },
+    {
       "label": "Level design",
-      "count": 8,
+      "count": 13,
       "examples": [
         "Domino Gap",
         "Suitcase Close",
@@ -9646,13 +9782,24 @@
     },
     {
       "label": "Weak strategic depth",
-      "count": 7,
+      "count": 9,
       "examples": [
         "Domino Gap",
         "Chameleon Escape",
         "Suitcase Close",
         "Army Breaker",
         "Cookie Shift"
+      ]
+    },
+    {
+      "label": "Controls / UX",
+      "count": 7,
+      "examples": [
+        "Snacky Zoo V1",
+        "Snacky Zoo V2",
+        "Infinity (Popfinity)",
+        "Petal Turn Final V1 (notes: Paddle Turn / Battle Paddle / Battleton)",
+        "Hop Hop V5 (notes: Popularity / monkey game)"
       ]
     },
     {
@@ -9694,21 +9841,30 @@
       ]
     },
     {
-      "label": "Controls / UX",
-      "count": 3,
-      "examples": [
-        "Snacky Zoo V1",
-        "Snacky Zoo V2",
-        "Infinity (Popfinity)"
-      ]
-    },
-    {
       "label": "juiciness",
       "count": 3,
       "examples": [
         "Petal Turn V1",
         "Cookie Shift V5 (APK)",
         "Petal Turn V2"
+      ]
+    },
+    {
+      "label": "tutorial / onboarding",
+      "count": 3,
+      "examples": [
+        "Snacky Zoo V2",
+        "Infinity (Popfinity)",
+        "Petal Turn Final V1 (notes: Paddle Turn / Battle Paddle / Battleton)"
+      ]
+    },
+    {
+      "label": "difficulty",
+      "count": 3,
+      "examples": [
+        "Cookie Shift Final V1",
+        "Hop Hop V5 (notes: Popularity / monkey game)",
+        "Snacky Zoo V4 (notes: Snaky Zoo / Nike Zoom)"
       ]
     },
     {
@@ -9724,14 +9880,6 @@
       "count": 2,
       "examples": [
         "Cookie Shift V5 (APK)",
-        "Infinity (Popfinity)"
-      ]
-    },
-    {
-      "label": "tutorial / onboarding",
-      "count": 2,
-      "examples": [
-        "Snacky Zoo V2",
         "Infinity (Popfinity)"
       ]
     },
@@ -9768,6 +9916,34 @@
       "count": 1,
       "examples": [
         "Sum Snap"
+      ]
+    },
+    {
+      "label": "ads / creatives",
+      "count": 1,
+      "examples": [
+        "Cookie Shift Final V1"
+      ]
+    },
+    {
+      "label": "SDK / publishing",
+      "count": 1,
+      "examples": [
+        "Cookie Shift Final V1"
+      ]
+    },
+    {
+      "label": "camera / visuals",
+      "count": 1,
+      "examples": [
+        "Petal Turn Final V1 (notes: Paddle Turn / Battle Paddle / Battleton)"
+      ]
+    },
+    {
+      "label": "clarity",
+      "count": 1,
+      "examples": [
+        "Hop Hop V5 (notes: Popularity / monkey game)"
       ]
     }
   ],
