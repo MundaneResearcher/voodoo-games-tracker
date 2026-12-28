@@ -525,6 +525,206 @@
     ]
   },
   {
+    "date": "2026-12-10",
+    "title": "Gameology × GA/Voodoo - 2026/12/10",
+    "doc_url": "https://docs.google.com/document/d/1d8PCzlIQmzgEAri35XF2ITQzhoGUdz8NewPnQgP_u3o/edit?usp=sharing",
+    "summary": "Major Cookie Shift Super UI/UX and core-rule polish review plus portfolio check across 7 other titles. Cookie Shift Super was chosen as the visual direction (Classic and Saturated variants rejected); rules must stay strictly consistent so unmatched remaining tiles trigger an explicit level fail. Petal Turn V3 (3D plastic-toy aesthetic with PBR shaders) and Snacky Zoo V3 (drag-to-drop input + dynamic clearance spawning) were greenlit. Bead Break, PopFinity V2 (3D ladder graphic review, transcribed as Graphinity V2), Puzzle Fit, Siren Rush V2, and Stack Down were shelved. Xuléman also announced splitting the Notion workspace into two databases (Ideation vs. Greenlit Versioning) and embedding all visual assets directly on Notion.",
+    "decisions": [
+      {
+        "game": "Cookie Shift Super",
+        "game_id": "VD-071",
+        "new_status": "Green Lit",
+        "reason": "Chosen as the visual direction over Classic and Saturated variants. Xuléman approved background color-tone shifts every 5 levels and seamless direct level-to-level transitions (no pausing score screen), but flagged critical UX and rule fixes: remove the mid-game restart button, rename 'boss level' to 'hard level' with a clearer icon, label moves explicitly ('6 moves left'/'remaining'), add a dark spotlight overlay for tutorials, replace analog audio sliders with discrete music notches and binary SFX/haptics toggles, remove the redundant Resume button, and enforce strict line-clearing rules so unmatched remaining tiles trigger an explicit Level Failed state.",
+        "required_changes": [
+          "Rename 'boss level' to 'hard level' and replace the boss icon with a clearer difficulty icon.",
+          "Remove the persistent mid-game Restart button from active gameplay (show Restart only on level-fail screen) and fix bottom UI padding.",
+          "Label moves explicitly ('X moves left' or 'X moves remaining') inside the active level space, separated from top metagame HUD.",
+          "Update tutorial hand asset, add a dark full-screen overlay with bright spotlight cutouts around interactable cookies, and smoothly animate (e.g., DoTween) tutorial pop-ups into their secondary info panel.",
+          "Use 'level' (not 'badge') on retry screens; add juicy animations, particles, SFX, and haptics flying '+3' into the move counter on move purchases.",
+          "Settings menu: 4-notch discrete toggle/slider for Music (off/low/moderate/high), binary On/Off toggles for SFX and Haptics, remove redundant Resume button and generic 'Bakery Options' label (keep only top-right X).",
+          "Enforce consistent core clearing rules: clear any completed row/column even on reduced grids, and immediately trigger 'Level Failed - No Matches Remain' when unmatchable tiles remain.",
+          "Fix locked-cookie tutorial text/mechanic mismatch; optionally add Jelly Cookie at level 21 to reach 20–30 unique levels.",
+          "Escalate combo celebration visuals (e.g., full-screen confetti) for 1-, 2-, and 3-row clears; prototype one-way row pull-away resistance animation.",
+          "Send clean updated APK for Xuléman's weekend review prior to SDK integration."
+        ],
+        "reason_themes": [
+          "UI clutter",
+          "visual clarity",
+          "controls / UX",
+          "core mechanic",
+          "level design",
+          "art polish"
+        ]
+      },
+      {
+        "game": "Cookie Shift (Classic v1)",
+        "game_id": "VD-069",
+        "new_status": "Shelved",
+        "reason": "Visual variant rejected during screenshot comparison ('the classic one is not it'); Cookie Shift Super was chosen as the sole art direction.",
+        "required_changes": [],
+        "reason_themes": [
+          "art polish",
+          "visual clarity"
+        ]
+      },
+      {
+        "game": "Cookie Shift (Saturated v1)",
+        "game_id": "VD-070",
+        "new_status": "Shelved",
+        "reason": "High-contrast/saturated visual variant rejected ('don't do saturated... more like an accessibility option rather than the game itself'); Cookie Shift Super was chosen instead.",
+        "required_changes": [],
+        "reason_themes": [
+          "art polish",
+          "visual clarity"
+        ]
+      },
+      {
+        "game": "Bead Break",
+        "game_id": "VD-068",
+        "new_status": "Shelved",
+        "reason": "Criticized as a frustrating and boring sorting game lacking satisfaction. Allowing beads to teleport through threads added unnecessary hurdles instead of strategic depth, making it weaker than standard liquid-sorting games.",
+        "required_changes": [],
+        "reason_themes": [
+          "strategy depth",
+          "engagement",
+          "frustration",
+          "core mechanic"
+        ]
+      },
+      {
+        "game": "Petal Turn V3",
+        "game_id": "VD-122",
+        "new_status": "Green Lit",
+        "reason": "Greenlit for development with a 3D visual revamp: high-quality plastic-toy petal pieces on rotating discs using realistic PBR shaders, point lights, and edge reflections on a matte plastic base (not Lego/Color Block aesthetics, which only fit rectangular grid blocks).",
+        "required_changes": [
+          "Build 3D petal models with realistic glossy PBR shaders, point lights, and edge reflections on a matte plastic base (shared geometry for batching).",
+          "Develop clear onboarding and intuitive interactions."
+        ],
+        "reason_themes": [
+          "art polish",
+          "visual clarity"
+        ]
+      },
+      {
+        "game": "PopFinity V2 (graphic review) (notes: Graphinity V2 / Affinity V2)",
+        "game_id": "VD-124",
+        "new_status": "Shelved",
+        "reason": "Xuléman rejected the 3D ladder graphic overhaul as a 'Frankenstein' design that hurt clarity and simplicity. Instructed the team to shelve the V2 graphic review, stick to the cleaner 2D foundation of the original game, and prove/polish 2D first before ever considering 3D.",
+        "required_changes": [
+          "Revert to and polish the clean 2D foundation of Popfinity instead of the 3D ladder art."
+        ],
+        "reason_themes": [
+          "art polish",
+          "visual clarity",
+          "UI clutter"
+        ]
+      },
+      {
+        "game": "Puzzle Fit",
+        "game_id": "VD-067",
+        "new_status": "Shelved",
+        "reason": "Fitting pieces into a six-sided central layout had a misleading tutorial hand and added no meaningful gameplay variation over existing market titles.",
+        "required_changes": [],
+        "reason_themes": [
+          "market saturated",
+          "core mechanic",
+          "visual clarity"
+        ]
+      },
+      {
+        "game": "Siren Rush V2",
+        "game_id": "VD-125",
+        "new_status": "Shelved",
+        "reason": "Greenlit on 3 Dec, then shelved because internal Voodoo market-test data on similar runner/rush mechanics showed poor performance, making further development unwarranted. (Also affects VD-052 Siren Rush.)",
+        "required_changes": [],
+        "reason_themes": [
+          "performance",
+          "core mechanic"
+        ]
+      },
+      {
+        "game": "Snacky Zoo V3 (notes: Snaky Zoo V3)",
+        "game_id": "VD-123",
+        "new_status": "Green Lit",
+        "reason": "Greenlit for further development and polishing. Dynamic backend board algorithm (selectively spawning needed clearance items when the board is empty so RNG feels fair) and wooden/iron block milestones were received positively, but input and tutorial needed fixes.",
+        "required_changes": [
+          "Update input controller so items drop immediately at the drag destination on release (or via downward swipe).",
+          "Fix the overly restrictive/misleading first 3 tutorial levels."
+        ],
+        "reason_themes": [
+          "controls / UX",
+          "level design"
+        ]
+      },
+      {
+        "game": "Stack Down",
+        "game_id": "VD-066",
+        "new_status": "Shelved",
+        "reason": "Monument Valley-inspired block-stacking game had severe camera-angle and visibility issues around the central wedge/column. Frustrating Jenga-like balancing contradicted its relaxing aesthetic.",
+        "required_changes": [],
+        "reason_themes": [
+          "visual clarity",
+          "frustration",
+          "core mechanic"
+        ]
+      }
+    ],
+    "action_items": [
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Embed all screenshots and visual assets directly on Notion pages rather than linking external Google Drive folders.",
+        "game": null
+      },
+      {
+        "owner": "Gameology team",
+        "task": "Evaluate whether placing ~7 people in the Seek/NIC partner workspace makes sense for the 45-person Lahore team.",
+        "game": null
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Apply all Cookie Shift Super UI/UX, tutorial overlay, settings, combo-juice, and strict line-clearing/auto-fail fixes, add Jelly Cookie at level 21 (20–30 unique levels), and send a clean APK for Xuléman's review prior to SDK integration.",
+        "game": "Cookie Shift Super"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Implement 3D plastic-toy PBR models, lighting, and onboarding for Petal Turn V3.",
+        "game": "Petal Turn V3"
+      },
+      {
+        "owner": "Abdul Razaq Ali",
+        "task": "Update Snacky Zoo V3 input controller (drop on release at drag destination) and loosen the first 3 tutorial levels.",
+        "game": "Snacky Zoo V3"
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Split the Notion workspace into two databases (Ideation vs. Greenlit Versioning/Graphic Reviews) and notify the team on Slack.",
+        "game": null
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Playtest the updated Cookie Shift Super APK over the weekend before SDK integration.",
+        "game": "Cookie Shift Super"
+      }
+    ],
+    "general_guidance": [
+      "Embed all screenshots and visual assets directly on Notion pages; internal Voodoo stakeholders judge studio quality from immediate Notion presentation and will not dig through Google Drive links.",
+      "Use two separate Notion databases: one for initial ideation and one for greenlit game versions and graphic reviews.",
+      "Always have a live Unity Editor screen-share ready in weekly review meetings to walk through gameplay without APK delays.",
+      "Periodic background theme / color-tone shifts every few levels help maintain retention.",
+      "Never use 'boss level' in casual puzzle games without boss fights; rename to 'hard level' with a clear difficulty icon.",
+      "Do not place a persistent Restart button on the active gameplay HUD (causes accidental taps); show Restart only on the explicit level-fail screen.",
+      "Use explicit move-counter labels ('X moves left'/'remaining') placed inside the active level area, semantically separated from top metagame HUD (level number, settings). Use 'level', not 'badge', on retry screens.",
+      "Tutorials must use a dark full-screen overlay with bright spotlight cutouts around interactable elements, and smoothly animate pop-ups into secondary info panels.",
+      "Settings menus in casual mobile games should not use continuous 0–100 audio sliders: use a discrete 4-notch toggle/slider for Music (off/low/moderate/high), binary On/Off toggles for SFX and Haptics, and a single top-right 'X' close button (no redundant Resume button).",
+      "Transition players directly into the next level without a pausing intermediate score screen to avoid exit points and increase session length.",
+      "Never change core mechanic rules mid-game to block player mistakes; enforce rules consistently and trigger an explicit Level Failed state when unmatchable tiles remain—clean 'aha moment' failures drive IAP and replay engagement.",
+      "Target 20 to 30 unique handcrafted levels (then shuffled repeats), with hard levels combining previously introduced mechanics.",
+      "Escalate visual/haptic celebrations (juice) for multi-line combos and extra-move purchases.",
+      "Prove a game's base clarity in 2D first before attempting 3D; only use 3D PBR/toy aesthetics when shapes and gameplay benefit from it (avoid 'Frankenstein' 3D conversions).",
+      "Review and approve a clean APK with Xuléman before integrating SDKs."
+    ]
+  },
+  {
     "date": "2026-12-24",
     "title": "Gameology × GA/Voodoo - 2026/12/24",
     "doc_url": "https://docs.google.com/document/d/1T1bvSDR_o-f4nrmoKymiiImgfo6lhcaI-84dd1IyvcA/edit?usp=sharing",
@@ -710,7 +910,12 @@
       "Extend the top progress bar milestones from 5 to 8 levels.",
       "Ad creatives: 4:5 (1080x1350) is the most universally supported aspect ratio; plain gameplay recordings with no CTA or overlays should be understandable within seconds.",
       "Never upload a new build to the Voodoo platform before getting approval.",
-      "Use the team's own company analytics and Facebook accounts; Voodoo added as a collaborator."
+      "Use the team's own company analytics and Facebook accounts; Voodoo added as a collaborator.",
+      "Do not include 'Voodoo' in the app's bundle ID / package name (e.g., use com.tecshield.cookieshift).",
+      "Keep the device screen awake while the game is open (prevent sleep timeout during active play).",
+      "Tabletop or nostalgic physical games do not automatically translate to mobile; they require forward-thinking puzzle strategy and forgiving mobile touch targets.",
+      "Tutorial overlays must render the hand pointer above a darker circular spotlight overlay with soft cutout edges.",
+      "Introduce fresh environmental/gameplay mechanics continuously (every 8 to 9 levels) so 3D sorting/packing loops do not become repetitive."
     ]
   }
 ]

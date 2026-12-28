@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:16:52.293Z",
+  "generatedAt": "2026-12-28T05:15:17.761Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -3464,6 +3464,12 @@
           "status": "Green Lit",
           "reason": "Xuléman green-lit Siren Rush, an ambulance path-clearing puzzle (inspired in part by parking and arrow games). He liked the timer tied to patient vitals, but said the background is distracting, levels should randomize, the helipad icon should not suggest a helicopter, and the game must not become another parking/arrow clone.",
           "source": "Gameology × GA/Voodoo meeting 2026-12-03"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "Shelved",
+          "reason": "Shelved alongside Siren Rush V2 after internal Voodoo market data showed poor performance for similar runner/rush mechanics.",
+          "source": "Gameology × GA/Voodoo meeting 2026-12-10"
         }
       ],
       "daysInStatus": 2,
@@ -4407,7 +4413,14 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "status": "Shelved",
+          "reason": "Camera/visibility issues around central wedge and frustrating Jenga-like balancing contradicted its relaxing aesthetic.",
+          "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+        }
+      ],
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
@@ -4474,6 +4487,12 @@
           "status": null,
           "reason": "First posted in the Voodoo Prototype Gang Teams chat at 2026-12-03 15:24.",
           "source": "Teams first posted"
+        },
+        {
+          "date": "2026-12-10",
+          "status": "Shelved",
+          "reason": "Six-sided central layout added no meaningful variation; misleading tutorial hand.",
+          "source": "Gameology × GA/Voodoo meeting 2026-12-10"
         }
       ],
       "daysInStatus": 2,
@@ -4536,7 +4555,14 @@
       "buildTypes": [
         "itch.io / web"
       ],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "status": "Shelved",
+          "reason": "Frustrating/boring sorting loop; teleporting beads through threads hurt strategic depth.",
+          "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+        }
+      ],
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
@@ -4598,7 +4624,14 @@
         "Drive artifact",
         "itch.io / web"
       ],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "status": "Shelved",
+          "reason": "Visual variant rejected in favor of Cookie Shift Super.",
+          "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+        }
+      ],
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
@@ -4660,7 +4693,14 @@
         "Drive artifact",
         "itch.io / web"
       ],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "status": "Shelved",
+          "reason": "Saturated/high-contrast variant rejected as looking like an accessibility mode rather than the main game.",
+          "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+        }
+      ],
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
@@ -4722,7 +4762,14 @@
         "Drive artifact",
         "itch.io / web"
       ],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-10",
+          "status": "Green Lit",
+          "reason": "Chosen as the sole visual direction over Classic and Saturated; major UI/UX, tutorial overlay, settings, and strict line-clearing/auto-fail fixes requested before SDK integration.",
+          "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+        }
+      ],
       "daysInStatus": 2,
       "statusSince": "2026-12-06",
       "hasRealDate": true,
@@ -9519,7 +9566,7 @@
             "Core mechanic concerns",
             "Weak hook / engagement",
             "Controls / UX",
-            "tutorial / onboarding"
+            "Tutorial / onboarding"
           ]
         },
         {
@@ -9578,7 +9625,7 @@
             "Controls / UX",
             "Needs polish",
             "Core mechanic concerns",
-            "tutorial / onboarding",
+            "Tutorial / onboarding",
             "haptics",
             "Weak hook / engagement"
           ]
@@ -9594,6 +9641,162 @@
             "Weak hook / engagement",
             "Core mechanic concerns",
             "math gameplay"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Gameology × GA/Voodoo - 2026/12/10",
+      "docUrl": "https://docs.google.com/document/d/1d8PCzlIQmzgEAri35XF2ITQzhoGUdz8NewPnQgP_u3o/edit?usp=sharing",
+      "summary": "Major Cookie Shift Super UI/UX and core-rule polish review plus portfolio check across 7 other titles. Cookie Shift Super was chosen as the visual direction (Classic and Saturated variants rejected); rules must stay strictly consistent so unmatched remaining tiles trigger an explicit level fail. Petal Turn V3 (3D plastic-toy aesthetic with PBR shaders) and Snacky Zoo V3 (drag-to-drop input + dynamic clearance spawning) were greenlit. Bead Break, PopFinity V2 (3D ladder graphic review, transcribed as Graphinity V2), Puzzle Fit, Siren Rush V2, and Stack Down were shelved. Xuléman also announced splitting the Notion workspace into two databases (Ideation vs. Greenlit Versioning) and embedding all visual assets directly on Notion.",
+      "decisions": [
+        {
+          "game": "Cookie Shift Super",
+          "gameId": "VD-071",
+          "oldStatus": "To Validate",
+          "newStatus": "Green Lit",
+          "reason": "Chosen as the visual direction over Classic and Saturated variants. Xuléman approved background color-tone shifts every 5 levels and seamless direct level-to-level transitions (no pausing score screen), but flagged critical UX and rule fixes: remove the mid-game restart button, rename 'boss level' to 'hard level' with a clearer icon, label moves explicitly ('6 moves left'/'remaining'), add a dark spotlight overlay for tutorials, replace analog audio sliders with discrete music notches and binary SFX/haptics toggles, remove the redundant Resume button, and enforce strict line-clearing rules so unmatched remaining tiles trigger an explicit Level Failed state.",
+          "requiredChanges": [
+            "Rename 'boss level' to 'hard level' and replace the boss icon with a clearer difficulty icon.",
+            "Remove the persistent mid-game Restart button from active gameplay (show Restart only on level-fail screen) and fix bottom UI padding.",
+            "Label moves explicitly ('X moves left' or 'X moves remaining') inside the active level space, separated from top metagame HUD.",
+            "Update tutorial hand asset, add a dark full-screen overlay with bright spotlight cutouts around interactable cookies, and smoothly animate (e.g., DoTween) tutorial pop-ups into their secondary info panel.",
+            "Use 'level' (not 'badge') on retry screens; add juicy animations, particles, SFX, and haptics flying '+3' into the move counter on move purchases.",
+            "Settings menu: 4-notch discrete toggle/slider for Music (off/low/moderate/high), binary On/Off toggles for SFX and Haptics, remove redundant Resume button and generic 'Bakery Options' label (keep only top-right X).",
+            "Enforce consistent core clearing rules: clear any completed row/column even on reduced grids, and immediately trigger 'Level Failed - No Matches Remain' when unmatchable tiles remain.",
+            "Fix locked-cookie tutorial text/mechanic mismatch; optionally add Jelly Cookie at level 21 to reach 20–30 unique levels.",
+            "Escalate combo celebration visuals (e.g., full-screen confetti) for 1-, 2-, and 3-row clears; prototype one-way row pull-away resistance animation.",
+            "Send clean updated APK for Xuléman's weekend review prior to SDK integration."
+          ],
+          "reasonThemes": [
+            "Needs polish",
+            "Needs polish",
+            "Controls / UX",
+            "Core mechanic concerns",
+            "Level design",
+            "Needs polish"
+          ]
+        },
+        {
+          "game": "Cookie Shift (Classic v1)",
+          "gameId": "VD-069",
+          "oldStatus": "To Validate",
+          "newStatus": "Shelved",
+          "reason": "Visual variant rejected during screenshot comparison ('the classic one is not it'); Cookie Shift Super was chosen as the sole art direction.",
+          "requiredChanges": [],
+          "reasonThemes": [
+            "Needs polish",
+            "Needs polish"
+          ]
+        },
+        {
+          "game": "Cookie Shift (Saturated v1)",
+          "gameId": "VD-070",
+          "oldStatus": "To Validate",
+          "newStatus": "Shelved",
+          "reason": "High-contrast/saturated visual variant rejected ('don't do saturated... more like an accessibility option rather than the game itself'); Cookie Shift Super was chosen instead.",
+          "requiredChanges": [],
+          "reasonThemes": [
+            "Needs polish",
+            "Needs polish"
+          ]
+        },
+        {
+          "game": "Bead Break",
+          "gameId": "VD-068",
+          "oldStatus": "Not Submitted",
+          "newStatus": "Shelved",
+          "reason": "Criticized as a frustrating and boring sorting game lacking satisfaction. Allowing beads to teleport through threads added unnecessary hurdles instead of strategic depth, making it weaker than standard liquid-sorting games.",
+          "requiredChanges": [],
+          "reasonThemes": [
+            "Weak strategic depth",
+            "Weak hook / engagement",
+            "Player frustration",
+            "Core mechanic concerns"
+          ]
+        },
+        {
+          "game": "Petal Turn V3",
+          "gameId": "VD-122",
+          "oldStatus": null,
+          "newStatus": "Green Lit",
+          "reason": "Greenlit for development with a 3D visual revamp: high-quality plastic-toy petal pieces on rotating discs using realistic PBR shaders, point lights, and edge reflections on a matte plastic base (not Lego/Color Block aesthetics, which only fit rectangular grid blocks).",
+          "requiredChanges": [
+            "Build 3D petal models with realistic glossy PBR shaders, point lights, and edge reflections on a matte plastic base (shared geometry for batching).",
+            "Develop clear onboarding and intuitive interactions."
+          ],
+          "reasonThemes": [
+            "Needs polish",
+            "Needs polish"
+          ]
+        },
+        {
+          "game": "PopFinity V2 (graphic review) (notes: Graphinity V2 / Affinity V2)",
+          "gameId": "VD-124",
+          "oldStatus": null,
+          "newStatus": "Shelved",
+          "reason": "Xuléman rejected the 3D ladder graphic overhaul as a 'Frankenstein' design that hurt clarity and simplicity. Instructed the team to shelve the V2 graphic review, stick to the cleaner 2D foundation of the original game, and prove/polish 2D first before ever considering 3D.",
+          "requiredChanges": [
+            "Revert to and polish the clean 2D foundation of Popfinity instead of the 3D ladder art."
+          ],
+          "reasonThemes": [
+            "Needs polish",
+            "Needs polish",
+            "Needs polish"
+          ]
+        },
+        {
+          "game": "Puzzle Fit",
+          "gameId": "VD-067",
+          "oldStatus": "Not Submitted",
+          "newStatus": "Shelved",
+          "reason": "Fitting pieces into a six-sided central layout had a misleading tutorial hand and added no meaningful gameplay variation over existing market titles.",
+          "requiredChanges": [],
+          "reasonThemes": [
+            "Too similar / saturated market",
+            "Core mechanic concerns",
+            "Needs polish"
+          ]
+        },
+        {
+          "game": "Siren Rush V2",
+          "gameId": "VD-125",
+          "oldStatus": null,
+          "newStatus": "Shelved",
+          "reason": "Greenlit on 3 Dec, then shelved because internal Voodoo market-test data on similar runner/rush mechanics showed poor performance, making further development unwarranted. (Also affects VD-052 Siren Rush.)",
+          "requiredChanges": [],
+          "reasonThemes": [
+            "Performance indicators",
+            "Core mechanic concerns"
+          ]
+        },
+        {
+          "game": "Snacky Zoo V3 (notes: Snaky Zoo V3)",
+          "gameId": "VD-123",
+          "oldStatus": null,
+          "newStatus": "Green Lit",
+          "reason": "Greenlit for further development and polishing. Dynamic backend board algorithm (selectively spawning needed clearance items when the board is empty so RNG feels fair) and wooden/iron block milestones were received positively, but input and tutorial needed fixes.",
+          "requiredChanges": [
+            "Update input controller so items drop immediately at the drag destination on release (or via downward swipe).",
+            "Fix the overly restrictive/misleading first 3 tutorial levels."
+          ],
+          "reasonThemes": [
+            "Controls / UX",
+            "Level design"
+          ]
+        },
+        {
+          "game": "Stack Down",
+          "gameId": "VD-066",
+          "oldStatus": "Not Submitted",
+          "newStatus": "Shelved",
+          "reason": "Monument Valley-inspired block-stacking game had severe camera-angle and visibility issues around the central wedge/column. Frustrating Jenga-like balancing contradicted its relaxing aesthetic.",
+          "requiredChanges": [],
+          "reasonThemes": [
+            "Needs polish",
+            "Player frustration",
+            "Core mechanic concerns"
           ]
         }
       ]
@@ -9617,9 +9820,9 @@
             "Get approval before uploading any new build to the platform."
           ],
           "reasonThemes": [
-            "difficulty",
+            "Difficulty / pacing",
             "Level design",
-            "ads / creatives",
+            "Ads / creatives",
             "SDK / publishing"
           ]
         },
@@ -9638,8 +9841,8 @@
             "Build out 20 to 30 levels (Razzaq said 30 levels already exist)."
           ],
           "reasonThemes": [
-            "camera / visuals",
-            "tutorial / onboarding",
+            "Camera / visuals",
+            "Tutorial / onboarding",
             "Controls / UX"
           ]
         },
@@ -9671,8 +9874,8 @@
           ],
           "reasonThemes": [
             "Controls / UX",
-            "clarity",
-            "difficulty",
+            "Needs polish",
+            "Difficulty / pacing",
             "Level design"
           ]
         },
@@ -9697,7 +9900,7 @@
             "Rebalance all levels to 80/20 and the level-8 hard-level cadence, then send for re-review."
           ],
           "reasonThemes": [
-            "difficulty",
+            "Difficulty / pacing",
             "Level design",
             "Controls / UX"
           ]
@@ -9738,7 +9941,7 @@
   "reasonThemes": [
     {
       "label": "Needs polish",
-      "count": 21,
+      "count": 36,
       "examples": [
         "Picture Turn Puzzle",
         "Picture Turn Puzzle",
@@ -9748,19 +9951,8 @@
       ]
     },
     {
-      "label": "Weak hook / engagement",
-      "count": 17,
-      "examples": [
-        "Domino Gap",
-        "Picture Turn Puzzle",
-        "Chameleon Escape",
-        "Army Breaker",
-        "Cookie Shift"
-      ]
-    },
-    {
       "label": "Core mechanic concerns",
-      "count": 17,
+      "count": 22,
       "examples": [
         "Chameleon Escape",
         "Suitcase Close",
@@ -9770,8 +9962,19 @@
       ]
     },
     {
+      "label": "Weak hook / engagement",
+      "count": 18,
+      "examples": [
+        "Domino Gap",
+        "Picture Turn Puzzle",
+        "Chameleon Escape",
+        "Army Breaker",
+        "Cookie Shift"
+      ]
+    },
+    {
       "label": "Level design",
-      "count": 13,
+      "count": 15,
       "examples": [
         "Domino Gap",
         "Suitcase Close",
@@ -9782,7 +9985,7 @@
     },
     {
       "label": "Weak strategic depth",
-      "count": 9,
+      "count": 10,
       "examples": [
         "Domino Gap",
         "Chameleon Escape",
@@ -9793,24 +9996,34 @@
     },
     {
       "label": "Controls / UX",
-      "count": 7,
+      "count": 9,
       "examples": [
         "Snacky Zoo V1",
         "Snacky Zoo V2",
         "Infinity (Popfinity)",
-        "Petal Turn Final V1 (notes: Paddle Turn / Battle Paddle / Battleton)",
-        "Hop Hop V5 (notes: Popularity / monkey game)"
+        "Cookie Shift Super",
+        "Snacky Zoo V3 (notes: Snaky Zoo V3)"
       ]
     },
     {
       "label": "Performance indicators",
-      "count": 6,
+      "count": 7,
       "examples": [
         "Picture Turn Puzzle",
         "Chameleon Escape",
         "Army Breaker",
         "Hex Exit",
         "Hop Hop V1"
+      ]
+    },
+    {
+      "label": "Too similar / saturated market",
+      "count": 4,
+      "examples": [
+        "Suitcase Close",
+        "Hex Exit",
+        "Hop Hop V2",
+        "Puzzle Fit"
       ]
     },
     {
@@ -9832,12 +10045,12 @@
       ]
     },
     {
-      "label": "Too similar / saturated market",
+      "label": "Player frustration",
       "count": 3,
       "examples": [
-        "Suitcase Close",
-        "Hex Exit",
-        "Hop Hop V2"
+        "Chameleon Escape",
+        "Bead Break",
+        "Stack Down"
       ]
     },
     {
@@ -9850,7 +10063,7 @@
       ]
     },
     {
-      "label": "tutorial / onboarding",
+      "label": "Tutorial / onboarding",
       "count": 3,
       "examples": [
         "Snacky Zoo V2",
@@ -9859,7 +10072,7 @@
       ]
     },
     {
-      "label": "difficulty",
+      "label": "Difficulty / pacing",
       "count": 3,
       "examples": [
         "Cookie Shift Final V1",
@@ -9891,13 +10104,6 @@
       ]
     },
     {
-      "label": "Player frustration",
-      "count": 1,
-      "examples": [
-        "Chameleon Escape"
-      ]
-    },
-    {
       "label": "production quality",
       "count": 1,
       "examples": [
@@ -9919,7 +10125,7 @@
       ]
     },
     {
-      "label": "ads / creatives",
+      "label": "Ads / creatives",
       "count": 1,
       "examples": [
         "Cookie Shift Final V1"
@@ -9933,17 +10139,10 @@
       ]
     },
     {
-      "label": "camera / visuals",
+      "label": "Camera / visuals",
       "count": 1,
       "examples": [
         "Petal Turn Final V1 (notes: Paddle Turn / Battle Paddle / Battleton)"
-      ]
-    },
-    {
-      "label": "clarity",
-      "count": 1,
-      "examples": [
-        "Hop Hop V5 (notes: Popularity / monkey game)"
       ]
     }
   ],

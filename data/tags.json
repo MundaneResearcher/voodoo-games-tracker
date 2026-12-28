@@ -1,7 +1,14 @@
 {
   "genreOverrides": {
-    "VD-012": { "genre": "Casual puzzle", "derived": false },
-    "VD-072": { "genre": "Casual puzzle", "mechanic": "Hop / checkers-like", "derived": false }
+    "VD-012": {
+      "genre": "Casual puzzle",
+      "derived": false
+    },
+    "VD-072": {
+      "genre": "Casual puzzle",
+      "mechanic": "Hop / checkers-like",
+      "derived": false
+    }
   },
   "mechanicOverrides": {},
   "reasonThemeLabels": {
@@ -19,6 +26,12 @@
     "performance": "Performance indicators",
     "progression": "Progression",
     "frustration": "Player frustration",
-    "controls / UX": "Controls / UX"
+    "controls / UX": "Controls / UX",
+    "difficulty": "Difficulty / pacing",
+    "ads / creatives": "Ads / creatives",
+    "SDK / publishing": "SDK / publishing",
+    "camera / visuals": "Camera / visuals",
+    "tutorial / onboarding": "Tutorial / onboarding",
+    "clarity": "Needs polish"
   }
 }
