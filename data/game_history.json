@@ -1115,7 +1115,7 @@
   {
     "game_id": "VD-052",
     "game": "Siren Rush",
-    "current_status": "Green Lit",
+    "current_status": "Shelved",
     "history": [
       {
         "date": "2026-12-03",
@@ -1134,6 +1134,12 @@
         "status": "Green Lit",
         "reason": "Tracker last recorded Status as Green Lit on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "Shelved alongside Siren Rush V2 after internal Voodoo market data showed poor performance for similar runner/rush mechanics.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
       }
     ]
   },
@@ -1465,7 +1471,7 @@
   {
     "game_id": "VD-066",
     "game": "Stack Down",
-    "current_status": "Not Submitted",
+    "current_status": "Shelved",
     "history": [
       {
         "date": "2026-12-06",
@@ -1478,13 +1484,19 @@
         "status": "Not Submitted",
         "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "Camera/visibility issues around central wedge and frustrating Jenga-like balancing contradicted its relaxing aesthetic.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
       }
     ]
   },
   {
     "game_id": "VD-067",
     "game": "Puzzle Fit",
-    "current_status": "Not Submitted",
+    "current_status": "Shelved",
     "history": [
       {
         "date": "2026-12-03",
@@ -1503,13 +1515,19 @@
         "status": "Not Submitted",
         "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "Six-sided central layout added no meaningful variation; misleading tutorial hand.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
       }
     ]
   },
   {
     "game_id": "VD-068",
     "game": "Bead Break",
-    "current_status": "Not Submitted",
+    "current_status": "Shelved",
     "history": [
       {
         "date": "2026-12-06",
@@ -1522,13 +1540,19 @@
         "status": "Not Submitted",
         "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "Frustrating/boring sorting loop; teleporting beads through threads hurt strategic depth.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
       }
     ]
   },
   {
     "game_id": "VD-069",
     "game": "Cookie Shift Classic",
-    "current_status": "To Validate",
+    "current_status": "Shelved",
     "history": [
       {
         "date": "2026-12-06",
@@ -1541,13 +1565,19 @@
         "status": "To Validate",
         "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "Visual variant rejected in favor of Cookie Shift Super.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
       }
     ]
   },
   {
     "game_id": "VD-070",
     "game": "Cookie Shift Saturated",
-    "current_status": "To Validate",
+    "current_status": "Shelved",
     "history": [
       {
         "date": "2026-12-06",
@@ -1560,13 +1590,19 @@
         "status": "To Validate",
         "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "Saturated/high-contrast variant rejected as looking like an accessibility mode rather than the main game.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
       }
     ]
   },
   {
     "game_id": "VD-071",
     "game": "Cookie Shift Super",
-    "current_status": "To Validate",
+    "current_status": "Green Lit",
     "history": [
       {
         "date": "2026-12-06",
@@ -1579,6 +1615,12 @@
         "status": "To Validate",
         "reason": "Tracker last recorded Status as To Validate on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "Green Lit",
+        "reason": "Chosen as the sole visual direction over Classic and Saturated; major UI/UX, tutorial overlay, settings, and strict line-clearing/auto-fail fixes requested before SDK integration.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
       }
     ]
   },
@@ -2498,6 +2540,162 @@
         "status": "Not Submitted",
         "reason": "Tracker last recorded Status as Not Submitted on this date. This is often the date the tracker itself was updated, not the original Voodoo decision date.",
         "source": "Games tracker: Status updated"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-122",
+    "game": "Petal Turn V3",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "status": "Green Lit",
+        "reason": "Greenlit with a 3D plastic-toy PBR shader and realistic lighting revamp.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-124",
+    "game": "PopFinity V2 (graphic review)",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "3D ladder overhaul rejected as a \"Frankenstein\" design; revert to clean 2D foundation.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-125",
+    "game": "Siren Rush V2",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "status": "Shelved",
+        "reason": "Shelved after internal Voodoo market data showed poor performance for similar runner/rush mechanics.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-123",
+    "game": "Snacky Zoo V3",
+    "current_status": "Green Lit",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "status": "Green Lit",
+        "reason": "Greenlit with dynamic clearance-spawning algorithm; fix drag-to-drop release input and overly restrictive first 3 tutorial levels.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-10"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-127",
+    "game": "Cookie Shift Final V1",
+    "current_status": "In Review",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "In Review",
+        "reason": "SDK build (Tiny, Facebook, GameAnalytics + keep screen awake) reviewed; rebalance to 80/20 win/loss, move hard levels to every 8th level (8-node progress bar), send 4 gameplay videos (4:5, 1080×1350, no CTA/overlay) on Slack before platform test.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-130",
+    "game": "Petal Turn Final V1",
+    "current_status": "In Review",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "In Review",
+        "reason": "Prioritized for next test; perspective camera degraded clarity vs. orthogonal itch build—add test-only camera toggle for QA, clarify immovable stone petals, fix tutorial hand/overlay, remove star ratings.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-136",
+    "game": "Popfinity Final V1",
+    "current_status": "In Review",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "In Review",
+        "reason": "Direction approved (\"you can go with it\"); confirm whether 5-level mechanic cadence (L6 stone, L11 wrapper, L16 timer, L21 portal) should shift to level-8 hard-level cadence.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-128",
+    "game": "Hop Hop V5",
+    "current_status": "In Review",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "In Review",
+        "reason": "Overall fine, but fix unresponsive touch controls (allow tapping directly on blocks), slow down teleporting monkey, remove ambiguous ladders, re-pace hard level to L8+ (new mechanic L9), remove star ratings.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-132",
+    "game": "Shepherds",
+    "current_status": "Shelved",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "Shelved",
+        "reason": "Shelved as uninteresting.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-129",
+    "game": "Snacky Zoo V4",
+    "current_status": "In Review",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "In Review",
+        "reason": "Review deferred until levels are rebalanced to 80/20 win/loss and level-8 hard-level cadence.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-137",
+    "game": "Stick Rescue V2",
+    "current_status": "In Review",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "In Review",
+        "reason": "Lacks strategic depth (\"needle in a haystack\") and has narrow touch targets; needs forward-thinking puzzle strategy and forgiving mobile touch areas.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      }
+    ]
+  },
+  {
+    "game_id": "VD-131",
+    "game": "Warehouse Loading",
+    "current_status": "In Review",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "status": "In Review",
+        "reason": "3D truck box-sorting gets repetitive; add new environmental/puzzle mechanics every 8–9 levels.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-24"
       }
     ]
   }
