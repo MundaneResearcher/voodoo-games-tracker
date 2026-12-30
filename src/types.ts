@@ -18,6 +18,7 @@ export interface SiteData {
   reasonThemes: ReasonTheme[];
   families: Family[];
   people: PersonStats[];
+  peopleParseWarnings?: { id: string; name: string; warnings: string[] }[];
   timelineEvents: TimelineEvent[];
   recentTimeline: TimelineEvent[];
   genres: string[];
@@ -34,8 +35,15 @@ export interface Game {
   mechanic: string;
   genreDerived: boolean;
   mechanicDerived: boolean;
+  /** Owners (canonical). Same as madeBy; kept for older call sites. */
   madeBy: string[];
   madeByRaw: string;
+  /** Owner people chips — defaults from Made by; optional Owners column overrides. */
+  owners: string[];
+  ownersRaw?: string;
+  /** Additional people who worked on the game (optional Contributors column). */
+  contributors: string[];
+  contributorsRaw?: string;
   itchAccount?: string;
   teamsPostedBy?: string;
   repoPath?: string | null;
@@ -128,6 +136,8 @@ export interface Family {
   representativeId: string;
   versionCount: number;
   madeBy: string[];
+  owners: string[];
+  contributors: string[];
   goodPotential?: boolean;
   pitch?: string;
   daysInStatus?: number | null;
@@ -137,8 +147,14 @@ export interface Family {
 
 export interface PersonStats {
   name: string;
+  /** Owned + contributed family keys (union). */
   familyKeys: string[];
   gameIds: string[];
+  ownedFamilyKeys: string[];
+  contributedFamilyKeys: string[];
+  ownedGameIds: string[];
+  contributedGameIds: string[];
+  /** Status rollup for owned families (drives the Team ring). */
   statusCounts: Record<string, number>;
   submitted: number;
   greenLit: number;

@@ -115,11 +115,40 @@ if (existsSync(sitePath)) {
     failed = true;
   }
   for (const p of site.people || []) {
-    const fk = p.familyKeys?.length ?? 0;
+    const owned = p.ownedFamilyKeys?.length ?? p.familyKeys?.length ?? 0;
     const sc = Object.values(p.statusCounts || {}).reduce((a, b) => a + b, 0);
-    if (fk > 0 && sc !== fk) {
-      console.error('FAIL person family status sum', p.name, { fk, sc });
+    if (owned > 0 && sc !== owned) {
+      console.error('FAIL person owned family status sum', p.name, { owned, sc });
       failed = true;
+    }
+  }
+  for (const g of site.games || []) {
+    if (!Array.isArray(g.owners) || !g.owners.length) {
+      console.error('FAIL game missing owners', g.id);
+      failed = true;
+      break;
+    }
+    if (!Array.isArray(g.contributors)) {
+      console.error('FAIL game missing contributors array', g.id);
+      failed = true;
+      break;
+    }
+    if (!Array.isArray(g.madeBy) || g.madeBy.join() !== g.owners.join()) {
+      console.error('FAIL madeBy should mirror owners', g.id, g.madeBy, g.owners);
+      failed = true;
+      break;
+    }
+  }
+  for (const f of site.families || []) {
+    if (!Array.isArray(f.owners) || !f.owners.length) {
+      console.error('FAIL family missing owners', f.familyKey);
+      failed = true;
+      break;
+    }
+    if (!Array.isArray(f.contributors)) {
+      console.error('FAIL family missing contributors', f.familyKey);
+      failed = true;
+      break;
     }
   }
   const importDay = '2026-12-06';

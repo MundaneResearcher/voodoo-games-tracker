@@ -1145,6 +1145,102 @@ kbd {
   margin-bottom: 0.75rem;
 }
 
+.person-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+  margin: 0.35rem 0 0.15rem;
+}
+
+.person-chip-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+  margin-right: 0.35rem;
+}
+
+.person-chip-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 0.1rem;
+}
+
+.person-chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.12rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.35;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  cursor: default;
+  max-width: 100%;
+}
+
+button.person-chip {
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+button.person-chip:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.person-chip.owner {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.person-chip.contributor {
+  border-style: dashed;
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+.person-chip.static {
+  cursor: default;
+}
+
+.person-role-counts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-top: 0.15rem;
+}
+
+.people-section-title {
+  margin: 1.1rem 0 0.45rem;
+  font-size: 0.95rem;
+}
+
+.people-cell .person-chip-row {
+  margin: 0;
+}
+
+.maker-avatar.owner {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--border));
+  background: var(--accent-soft);
+}
+
+.maker-avatar.contributor {
+  border-style: dashed;
+  background: transparent;
+  color: var(--muted);
+}
+
 .family-tree {
   width: 100%;
   max-width: 520px;

@@ -23,9 +23,35 @@ export function getDataMeta(): DataLoadMeta {
 }
 
 function hydrate(raw: SiteData): SiteData {
-  const gameById = Object.fromEntries(raw.games.map((g) => [g.id, g]));
+  // Backfill owners/contributors when an older live API build predates those fields.
+  const games = (raw.games || []).map((g) => {
+    const owners = g.owners?.length ? g.owners : g.madeBy || [];
+    const contributors = Array.isArray(g.contributors) ? g.contributors : [];
+    return {
+      ...g,
+      owners,
+      contributors,
+      madeBy: g.madeBy?.length ? g.madeBy : owners,
+    };
+  });
+  const families = (raw.families || []).map((f) => {
+    const owners = f.owners?.length ? f.owners : f.madeBy || [];
+    const contributors = Array.isArray(f.contributors) ? f.contributors : [];
+    return { ...f, owners, contributors, madeBy: f.madeBy?.length ? f.madeBy : owners };
+  });
+  const people = (raw.people || []).map((p) => ({
+    ...p,
+    ownedFamilyKeys: p.ownedFamilyKeys ?? p.familyKeys ?? [],
+    contributedFamilyKeys: p.contributedFamilyKeys ?? [],
+    ownedGameIds: p.ownedGameIds ?? p.gameIds ?? [],
+    contributedGameIds: p.contributedGameIds ?? [],
+  }));
+  const gameById = Object.fromEntries(games.map((g) => [g.id, g]));
   return {
     ...raw,
+    games,
+    families,
+    people,
     timelineEvents: (raw.timelineEvents ?? []).map((e) => normalizeTimelineEvent(e, gameById)),
     recentTimeline: (raw.recentTimeline ?? []).map((e) => normalizeTimelineEvent(e, gameById)),
   };

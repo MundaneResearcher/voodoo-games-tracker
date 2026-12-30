@@ -18,6 +18,18 @@ Public static site for the Gameology team’s Voodoo mobile-game prototype track
 
 The build script writes **`public/data/site.json`** (privacy-scrubbed JSON consumed by the site).
 
+### Owners & contributors
+
+Every game shows **Owners** (people chips) and optional **Contributors** (dashed chips):
+
+| Sheet column | Required? | Format | Behavior |
+|--------------|-----------|--------|----------|
+| `Made by` | Yes (existing) | One name, or several separated by `/` `,` `&` `;` or `and` | Default owners when `Owners` is empty. Special value `Both` → Zaigham + Muhammad Salman. |
+| `Owners` | Optional | Same multi-name cell format | When non-empty, **overrides** `Made by` for ownership. |
+| `Contributors` | Optional | Same multi-name cell format | Extra people who worked on the game (owners are removed from this list automatically). |
+
+Recommended placement: on the **Games** tab, immediately after `Made by` (columns H–I if inserting before `Developer / itch account`). Names are normalized against aliases (e.g. Mohammad/Muhammad Salman) and the Lists → People column when the Apps Script feed is used.
+
 ## Re-export from Google Sheets and regenerate
 
 1. Open the [source spreadsheet](https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit).

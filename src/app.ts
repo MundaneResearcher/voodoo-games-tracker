@@ -141,7 +141,7 @@ function gameFamilyCount(): number {
 function filterFamilies(): Family[] {
   let list = [...site.families];
   if (state.status) list = list.filter((f) => f.status === state.status);
-  if (state.person) list = list.filter((f) => f.madeBy.includes(state.person!));
+  if (state.person) list = list.filter((f) => familyInvolvesPerson(f, state.person!));
   if (state.genre) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.genre === state.genre));
   if (state.mechanic) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.mechanic === state.mechanic));
   if (state.buildType) list = list.filter((f) => f.gameIds.some((id) => gameById[id]?.buildTypes.includes(state.buildType!)));
@@ -151,7 +151,8 @@ function filterFamilies(): Family[] {
     list = list.filter(
       (f) =>
         f.familyKey.toLowerCase().includes(q) ||
-        f.madeBy.some((m) => m.toLowerCase().includes(q)) ||
+        familyOwners(f).some((m) => m.toLowerCase().includes(q)) ||
+        familyContributors(f).some((m) => m.toLowerCase().includes(q)) ||
         f.gameIds.some((id) => {
           const g = gameById[id];
           return (
@@ -169,7 +170,7 @@ function filterFamilies(): Family[] {
 function filterGames(): Game[] {
   let list = [...site.games];
   if (state.status) list = list.filter((g) => g.status === state.status);
-  if (state.person) list = list.filter((g) => g.madeBy.includes(state.person!));
+  if (state.person) list = list.filter((g) => gameInvolvesPerson(g, state.person!));
   if (state.genre) list = list.filter((g) => g.genre === state.genre);
   if (state.mechanic) list = list.filter((g) => g.mechanic === state.mechanic);
   if (state.buildType) list = list.filter((g) => g.buildTypes.includes(state.buildType!));
@@ -181,7 +182,8 @@ function filterGames(): Game[] {
       (g) =>
         g.name.toLowerCase().includes(q) ||
         g.id.toLowerCase().includes(q) ||
-        g.madeBy.some((m) => m.toLowerCase().includes(q)) ||
+        gameOwners(g).some((m) => m.toLowerCase().includes(q)) ||
+        gameContributors(g).some((m) => m.toLowerCase().includes(q)) ||
         g.notes.toLowerCase().includes(q) ||
         g.pitch.toLowerCase().includes(q) ||
         (g.itchAccount || '').toLowerCase().includes(q) ||
@@ -282,8 +284,65 @@ function goodPotentialBadge(show: boolean): string {
   return `<span class="potential-badge" title="Team flagged good potential">★ Good potential</span>`;
 }
 
+function gameOwners(g: Game): string[] {
+  return g.owners?.length ? g.owners : g.madeBy || [];
+}
+
+function gameContributors(g: Game): string[] {
+  return g.contributors || [];
+}
+
+function familyOwners(f: Family): string[] {
+  return f.owners?.length ? f.owners : f.madeBy || [];
+}
+
+function familyContributors(f: Family): string[] {
+  return f.contributors || [];
+}
+
+function gameInvolvesPerson(g: Game, person: string): boolean {
+  return gameOwners(g).includes(person) || gameContributors(g).includes(person);
+}
+
+function familyInvolvesPerson(f: Family, person: string): boolean {
+  return familyOwners(f).includes(person) || familyContributors(f).includes(person);
+}
+
+/** Compact owner / contributor chips for cards and the game drawer. */
+function personChipsHtml(
+  owners: string[],
+  contributors: string[],
+  opts: { interactive?: boolean; compact?: boolean } = {},
+): string {
+  const interactive = opts.interactive !== false;
+  const ownerChips = owners.map((name) => {
+    const label = esc(name);
+    const cls = 'person-chip owner';
+    if (!interactive) return `<span class="${cls}" title="Owner">${label}</span>`;
+    return `<button type="button" class="${cls}" title="Owner · view ${label}" data-nav='${JSON.stringify({ person: name, view: 'people' })}'>${label}</button>`;
+  });
+  const contribChips = contributors.map((name) => {
+    const label = esc(name);
+    const cls = 'person-chip contributor';
+    if (!interactive) return `<span class="${cls}" title="Contributor">${label}</span>`;
+    return `<button type="button" class="${cls}" title="Contributor · view ${label}" data-nav='${JSON.stringify({ person: name, view: 'people' })}'>${label}</button>`;
+  });
+  if (!ownerChips.length && !contribChips.length) return '';
+  if (opts.compact) {
+    return `<span class="person-chip-row">${ownerChips.join('')}${contribChips.join('')}</span>`;
+  }
+  const ownerBlock = ownerChips.length
+    ? `<span class="person-chip-group"><span class="person-chip-label">Owners</span>${ownerChips.join('')}</span>`
+    : '';
+  const contribBlock = contribChips.length
+    ? `<span class="person-chip-group"><span class="person-chip-label">Contributors</span>${contribChips.join('')}</span>`
+    : '';
+  return `<div class="person-chip-row">${ownerBlock}${contribBlock}</div>`;
+}
+
 function gameCard(g: Game, extraClass = ''): string {
   const green = g.status === 'Green Lit' ? ' green-lit-glow' : '';
+  const days = g.daysInStatus != null ? `<span class="muted small"> · ${g.daysInStatus}d in status</span>` : '';
   return `<button type="button" class="game-card kanban-card${green} ${extraClass}" data-game="${g.id}" data-kanban-id="${g.id}">
     <div class="game-card-top">
       <span class="mono muted">${esc(g.id)}</span>
@@ -292,7 +351,7 @@ function gameCard(g: Game, extraClass = ''): string {
     </div>
     <strong>${esc(g.name)}</strong>
     <p class="muted small">${esc(g.pitch || g.genre)}</p>
-    <p class="small">${g.madeBy.map(esc).join(' · ')}${g.daysInStatus != null ? ` · ${g.daysInStatus}d in status` : ''}</p>
+    ${personChipsHtml(gameOwners(g), gameContributors(g), { interactive: false, compact: true })}${days}
   </button>`;
 }
 
@@ -303,6 +362,7 @@ function familyCard(f: Family): string {
     f.versionCount > 1
       ? `<button type="button" class="version-badge" data-nav='${JSON.stringify({ view: 'families', family: f.familyKey })}'>${f.versionCount} versions</button>`
       : '';
+  const days = f.daysInStatus != null ? `<span class="muted small"> · ${f.daysInStatus}d in status</span>` : '';
   return `<div class="game-card kanban-card family-card${green}" role="button" tabindex="0" data-game="${f.representativeId}" data-kanban-id="${f.familyKey}">
     <div class="game-card-top">
       <span class="mono muted">${esc(rep?.id || f.representativeId)}</span>
@@ -312,7 +372,7 @@ function familyCard(f: Family): string {
     </div>
     <strong>${esc(f.familyKey)}</strong>
     <p class="muted small">${esc(f.pitch || rep?.pitch || rep?.genre || '')}</p>
-    <p class="small">${f.madeBy.map(esc).join(' · ')}${f.daysInStatus != null ? ` · ${f.daysInStatus}d in status` : ''}</p>
+    ${personChipsHtml(familyOwners(f), familyContributors(f), { interactive: false, compact: true })}${days}
   </div>`;
 }
 
@@ -429,7 +489,7 @@ function renderGames(): string {
         ${sortableTh('games', 'name', 'Name')}
         ${sortableTh('games', 'status', 'Status')}
         ${sortableTh('games', 'goodPotential', '★')}
-        ${sortableTh('games', 'madeBy', 'Made by')}
+        ${sortableTh('games', 'madeBy', 'Owners')}
         ${sortableTh('games', 'developer', 'Developer')}
         ${sortableTh('games', 'family', 'Family')}
         ${sortableTh('games', 'teamsFirstPosted', 'First posted')}
@@ -446,7 +506,7 @@ function renderGames(): string {
           <td><button type="button" class="linkish" data-game="${g.id}">${esc(g.name)}</button></td>
           <td>${statusPill(g.status)}</td>
           <td>${g.goodPotential ? '<span class="gp-star" title="Good potential">★</span>' : ''}</td>
-          <td class="small">${g.madeBy.map(esc).join(', ')}</td>
+          <td class="small people-cell">${personChipsHtml(gameOwners(g), gameContributors(g), { interactive: false, compact: true })}</td>
           <td class="small">${esc(stripPrivateText(g.itchAccount || ''))}</td>
           <td class="small"><button type="button" class="linkish" data-nav='${JSON.stringify({ view: 'families', family: g.familyKey })}'>${esc(g.familyKey)}</button></td>
           <td class="mono small">${g.teamsFirstPosted ? esc(g.teamsFirstPosted.slice(0, 10)) : '—'}</td>
@@ -571,7 +631,7 @@ function renderFamilies(): string {
         .join('')}
     </div>
     <div class="chip-row maker-filter-row">
-      <button type="button" class="chip${!state.person ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'families', person: null })}'>All makers</button>
+      <button type="button" class="chip${!state.person ? ' active' : ''}" data-nav='${JSON.stringify({ view: 'families', person: null })}'>All people</button>
       ${makers
         .map(
           (p) =>
@@ -625,32 +685,44 @@ function personRingSvg(p: PersonStats, parts: [string, number][]): string {
               </svg>`;
 }
 
+function personOwnedCount(p: PersonStats): number {
+  return p.ownedFamilyKeys?.length ?? p.familyKeys?.length ?? 0;
+}
+
+function personContributedCount(p: PersonStats): number {
+  return p.contributedFamilyKeys?.length ?? 0;
+}
+
 function renderPeople(): string {
   const sel = state.person ? site.people.find((p) => p.name === state.person) : null;
   // Alphabetical by name, A-Z, case-insensitive.
   const people = [...site.people].sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
   return `<section class="panel">
     <h2>Teammates</h2>
+    <p class="muted small">Ring = owned families by status. Contributor credits are listed separately under each person.</p>
     ${activeFiltersHtml('people')}
     <div class="people-grid">
       ${people
         .map((p) => {
           const active = state.person === p.name;
           const parts = personStatuses(p);
+          const owned = personOwnedCount(p);
+          const contributed = personContributedCount(p);
           return `<div class="person-flip${active ? ' active' : ''}" data-nav-person='${esc(p.name)}'>
           <div class="person-flip-inner">
             <button type="button" class="person-face front" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>
               <span class="hit-wrap">
               ${personRingSvg(p, parts)}
-              <span class="hit-center" title="Total game families">${parts.reduce((n, [, c]) => n + c, 0)}</span>
+              <span class="hit-center" title="Owned game families">${owned}</span>
               </span>
               <strong>${esc(p.name)}</strong>
               <span class="muted small">${p.greenLit} of ${p.submitted} submitted</span>
+              <span class="person-role-counts"><span class="person-chip owner static" title="Owned families">${owned} owned</span>${contributed ? `<span class="person-chip contributor static" title="Contributed families">${contributed} contrib</span>` : ''}</span>
               <span class="person-legend">${parts.map(([s, c]) => `<span class="legend-item"><i style="background:${statusColor(s, themeDark)}"></i>${esc(s)} ${c}</span>`).join('')}</span>
             </button>
             <div class="person-face back">
               <strong>${esc(p.name)}</strong>
-              <span class="small">${p.familyKeys?.length ?? p.gameIds.length} families · ${p.greenLit} green</span>
+              <span class="small">${owned} owned · ${contributed} contributed · ${p.greenLit} green</span>
               <button type="button" class="linkish" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>View games</button>
             </div>
           </div>
@@ -660,10 +732,25 @@ function renderPeople(): string {
     </div>
     ${
       sel
-        ? `<h3>${esc(sel.name)}</h3>
+        ? (() => {
+            const ownedFamilies = sortedFamilies(
+              site.families.filter((f) => familyOwners(f).includes(sel.name)),
+              'people',
+            );
+            const contributedFamilies = sortedFamilies(
+              site.families.filter(
+                (f) => familyContributors(f).includes(sel.name) && !familyOwners(f).includes(sel.name),
+              ),
+              'people',
+            );
+            return `<h3>${esc(sel.name)}</h3>
     <div class="chip-row">${site.statuses.map((s) => (sel.statusCounts[s] ? `<span class="chip static">${esc(s)}: ${sel.statusCounts[s]}</span>` : '')).join('')}</div>
     ${sortToolbarHtml('people')}
-    <div class="card-grid">${sortedFamilies(site.families.filter((f) => f.madeBy.includes(sel.name)), 'people').map((f) => familyCard(f)).join('')}</div>`
+    <h4 class="people-section-title">Owned <span class="muted">(${ownedFamilies.length})</span></h4>
+    <div class="card-grid">${ownedFamilies.length ? ownedFamilies.map((f) => familyCard(f)).join('') : '<p class="muted small">No owned families.</p>'}</div>
+    <h4 class="people-section-title">Contributed <span class="muted">(${contributedFamilies.length})</span></h4>
+    <div class="card-grid">${contributedFamilies.length ? contributedFamilies.map((f) => familyCard(f)).join('') : '<p class="muted small">No contributor credits.</p>'}</div>`;
+          })()
         : ''
     }
   </section>`;
@@ -882,7 +969,7 @@ function renderDrawer(): string {
       </header>
       ${g.pitch ? `<p>${linkifyPrivateText(g.pitch)}</p>` : ''}
       ${g.description ? `<p class="muted small rich-text">${linkifyPrivateText(g.description)}</p>` : ''}
-      <p><strong>Made by</strong> ${g.madeBy.map(esc).join(', ')}</p>
+      ${personChipsHtml(gameOwners(g), gameContributors(g), { interactive: true })}
       ${itchHtml ? `<p><strong>Developer / itch</strong> ${itchHtml}</p>` : ''}
       ${g.teamsPostedBy ? `<p><strong>Posted by</strong> ${esc(stripPrivateText(g.teamsPostedBy))}</p>` : ''}
       <p class="small">${g.teamsFirstPosted ? `<strong>First posted</strong> ${esc(g.teamsFirstPosted.slice(0, 16))}` : ''}
