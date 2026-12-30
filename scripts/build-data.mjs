@@ -38,3 +38,12 @@ console.log(`Wrote ${site.games.length} games, ${site.links.length} links → pu
 console.log(
   `Date coverage: ${site.dateCoverage.withRealDate} with real dates, ${site.dateCoverage.exportDateOnly} export-date-only`,
 );
+const warn = site.peopleParseWarnings || [];
+if (warn.length) {
+  console.log(`People parse warnings (${warn.length}):`);
+  for (const w of warn) {
+    console.log(`  ${w.id || '?'} ${w.name || ''}: ${w.warnings.join('; ')}`);
+  }
+} else {
+  console.log('People parse warnings: none');
+}

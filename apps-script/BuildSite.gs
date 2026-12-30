@@ -1,7 +1,7 @@
 /**
  * Generated from scripts/build-site-lib.mjs — run: node scripts/pack-gas-build.mjs
  * Apps Script paste-ready (no import/export). sheetToObjects_ lives in SheetConfig.gs.
- * Bundled modules: version-graph.mjs, version-label-lib.mjs, build-site-lib.mjs
+ * Bundled modules: version-graph.mjs, version-label-lib.mjs, people-lib.mjs, build-site-lib.mjs
  */
 function fetchJson_(url) {
   var res = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
@@ -332,6 +332,227 @@ function versionLabelFromGameName(name, familyKey) {
   return null;
 }
 /**
+ * Parse and normalize game ownership / contributor people cells.
+ * Shared by build-site-lib (Node) and the Apps Script pack of BuildSite.gs.
+ */
+
+/** Map alternate spellings / nicknames → canonical display name. */
+const PERSON_ALIASES = {
+  'mohammad salman': 'Muhammad Salman',
+  'mohammed salman': 'Muhammad Salman',
+  'md salman': 'Muhammad Salman',
+  'abdul razaq': 'Abdul Razaq Ali',
+  'abdul razaq ali': 'Abdul Razaq Ali',
+  razaq: 'Abdul Razaq Ali',
+  razaak: 'Abdul Razaq Ali',
+};
+
+/** Special Made-by tokens that expand to multiple owners. */
+const MADE_BY_EXPANSIONS = {
+  both: ['Zaigham', 'Muhammad Salman'],
+};
+
+/**
+ * Split a multi-person sheet cell into raw name tokens.
+ * Separators: `/` `,` `&` `;` and the word `and`.
+ */
+function splitPeopleCell(raw) {
+  if (raw == null) return [];
+  const s = String(raw).trim();
+  if (!s) return [];
+  return s
+    .split(/\s*(?:\/|,|&|;|\band\b)\s*/i)
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+function normalizePersonToken(raw) {
+  if (raw == null) return '';
+  return String(raw)
+    .replace(/_TS$/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Build a lookup from lowercased aliases + known spellings → preferred display name.
+ * @param {string[]} knownNames Names from the Lists tab and/or data already seen.
+ */
+function buildPersonCanonicalMap(knownNames = []) {
+  const map = new Map();
+
+  for (const [alias, canonical] of Object.entries(PERSON_ALIASES)) {
+    map.set(alias.toLowerCase(), canonical);
+  }
+
+  for (const name of knownNames) {
+    const n = normalizePersonToken(name);
+    if (!n) continue;
+    const key = n.toLowerCase();
+    if (PERSON_ALIASES[key]) {
+      map.set(key, PERSON_ALIASES[key]);
+      continue;
+    }
+    // Prefer the first spelling we registered; later exact matches keep it.
+    if (!map.has(key)) map.set(key, n);
+  }
+
+  // Ensure alias targets are registered under their own key.
+  for (const canonical of Object.values(PERSON_ALIASES)) {
+    const key = canonical.toLowerCase();
+    if (!map.has(key)) map.set(key, canonical);
+  }
+  for (const names of Object.values(MADE_BY_EXPANSIONS)) {
+    for (const n of names) {
+      const key = n.toLowerCase();
+      if (!map.has(key)) map.set(key, n);
+    }
+  }
+
+  return map;
+}
+
+/**
+ * Canonicalize one person token. Returns { name, warning? }.
+ */
+function canonicalizePerson(raw, canonicalMap) {
+  const cleaned = normalizePersonToken(raw);
+  if (!cleaned) return { name: '', warning: 'empty person token' };
+
+  const key = cleaned.toLowerCase();
+  if (key === 'unknown') return { name: 'Unknown' };
+  if (key === 'teammate') return { name: 'Teammate', warning: 'placeholder Made by “Teammate”' };
+
+  if (canonicalMap && canonicalMap.has(key)) {
+    return { name: canonicalMap.get(key) };
+  }
+  if (PERSON_ALIASES[key]) {
+    return { name: PERSON_ALIASES[key] };
+  }
+
+  // Mild cleanup: collapse weird punctuation left after a bad split.
+  if (/^[^A-Za-z0-9]+$/.test(cleaned) || cleaned.length < 2) {
+    return { name: cleaned, warning: `unusable person token “${cleaned}”` };
+  }
+
+  return { name: cleaned };
+}
+
+/**
+ * Expand a people cell (Made by / Owners / Contributors) into canonical names.
+ * Handles the special “Both” token only when the whole cell is that token.
+ */
+function expandPeopleCell(raw, canonicalMap) {
+  const cleaned = normalizePersonToken(raw);
+  const warnings = [];
+  if (!cleaned) return { names: [], warnings };
+
+  const wholeKey = cleaned.toLowerCase();
+  if (MADE_BY_EXPANSIONS[wholeKey]) {
+    const names = [];
+    for (const n of MADE_BY_EXPANSIONS[wholeKey]) {
+      const { name, warning } = canonicalizePerson(n, canonicalMap);
+      if (name) names.push(name);
+      if (warning) warnings.push(warning);
+    }
+    return { names: dedupeNames(names), warnings };
+  }
+
+  const tokens = splitPeopleCell(cleaned);
+  // If split produced nothing useful but raw was non-empty, flag it.
+  if (!tokens.length) {
+    warnings.push(`could not parse people cell “${cleaned}”`);
+    return { names: ['Unknown'], warnings };
+  }
+
+  // Re-join was a no-op split of a single name — fine.
+  const names = [];
+  for (const token of tokens) {
+    const { name, warning } = canonicalizePerson(token, canonicalMap);
+    if (warning) warnings.push(warning);
+    if (!name) continue;
+    names.push(name);
+  }
+
+  if (!names.length) {
+    warnings.push(`people cell “${cleaned}” yielded no names`);
+    return { names: ['Unknown'], warnings };
+  }
+
+  return { names: dedupeNames(names), warnings };
+}
+
+function dedupeNames(names) {
+  const out = [];
+  const seen = new Set();
+  for (const n of names) {
+    const k = n.toLowerCase();
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(n);
+  }
+  return out;
+}
+
+/**
+ * Resolve owners + contributors for one game row.
+ * - Owners default from Made by; optional Owners column overrides when non-empty.
+ * - Contributors come from optional Contributors column; owners are removed from that list.
+ */
+function resolveGamePeople(row, canonicalMap) {
+  const madeByRaw = String(row?.['Made by'] ?? '').trim();
+  const ownersRaw = String(row?.Owners ?? row?.owners ?? '').trim();
+  const contributorsRaw = String(row?.Contributors ?? row?.contributors ?? '').trim();
+
+  const warnings = [];
+  const ownerSource = ownersRaw || madeByRaw;
+  const ownerResult = expandPeopleCell(ownerSource, canonicalMap);
+  warnings.push(...ownerResult.warnings.map((w) => `owners: ${w}`));
+
+  let contributors = [];
+  if (contributorsRaw) {
+    const contribResult = expandPeopleCell(contributorsRaw, canonicalMap);
+    warnings.push(...contribResult.warnings.map((w) => `contributors: ${w}`));
+    contributors = contribResult.names;
+  }
+
+  const owners = ownerResult.names.length ? ownerResult.names : ['Unknown'];
+  const ownerKeys = new Set(owners.map((n) => n.toLowerCase()));
+  contributors = contributors.filter((n) => !ownerKeys.has(n.toLowerCase()));
+
+  return {
+    madeByRaw,
+    ownersRaw: ownersRaw || madeByRaw,
+    contributorsRaw,
+    owners,
+    contributors,
+    /** @deprecated alias of owners — kept for older UI / filters */
+    madeBy: owners,
+    warnings,
+  };
+}
+
+/**
+ * Collect every raw people token across game rows (for canonical map seeding).
+ */
+function collectRawPeopleNames(gameRows) {
+  const names = [];
+  for (const row of gameRows || []) {
+    for (const header of ['Made by', 'Owners', 'Contributors']) {
+      const raw = String(row?.[header] ?? '').trim();
+      if (!raw) continue;
+      const whole = raw.toLowerCase();
+      if (MADE_BY_EXPANSIONS[whole]) {
+        names.push(...MADE_BY_EXPANSIONS[whole]);
+        continue;
+      }
+      names.push(...splitPeopleCell(raw));
+    }
+  }
+  return names;
+}
+
+/**
  * Transforms raw tracker CSV/JSON into public/data/site.json for the static site.
  * Strips private fields (emails, meet links, payment terms, etc.) at build time.
  */
@@ -655,7 +876,29 @@ function finalizeFamilies(families, gameById) {
     const rep = pickRepresentativeGame(versionGames);
     f.representativeId = rep.id;
     f.versionCount = f.gameIds.length;
-    f.madeBy = [...new Set(versionGames.flatMap((g) => g.madeBy))];
+    const owners = [];
+    const ownerSeen = new Set();
+    const contributors = [];
+    const contribSeen = new Set();
+    for (const g of versionGames) {
+      for (const n of g.owners || g.madeBy || []) {
+        const k = n.toLowerCase();
+        if (ownerSeen.has(k)) continue;
+        ownerSeen.add(k);
+        owners.push(n);
+      }
+    }
+    for (const g of versionGames) {
+      for (const n of g.contributors || []) {
+        const k = n.toLowerCase();
+        if (ownerSeen.has(k) || contribSeen.has(k)) continue;
+        contribSeen.add(k);
+        contributors.push(n);
+      }
+    }
+    f.owners = owners;
+    f.contributors = contributors;
+    f.madeBy = owners;
     f.goodPotential = versionGames.some((g) => g.goodPotential);
     f.pitch = rep.pitch || rep.genre || '';
     f.daysInStatus = rep.daysInStatus ?? null;
@@ -706,21 +949,8 @@ function buildFamilyTimelineEvents(families, gameById, gameLevelEvents) {
 }
 
 function normalizePerson(raw) {
-  if (!raw) return 'Unknown';
-  return String(raw)
-    .replace(/_TS$/i, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function expandMadeBy(raw) {
-  const p = normalizePerson(raw);
-  if (!p || p.toLowerCase() === 'unknown') return ['Unknown'];
-  if (p.toLowerCase() === 'both') return ['Zaigham', 'Mohammad Salman'];
-  if (p.includes('/') || p.includes('&')) {
-    return p.split(/[/&]/).map((x) => normalizePerson(x)).filter(Boolean);
-  }
-  return [p];
+  const n = normalizePersonToken(raw);
+  return n || 'Unknown';
 }
 
 function deriveGenreMechanic(game, overrides) {
@@ -790,10 +1020,21 @@ function buildSiteCore_(input) {
   const historyRaw = input.historyRaw;
   const tags = input.tags;
 
+  const knownPeopleSeed = [
+    ...(input.listPeople || []).map((n) => cellStr(n)).filter(Boolean),
+    ...collectRawPeopleNames(gameRows),
+  ];
+  const personCanonicalMap = buildPersonCanonicalMap(knownPeopleSeed);
+  const peopleParseWarnings = [];
+
   const games = gameRows.map((r) => {
     const id = cellStr(r.ID);
     const itchUrls = splitUrls(r['itch.io / build link']);
     const otherUrls = splitUrls(r['Other links']);
+    const people = resolveGamePeople(r, personCanonicalMap);
+    if (people.warnings.length) {
+      peopleParseWarnings.push({ id, name: cellStr(r['Game name']), warnings: people.warnings });
+    }
     return {
       id,
       name: stripPrivateText(r['Game name']),
@@ -801,7 +1042,12 @@ function buildSiteCore_(input) {
       description: stripPrivateText(r.Description),
       genreRaw: stripPrivateText(r.Genre),
       mechanicRaw: stripPrivateText(r['Core mechanic']),
-      madeByRaw: r['Made by'],
+      madeByRaw: people.madeByRaw,
+      ownersRaw: people.ownersRaw,
+      contributorsRaw: people.contributorsRaw,
+      owners: people.owners,
+      contributors: people.contributors,
+      madeBy: people.madeBy,
       itchAccount: stripPrivateText(r['Developer / itch account']),
       status: normalizeStatus(r.Status),
       goodPotential: parseGoodPotential(r['Good potential']),
@@ -826,7 +1072,6 @@ function buildSiteCore_(input) {
     g.mechanic = tagsInfo.mechanic;
     g.genreDerived = tagsInfo.genreDerived;
     g.mechanicDerived = tagsInfo.mechanicDerived;
-    g.madeBy = expandMadeBy(g.madeByRaw);
     g.nameFamilyKey = versionFamilyKey(g.name);
     g.familyKey = g.nameFamilyKey;
   }
@@ -1070,33 +1315,62 @@ function buildSiteCore_(input) {
 
   const submitted = submittedStatuses();
   const people = {};
+  function ensurePerson(person) {
+    if (!people[person]) {
+      people[person] = {
+        name: person,
+        familyKeys: [],
+        gameIds: [],
+        ownedFamilyKeys: [],
+        contributedFamilyKeys: [],
+        ownedGameIds: [],
+        contributedGameIds: [],
+        statusCounts: Object.fromEntries(statusOrder.map((s) => [s, 0])),
+        submitted: 0,
+        greenLit: 0,
+      };
+    }
+    return people[person];
+  }
   for (const f of familyList) {
-    const owners = new Set(f.madeBy);
+    const owners = [...new Set(f.owners || f.madeBy || [])];
+    const contribs = [...new Set(f.contributors || [])].filter(
+      (n) => !owners.some((o) => o.toLowerCase() === n.toLowerCase()),
+    );
     for (const person of owners) {
-      if (!people[person]) {
-        people[person] = {
-          name: person,
-          familyKeys: [],
-          gameIds: [],
-          statusCounts: Object.fromEntries(statusOrder.map((s) => [s, 0])),
-          submitted: 0,
-          greenLit: 0,
-        };
+      const p = ensurePerson(person);
+      if (!p.ownedFamilyKeys.includes(f.familyKey)) {
+        p.ownedFamilyKeys.push(f.familyKey);
+        if (!p.familyKeys.includes(f.familyKey)) p.familyKeys.push(f.familyKey);
+        f.gameIds.forEach((id) => {
+          if (!p.gameIds.includes(id)) p.gameIds.push(id);
+          if (!p.ownedGameIds.includes(id)) p.ownedGameIds.push(id);
+        });
+        p.statusCounts[f.status] = (p.statusCounts[f.status] || 0) + 1;
+        if (submitted.has(f.status)) p.submitted++;
+        if (f.status === 'Green Lit') p.greenLit++;
       }
-      if (people[person].familyKeys.includes(f.familyKey)) continue;
-      people[person].familyKeys.push(f.familyKey);
-      f.gameIds.forEach((id) => {
-        if (!people[person].gameIds.includes(id)) people[person].gameIds.push(id);
-      });
-      people[person].statusCounts[f.status] = (people[person].statusCounts[f.status] || 0) + 1;
-      if (submitted.has(f.status)) people[person].submitted++;
-      if (f.status === 'Green Lit') people[person].greenLit++;
+    }
+    for (const person of contribs) {
+      const p = ensurePerson(person);
+      if (!p.contributedFamilyKeys.includes(f.familyKey)) {
+        p.contributedFamilyKeys.push(f.familyKey);
+        if (!p.familyKeys.includes(f.familyKey)) p.familyKeys.push(f.familyKey);
+        f.gameIds.forEach((id) => {
+          if (!p.gameIds.includes(id)) p.gameIds.push(id);
+          if (!p.contributedGameIds.includes(id)) p.contributedGameIds.push(id);
+        });
+      }
     }
   }
   for (const p of Object.values(people)) {
     p.hitRate = p.submitted > 0 ? Math.round((p.greenLit / p.submitted) * 1000) / 10 : null;
     p.familyKeys.sort();
     p.gameIds.sort();
+    p.ownedFamilyKeys.sort();
+    p.contributedFamilyKeys.sort();
+    p.ownedGameIds.sort();
+    p.contributedGameIds.sort();
   }
 
   let withRealDate = 0;
@@ -1140,6 +1414,7 @@ function buildSiteCore_(input) {
     reasonThemes: Object.values(reasonThemes).sort((a, b) => b.count - a.count),
     families: familyList.sort((a, b) => a.familyKey.localeCompare(b.familyKey)),
     people: Object.values(people).sort((a, b) => a.name.localeCompare(b.name)),
+    peopleParseWarnings,
     timelineEvents,
     recentTimeline,
     dateCoverage: {

@@ -74,9 +74,28 @@ function makerInitials(name: string): string {
 }
 
 export function renderMakerAvatars(makers: string[], ctx: FamilyRenderCtx, max = 4): string {
-  const list = makers.slice(0, max);
-  const extra = makers.length > max ? `<span class="maker-more">+${makers.length - max}</span>` : '';
-  return `<span class="maker-avatars">${list.map((m) => `<span class="maker-avatar" title="${ctx.esc(m)}">${ctx.esc(makerInitials(m))}</span>`).join('')}${extra}</span>`;
+  return renderPeopleAvatars(makers, [], ctx, max);
+}
+
+/** Owner avatars (filled) plus contributor avatars (outline). */
+export function renderPeopleAvatars(
+  owners: string[],
+  contributors: string[],
+  ctx: FamilyRenderCtx,
+  max = 5,
+): string {
+  const items: { name: string; role: 'owner' | 'contributor' }[] = [
+    ...owners.map((name) => ({ name, role: 'owner' as const })),
+    ...contributors.map((name) => ({ name, role: 'contributor' as const })),
+  ];
+  const list = items.slice(0, max);
+  const extra = items.length > max ? `<span class="maker-more">+${items.length - max}</span>` : '';
+  return `<span class="maker-avatars">${list
+    .map(
+      (p) =>
+        `<span class="maker-avatar ${p.role}" title="${ctx.esc(p.role === 'owner' ? 'Owner' : 'Contributor')}: ${ctx.esc(p.name)}">${ctx.esc(makerInitials(p.name))}</span>`,
+    )
+    .join('')}${extra}</span>`;
 }
 
 export function renderVersionStrip(order: string[], gameById: Record<string, Game>, ctx: FamilyRenderCtx): string {
@@ -176,7 +195,9 @@ function renderNodeCard(
   const gp = g.goodPotential ? '<span class="gp-star" title="Good potential">★</span>' : '';
   const date = (g.statusUpdated || g.stageDate || g.mainDate || g.teamsFirstPosted || '').toString().slice(0, 10);
   const vLabel = displayVersionLabel(g.name, g.familyKey, g.versionLabel, g.versionDepth);
-  const makers = g.madeBy.join(', ');
+  const owners = g.owners?.length ? g.owners : g.madeBy || [];
+  const contributors = g.contributors || [];
+  const makers = [...owners, ...contributors].join(', ');
   const posStyle = pos
     ? ` style="--node-accent:${accent};left:${pos.x}px;top:${pos.y}px;width:${pos.w}px;min-height:${pos.h}px"`
     : ` style="--node-accent:${accent}"`;
@@ -311,7 +332,7 @@ export function renderFamilyOverviewCard(
         <span>${ctx.esc(familyDateSpanLabel(f, gameById))}</span>
       </p>
       ${multi ? renderVersionStrip(order, gameById, ctx) : ''}
-      <div class="family-overview-foot">${renderMakerAvatars(f.madeBy, ctx)}</div>
+      <div class="family-overview-foot">${renderPeopleAvatars(f.owners?.length ? f.owners : f.madeBy || [], f.contributors || [], ctx)}</div>
     </button>
   </article>`;
 }

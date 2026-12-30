@@ -19,6 +19,8 @@ function leanGameRow_(row) {
     'Game name',
     'Status',
     'Made by',
+    'Owners',
+    'Contributors',
     'Teams first posted',
     'Stage date or last update',
     'Previous version IDs',

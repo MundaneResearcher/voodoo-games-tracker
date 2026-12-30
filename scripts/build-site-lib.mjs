@@ -15,6 +15,12 @@ import {
   gameSortKey,
 } from './version-graph.mjs';
 import { versionLabelFromGameName } from './version-label-lib.mjs';
+import {
+  buildPersonCanonicalMap,
+  collectRawPeopleNames,
+  normalizePersonToken,
+  resolveGamePeople,
+} from './people-lib.mjs';
 
 const STATUSES = [
   'New Proposal',
@@ -336,7 +342,29 @@ function finalizeFamilies(families, gameById) {
     const rep = pickRepresentativeGame(versionGames);
     f.representativeId = rep.id;
     f.versionCount = f.gameIds.length;
-    f.madeBy = [...new Set(versionGames.flatMap((g) => g.madeBy))];
+    const owners = [];
+    const ownerSeen = new Set();
+    const contributors = [];
+    const contribSeen = new Set();
+    for (const g of versionGames) {
+      for (const n of g.owners || g.madeBy || []) {
+        const k = n.toLowerCase();
+        if (ownerSeen.has(k)) continue;
+        ownerSeen.add(k);
+        owners.push(n);
+      }
+    }
+    for (const g of versionGames) {
+      for (const n of g.contributors || []) {
+        const k = n.toLowerCase();
+        if (ownerSeen.has(k) || contribSeen.has(k)) continue;
+        contribSeen.add(k);
+        contributors.push(n);
+      }
+    }
+    f.owners = owners;
+    f.contributors = contributors;
+    f.madeBy = owners;
     f.goodPotential = versionGames.some((g) => g.goodPotential);
     f.pitch = rep.pitch || rep.genre || '';
     f.daysInStatus = rep.daysInStatus ?? null;
@@ -387,21 +415,8 @@ function buildFamilyTimelineEvents(families, gameById, gameLevelEvents) {
 }
 
 function normalizePerson(raw) {
-  if (!raw) return 'Unknown';
-  return String(raw)
-    .replace(/_TS$/i, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function expandMadeBy(raw) {
-  const p = normalizePerson(raw);
-  if (!p || p.toLowerCase() === 'unknown') return ['Unknown'];
-  if (p.toLowerCase() === 'both') return ['Zaigham', 'Mohammad Salman'];
-  if (p.includes('/') || p.includes('&')) {
-    return p.split(/[/&]/).map((x) => normalizePerson(x)).filter(Boolean);
-  }
-  return [p];
+  const n = normalizePersonToken(raw);
+  return n || 'Unknown';
 }
 
 function deriveGenreMechanic(game, overrides) {
@@ -471,10 +486,21 @@ export function buildSite(input) {
   const historyRaw = input.historyRaw;
   const tags = input.tags;
 
+  const knownPeopleSeed = [
+    ...(input.listPeople || []).map((n) => cellStr(n)).filter(Boolean),
+    ...collectRawPeopleNames(gameRows),
+  ];
+  const personCanonicalMap = buildPersonCanonicalMap(knownPeopleSeed);
+  const peopleParseWarnings = [];
+
   const games = gameRows.map((r) => {
     const id = cellStr(r.ID);
     const itchUrls = splitUrls(r['itch.io / build link']);
     const otherUrls = splitUrls(r['Other links']);
+    const people = resolveGamePeople(r, personCanonicalMap);
+    if (people.warnings.length) {
+      peopleParseWarnings.push({ id, name: cellStr(r['Game name']), warnings: people.warnings });
+    }
     return {
       id,
       name: stripPrivateText(r['Game name']),
@@ -482,7 +508,12 @@ export function buildSite(input) {
       description: stripPrivateText(r.Description),
       genreRaw: stripPrivateText(r.Genre),
       mechanicRaw: stripPrivateText(r['Core mechanic']),
-      madeByRaw: r['Made by'],
+      madeByRaw: people.madeByRaw,
+      ownersRaw: people.ownersRaw,
+      contributorsRaw: people.contributorsRaw,
+      owners: people.owners,
+      contributors: people.contributors,
+      madeBy: people.madeBy,
       itchAccount: stripPrivateText(r['Developer / itch account']),
       status: normalizeStatus(r.Status),
       goodPotential: parseGoodPotential(r['Good potential']),
@@ -507,7 +538,6 @@ export function buildSite(input) {
     g.mechanic = tagsInfo.mechanic;
     g.genreDerived = tagsInfo.genreDerived;
     g.mechanicDerived = tagsInfo.mechanicDerived;
-    g.madeBy = expandMadeBy(g.madeByRaw);
     g.nameFamilyKey = versionFamilyKey(g.name);
     g.familyKey = g.nameFamilyKey;
   }
@@ -751,33 +781,62 @@ export function buildSite(input) {
 
   const submitted = submittedStatuses();
   const people = {};
+  function ensurePerson(person) {
+    if (!people[person]) {
+      people[person] = {
+        name: person,
+        familyKeys: [],
+        gameIds: [],
+        ownedFamilyKeys: [],
+        contributedFamilyKeys: [],
+        ownedGameIds: [],
+        contributedGameIds: [],
+        statusCounts: Object.fromEntries(statusOrder.map((s) => [s, 0])),
+        submitted: 0,
+        greenLit: 0,
+      };
+    }
+    return people[person];
+  }
   for (const f of familyList) {
-    const owners = new Set(f.madeBy);
+    const owners = [...new Set(f.owners || f.madeBy || [])];
+    const contribs = [...new Set(f.contributors || [])].filter(
+      (n) => !owners.some((o) => o.toLowerCase() === n.toLowerCase()),
+    );
     for (const person of owners) {
-      if (!people[person]) {
-        people[person] = {
-          name: person,
-          familyKeys: [],
-          gameIds: [],
-          statusCounts: Object.fromEntries(statusOrder.map((s) => [s, 0])),
-          submitted: 0,
-          greenLit: 0,
-        };
+      const p = ensurePerson(person);
+      if (!p.ownedFamilyKeys.includes(f.familyKey)) {
+        p.ownedFamilyKeys.push(f.familyKey);
+        if (!p.familyKeys.includes(f.familyKey)) p.familyKeys.push(f.familyKey);
+        f.gameIds.forEach((id) => {
+          if (!p.gameIds.includes(id)) p.gameIds.push(id);
+          if (!p.ownedGameIds.includes(id)) p.ownedGameIds.push(id);
+        });
+        p.statusCounts[f.status] = (p.statusCounts[f.status] || 0) + 1;
+        if (submitted.has(f.status)) p.submitted++;
+        if (f.status === 'Green Lit') p.greenLit++;
       }
-      if (people[person].familyKeys.includes(f.familyKey)) continue;
-      people[person].familyKeys.push(f.familyKey);
-      f.gameIds.forEach((id) => {
-        if (!people[person].gameIds.includes(id)) people[person].gameIds.push(id);
-      });
-      people[person].statusCounts[f.status] = (people[person].statusCounts[f.status] || 0) + 1;
-      if (submitted.has(f.status)) people[person].submitted++;
-      if (f.status === 'Green Lit') people[person].greenLit++;
+    }
+    for (const person of contribs) {
+      const p = ensurePerson(person);
+      if (!p.contributedFamilyKeys.includes(f.familyKey)) {
+        p.contributedFamilyKeys.push(f.familyKey);
+        if (!p.familyKeys.includes(f.familyKey)) p.familyKeys.push(f.familyKey);
+        f.gameIds.forEach((id) => {
+          if (!p.gameIds.includes(id)) p.gameIds.push(id);
+          if (!p.contributedGameIds.includes(id)) p.contributedGameIds.push(id);
+        });
+      }
     }
   }
   for (const p of Object.values(people)) {
     p.hitRate = p.submitted > 0 ? Math.round((p.greenLit / p.submitted) * 1000) / 10 : null;
     p.familyKeys.sort();
     p.gameIds.sort();
+    p.ownedFamilyKeys.sort();
+    p.contributedFamilyKeys.sort();
+    p.ownedGameIds.sort();
+    p.contributedGameIds.sort();
   }
 
   let withRealDate = 0;
@@ -821,6 +880,7 @@ export function buildSite(input) {
     reasonThemes: Object.values(reasonThemes).sort((a, b) => b.count - a.count),
     families: familyList.sort((a, b) => a.familyKey.localeCompare(b.familyKey)),
     people: Object.values(people).sort((a, b) => a.name.localeCompare(b.name)),
+    peopleParseWarnings,
     timelineEvents,
     recentTimeline,
     dateCoverage: {

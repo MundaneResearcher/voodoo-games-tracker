@@ -28,7 +28,7 @@ export const GAME_SORT_OPTIONS: { key: GameSortKey; label: string }[] = [
   { key: 'id', label: 'ID' },
   { key: 'name', label: 'Name' },
   { key: 'status', label: 'Status' },
-  { key: 'madeBy', label: 'Made by' },
+  { key: 'madeBy', label: 'Owners' },
   { key: 'developer', label: 'Developer / itch' },
   { key: 'teamsFirstPosted', label: 'First posted' },
   { key: 'stageDate', label: 'Stage date' },
@@ -99,7 +99,7 @@ export function gameSortValue(
     case 'status':
       return statusRank(g.status, statusOrder);
     case 'madeBy':
-      return g.madeBy.join(', ');
+      return [...(g.owners || g.madeBy || []), ...(g.contributors || [])].join(', ');
     case 'developer':
       return g.itchAccount ?? '';
     case 'teamsFirstPosted':
@@ -152,7 +152,7 @@ export function familySortValue(
   if (key === 'versionCount') return f.versionCount;
   if (key === 'family') return f.familyKey;
   if (key === 'status') return statusRank(f.status, statusOrder);
-  if (key === 'madeBy') return f.madeBy.join(', ');
+  if (key === 'madeBy') return [...(f.owners || f.madeBy || []), ...(f.contributors || [])].join(', ');
   if (key === 'goodPotential') return Boolean(f.goodPotential);
   if (key === 'daysInStatus') return f.daysInStatus ?? rep?.daysInStatus ?? -1;
   if (key === 'name') return f.familyKey;

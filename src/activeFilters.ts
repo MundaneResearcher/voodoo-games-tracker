@@ -12,7 +12,7 @@ function gameListFilterChips(state: AppState, view: ViewId): ActiveFilterChip[] 
   const nav = (clear: Partial<AppState>) => ({ ...clear, view });
   if (state.status) chips.push({ key: 'status', label: `Status: ${state.status}`, clear: nav({ status: null }) });
   if (state.family) chips.push({ key: 'family', label: `Family: ${state.family}`, clear: nav({ family: null }) });
-  if (state.person) chips.push({ key: 'person', label: `Maker: ${state.person}`, clear: nav({ person: null }) });
+  if (state.person) chips.push({ key: 'person', label: `Person: ${state.person}`, clear: nav({ person: null }) });
   if (state.genre) chips.push({ key: 'genre', label: `Genre: ${state.genre}`, clear: nav({ genre: null }) });
   if (state.mechanic) chips.push({ key: 'mechanic', label: `Mechanic: ${state.mechanic}`, clear: nav({ mechanic: null }) });
   if (state.buildType) chips.push({ key: 'buildType', label: `Build: ${state.buildType}`, clear: nav({ buildType: null }) });
@@ -29,7 +29,7 @@ function familyListFilterChips(state: AppState, view: ViewId): ActiveFilterChip[
   const chips: ActiveFilterChip[] = [];
   const nav = (clear: Partial<AppState>) => ({ ...clear, view });
   if (state.status) chips.push({ key: 'status', label: `Status: ${state.status}`, clear: nav({ status: null }) });
-  if (state.person) chips.push({ key: 'person', label: `Maker: ${state.person}`, clear: nav({ person: null }) });
+  if (state.person) chips.push({ key: 'person', label: `Person: ${state.person}`, clear: nav({ person: null }) });
   if (state.genre) chips.push({ key: 'genre', label: `Genre: ${state.genre}`, clear: nav({ genre: null }) });
   if (state.mechanic) chips.push({ key: 'mechanic', label: `Mechanic: ${state.mechanic}`, clear: nav({ mechanic: null }) });
   if (state.buildType) chips.push({ key: 'buildType', label: `Build: ${state.buildType}`, clear: nav({ buildType: null }) });

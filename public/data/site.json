@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T05:15:17.761Z",
+  "generatedAt": "2026-12-30T09:40:53.020Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -39,6 +39,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -60,9 +69,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Spatula Stack",
       "familyKey": "Spatula Stack",
       "stageDate": "2026-10-27",
@@ -107,6 +113,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -128,9 +143,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Wax Pop",
       "familyKey": "Wax Pop",
       "stageDate": "2026-10-27",
@@ -168,6 +180,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "Pumpkin carving (as described on the itch page).",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -189,9 +210,6 @@
       "mechanic": "Pumpkin carving (as described on the itch page).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Lantern Cut",
       "familyKey": "Lantern Cut",
       "stageDate": "2026-12-06",
@@ -229,6 +247,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -250,9 +277,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Trick-or-Treat Run",
       "familyKey": "Trick-or-Treat Run",
       "stageDate": "2026-10-27",
@@ -290,6 +314,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -311,9 +344,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Ice Crush Harbor",
       "familyKey": "Ice Crush Harbor",
       "stageDate": "2026-10-26",
@@ -351,6 +381,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -372,9 +411,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Porch Lights",
       "familyKey": "Porch Lights",
       "stageDate": "2026-10-27",
@@ -419,6 +455,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "Managing and sorting packages in a delivery warehouse (Package Line brief); later rework focused on packing boxes (rules were called confusing on 3 Nov 2026).",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -440,9 +485,6 @@
       "mechanic": "Managing and sorting packages in a delivery warehouse (Package Line brief); later rework focused on packing boxes (rules were called confusing on 3 Nov 2026).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Pack & Ship",
       "familyKey": "Pack & Ship",
       "stageDate": "2026-11-03",
@@ -487,6 +529,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "Parking-spot / first-floor / elevator layout (from Zaigham's 27 Oct 2026 visual-confusion note).",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -508,9 +559,6 @@
       "mechanic": "Parking-spot / first-floor / elevator layout (from Zaigham's 27 Oct 2026 visual-confusion note).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Lane Lock",
       "familyKey": "Lane Lock",
       "stageDate": "2026-10-27",
@@ -555,6 +603,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "Bubbles fall under gravity and are steered into hoops with fans; fans should be clearly visible (2.5D with wind streaks); place a fan anywhere by dragging; a fan remover was requested; balloon/bubble path was not to be shown.",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -576,9 +633,6 @@
       "mechanic": "Bubbles fall under gravity and are steered into hoops with fans; fans should be clearly visible (2.5D with wind streaks); place a fan anywhere by dragging; a fan remover was requested; balloon/bubble path was not to be shown.",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Breeze Pop",
       "familyKey": "Breeze Pop",
       "stageDate": "2026-10-27",
@@ -616,6 +670,15 @@
       "genreRaw": "Casual puzzle / packing",
       "mechanicRaw": "Tetris-style packing with glass and cushion constraints; pack so the lid can close.",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "goodPotential": false,
@@ -637,9 +700,6 @@
       "mechanic": "Tetris-style packing with glass and cushion constraints; pack so the lid can close.",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Suitcase Close",
       "familyKey": "Suitcase Close",
       "stageDate": "2026-12-06",
@@ -684,6 +744,15 @@
       "genreRaw": "Casual puzzle / packing",
       "mechanicRaw": "Same packing rules as V1, plus a shelf area so placed items can be taken back out of the bag; items should read as hard, soft, or fragile by look.",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "goodPotential": false,
@@ -705,9 +774,6 @@
       "mechanic": "Same packing rules as V1, plus a shelf area so placed items can be taken back out of the bag; items should read as hard, soft, or fragile by look.",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Suitcase Close",
       "familyKey": "Suitcase Close",
       "stageDate": "2026-12-06",
@@ -752,6 +818,17 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "Row-and-column shift / match: swipe to make whole lines one colour. Abdul Razaq Ali described it as a simplified Rubik's Cube merged with match-three, solving a single side by swiping rows. After the 20 Nov 2026 meeting, Xuléman wanted staged clears that shrink the grid, breaking the puzzle into smaller parts, and a layout that shuffles on retry.",
       "madeByRaw": "Both",
+      "ownersRaw": "Both",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham",
+        "Muhammad Salman"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham",
+        "Muhammad Salman"
+      ],
       "itchAccount": "mohammadsalman",
       "status": "Green Lit",
       "goodPotential": false,
@@ -781,10 +858,6 @@
       "mechanic": "Row-and-column shift / match: swipe to make whole lines one colour. Abdul Razaq Ali described it as a simplified Rubik's Cube merged with match-three, solving a single side by swiping rows. After the 20 Nov 2026 meeting, Xuléman wanted staged clears that shrink the grid, breaking the puzzle into smaller parts, and a layout that shuffles on retry.",
       "genreDerived": false,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham",
-        "Mohammad Salman"
-      ],
       "nameFamilyKey": "Cookie Shift",
       "familyKey": "Cookie Shift",
       "stageDate": "2026-12-06",
@@ -900,6 +973,17 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "V1 swipe-to-match lines, plus: rainbow cookie (counts as any colour for a 3+ tile line) introduced at L8; locked cookies (free when an adjacent line clears) at L13; one-directional row/column at L18. Elements are introduced there and sprinkled later, not required in every later level. Blocked swipes shake and cost no move.",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "Suleman Javaid",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [
+        "Suleman Javaid"
+      ],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Green Lit",
       "goodPotential": false,
@@ -921,9 +1005,6 @@
       "mechanic": "V1 swipe-to-match lines, plus: rainbow cookie (counts as any colour for a 3+ tile line) introduced at L8; locked cookies (free when an adjacent line clears) at L13; one-directional row/column at L18. Elements are introduced there and sprinkled later, not required in every later level. Blocked swipes shake and cost no move.",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Cookie Shift",
       "familyKey": "Cookie Shift",
       "stageDate": "2026-12-06",
@@ -968,6 +1049,15 @@
       "genreRaw": "Arcade / hybrid-casual (paddle)",
       "mechanicRaw": "Arcade paddle with real physics: army marches at your paddle/shield; bounce the ball back (no catching); balls increase; hitting units and the castle; sawtooth difficulty. Remake of the original at https://razzaq94.itch.io/army-breaker.",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67; razzaq94",
       "status": "Shelved",
       "goodPotential": false,
@@ -991,9 +1081,6 @@
       "mechanic": "Arcade paddle with real physics: army marches at your paddle/shield; bounce the ball back (no catching); balls increase; hitting units and the castle; sawtooth difficulty. Remake of the original at https://razzaq94.itch.io/army-breaker.",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Army Breaker",
       "familyKey": "Army Breaker",
       "stageDate": "2026-12-06",
@@ -1048,6 +1135,17 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "Freeze flowing water into stepping stones; fluid simulation requested for all water; 20-level campaign.",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "Sharjeel Hussain",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [
+        "Sharjeel Hussain"
+      ],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "goodPotential": false,
@@ -1069,9 +1167,6 @@
       "mechanic": "Freeze flowing water into stepping stones; fluid simulation requested for all water; 20-level campaign.",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Frostworks",
       "familyKey": "Frostworks",
       "stageDate": "2026-12-06",
@@ -1109,6 +1204,15 @@
       "genreRaw": "",
       "mechanicRaw": "Sinking lily-pad puzzles; catch flies and find your way home (from the itch tagline only).",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "goodPotential": false,
@@ -1130,9 +1234,6 @@
       "mechanic": "Sinking lily-pad puzzles; catch flies and find your way home (from the itch tagline only).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Lily Hop",
       "familyKey": "Lily Hop",
       "stageDate": "2026-12-06",
@@ -1170,6 +1271,15 @@
       "genreRaw": "Casual puzzle / packing",
       "mechanicRaw": "3D rebuild of Suitcase Close V2 with a cargo-container / truck theme. Hard, soft and fragile box rules; drop from the top (aim, then drop; pieces do not fall on their own). Delivery stops and a balance bar. Only a box with nothing on top can be taken out to the shelf. Balance later set to start at level 11 with its own tutorial; tap-to-turn and double-tap-to-tip added.",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "mundaneresearcher67",
       "status": "Iterate",
       "goodPotential": false,
@@ -1191,9 +1301,6 @@
       "mechanic": "3D rebuild of Suitcase Close V2 with a cargo-container / truck theme. Hard, soft and fragile box rules; drop from the top (aim, then drop; pieces do not fall on their own). Delivery stops and a balance bar. Only a box with nothing on top can be taken out to the shelf. Balance later set to start at level 11 with its own tutorial; tap-to-turn and double-tap-to-tip added.",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Cargo Tetris 3D",
       "familyKey": "Cargo Tetris 3D",
       "stageDate": "2026-12-06",
@@ -1231,6 +1338,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "",
       "status": "Green Lit",
       "goodPotential": false,
@@ -1250,9 +1366,6 @@
       "mechanic": "Packing",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Bloom Guard",
       "familyKey": "Bloom Guard",
       "stageDate": "2026-11-17",
@@ -1277,6 +1390,15 @@
       "genreRaw": "Casual puzzle (concept)",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "",
       "status": "New Proposal",
       "goodPotential": false,
@@ -1296,9 +1418,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Orbit Escape",
       "familyKey": "Orbit Escape",
       "stageDate": "2026-12-02",
@@ -1323,6 +1442,15 @@
       "genreRaw": "Casual puzzle (concept)",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "",
       "status": "New Proposal",
       "goodPotential": false,
@@ -1342,9 +1470,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Orbit Order",
       "familyKey": "Orbit Order",
       "stageDate": "2026-12-02",
@@ -1369,6 +1494,15 @@
       "genreRaw": "Casual puzzle (concept)",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "",
       "status": "New Proposal",
       "goodPotential": false,
@@ -1388,9 +1522,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Star Trail",
       "familyKey": "Star Trail",
       "stageDate": "2026-12-02",
@@ -1415,6 +1546,15 @@
       "genreRaw": "Casual puzzle (concept)",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "",
       "status": "New Proposal",
       "goodPotential": false,
@@ -1434,9 +1574,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Kaleido Fit",
       "familyKey": "Kaleido Fit",
       "stageDate": "2026-12-02",
@@ -1461,6 +1598,15 @@
       "genreRaw": "Casual puzzle (concept)",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "",
       "status": "New Proposal",
       "goodPotential": false,
@@ -1480,9 +1626,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Clockwork Lock",
       "familyKey": "Clockwork Lock",
       "stageDate": "2026-12-02",
@@ -1507,6 +1650,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Osama",
+      "ownersRaw": "Osama",
+      "contributorsRaw": "",
+      "owners": [
+        "Osama"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Osama"
+      ],
       "itchAccount": "osama-ts",
       "status": "Shelved",
       "goodPotential": false,
@@ -1528,9 +1680,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Osama"
-      ],
       "nameFamilyKey": "Domino Gap",
       "familyKey": "Domino Gap",
       "stageDate": "2026-12-06",
@@ -1581,6 +1730,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -1602,9 +1760,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Shadow Fit",
       "familyKey": "Shadow Fit",
       "stageDate": "2026-10-18",
@@ -1642,6 +1797,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Saad Aamir",
+      "ownersRaw": "Saad Aamir",
+      "contributorsRaw": "",
+      "owners": [
+        "Saad Aamir"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Saad Aamir"
+      ],
       "itchAccount": "saad-ts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -1663,9 +1827,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Saad Aamir"
-      ],
       "nameFamilyKey": "Crowd Fold",
       "familyKey": "Crowd Fold",
       "stageDate": "2026-10-18",
@@ -1703,6 +1864,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmed",
+      "ownersRaw": "Ahmed",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmed"
+      ],
       "itchAccount": "ahmed-ts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -1724,9 +1894,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmed"
-      ],
       "nameFamilyKey": "Shadow Fit 3D",
       "familyKey": "Shadow Fit 3D",
       "stageDate": "2026-10-18",
@@ -1764,6 +1931,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -1785,9 +1961,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Perspective Puzzle",
       "familyKey": "Perspective Puzzle",
       "stageDate": "2026-10-18",
@@ -1825,6 +1998,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmad Mujahid Hussain",
+      "ownersRaw": "Ahmad Mujahid Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -1846,9 +2028,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmad Mujahid Hussain"
-      ],
       "nameFamilyKey": "Pufflink",
       "familyKey": "Pufflink",
       "stageDate": "2026-10-19",
@@ -1886,6 +2065,15 @@
       "genreRaw": "",
       "mechanicRaw": "Hold-to-interact balloons that are large and fill the screen (from Tester's early read).",
       "madeByRaw": "Hafiz Airash",
+      "ownersRaw": "Hafiz Airash",
+      "contributorsRaw": "",
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hafiz Airash"
+      ],
       "itchAccount": "hafiz-airash",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -1907,9 +2095,6 @@
       "mechanic": "Hold-to-interact balloons that are large and fill the screen (from Tester's early read).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hafiz Airash"
-      ],
       "nameFamilyKey": "Balloon Garden",
       "familyKey": "Balloon Garden",
       "stageDate": "2026-10-19",
@@ -1947,6 +2132,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "",
       "madeByRaw": "Sheryar Javed",
+      "ownersRaw": "Sheryar Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sheryar Javed"
+      ],
       "itchAccount": "003zeus",
       "status": "Shelved",
       "goodPotential": false,
@@ -1968,9 +2162,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sheryar Javed"
-      ],
       "nameFamilyKey": "Cogtune",
       "familyKey": "Cogtune",
       "stageDate": "2026-12-06",
@@ -2015,6 +2206,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sheryar Javed",
+      "ownersRaw": "Sheryar Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sheryar Javed"
+      ],
       "itchAccount": "003zeus",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -2036,9 +2236,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sheryar Javed"
-      ],
       "nameFamilyKey": "Kibimon",
       "familyKey": "Kibimon",
       "stageDate": "2026-10-20",
@@ -2083,6 +2280,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Abdus Sami",
+      "ownersRaw": "Abdus Sami",
+      "contributorsRaw": "",
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Abdus Sami"
+      ],
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -2104,9 +2310,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Abdus Sami"
-      ],
       "nameFamilyKey": "Busted",
       "familyKey": "Busted",
       "stageDate": "2026-10-23",
@@ -2144,6 +2347,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Abdus Sami",
+      "ownersRaw": "Abdus Sami",
+      "contributorsRaw": "",
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Abdus Sami"
+      ],
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -2165,9 +2377,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Abdus Sami"
-      ],
       "nameFamilyKey": "Table Trouble",
       "familyKey": "Table Trouble",
       "stageDate": "2026-10-23",
@@ -2205,6 +2414,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Fahad Shahbaz",
+      "ownersRaw": "Fahad Shahbaz",
+      "contributorsRaw": "",
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
       "itchAccount": "fahadshahbaz",
       "status": "Shelved",
       "goodPotential": false,
@@ -2226,9 +2444,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Fahad Shahbaz"
-      ],
       "nameFamilyKey": "Loop Cat",
       "familyKey": "Loop Cat",
       "stageDate": "2026-12-06",
@@ -2273,6 +2488,15 @@
       "genreRaw": "Physics / hybrid-casual",
       "mechanicRaw": "Blowing balls with a blower; colour play with physics (Tester first failed it because it felt like skill play; Voodoo still liked the feel at one point, then later rejected the concept).",
       "madeByRaw": "Ahmad Mujahid Hussain",
+      "ownersRaw": "Ahmad Mujahid Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Shelved",
       "goodPotential": false,
@@ -2294,9 +2518,6 @@
       "mechanic": "Blowing balls with a blower; colour play with physics (Tester first failed it because it felt like skill play; Voodoo still liked the feel at one point, then later rejected the concept).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmad Mujahid Hussain"
-      ],
       "nameFamilyKey": "Vibe Drop",
       "familyKey": "Vibe Drop",
       "stageDate": "2026-12-06",
@@ -2334,6 +2555,15 @@
       "genreRaw": "Physics / casual",
       "mechanicRaw": "Pool-table-style play with a cue ball (from the 2 Nov 2026 paste).",
       "madeByRaw": "Hassaan Mustafa",
+      "ownersRaw": "Hassaan Mustafa",
+      "contributorsRaw": "",
+      "owners": [
+        "Hassaan Mustafa"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hassaan Mustafa"
+      ],
       "itchAccount": "mmustafatecshieldio",
       "status": "Shelved",
       "goodPotential": false,
@@ -2355,9 +2585,6 @@
       "mechanic": "Pool-table-style play with a cue ball (from the 2 Nov 2026 paste).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hassaan Mustafa"
-      ],
       "nameFamilyKey": "Balloon Pop",
       "familyKey": "Balloon Pop",
       "stageDate": "2026-12-06",
@@ -2402,6 +2629,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Nouman Amjad",
+      "ownersRaw": "Nouman Amjad",
+      "contributorsRaw": "",
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Nouman Amjad"
+      ],
       "itchAccount": "noumantec; razzaq94",
       "status": "Shelved",
       "goodPotential": false,
@@ -2426,9 +2662,6 @@
       "mechanic": "Packing",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Nouman Amjad"
-      ],
       "nameFamilyKey": "Splash Chain",
       "familyKey": "Splash Chain",
       "stageDate": "2026-12-06",
@@ -2494,6 +2727,15 @@
       "genreRaw": "Casual puzzle",
       "mechanicRaw": "Spill / colours filling the nearest cell in order; different colours can block each other (from Developer 18 Oct 2026 tutorial notes on a spill game being built to present to Voodoo — likely this title, not independently labelled in that one line).",
       "madeByRaw": "Raheel Javed",
+      "ownersRaw": "Raheel Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Raheel Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Raheel Javed"
+      ],
       "itchAccount": "raheelts",
       "status": "Shelved",
       "goodPotential": false,
@@ -2515,9 +2757,6 @@
       "mechanic": "Spill / colours filling the nearest cell in order; different colours can block each other (from Developer 18 Oct 2026 tutorial notes on a spill game being built to present to Voodoo — likely this title, not independently labelled in that one line).",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Raheel Javed"
-      ],
       "nameFamilyKey": "Paint Spill",
       "familyKey": "Paint Spill",
       "stageDate": "2026-12-06",
@@ -2562,6 +2801,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Raheel Javed",
+      "ownersRaw": "Raheel Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Raheel Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Raheel Javed"
+      ],
       "itchAccount": "raheelts",
       "status": "Shelved",
       "goodPotential": false,
@@ -2583,9 +2831,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Raheel Javed"
-      ],
       "nameFamilyKey": "Tuft It",
       "familyKey": "Tuft It",
       "stageDate": "2026-12-06",
@@ -2630,6 +2875,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Raheel Javed",
+      "ownersRaw": "Raheel Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Raheel Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Raheel Javed"
+      ],
       "itchAccount": "raheelts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -2651,9 +2905,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Raheel Javed"
-      ],
       "nameFamilyKey": "Stitch Story",
       "familyKey": "Stitch Story",
       "stageDate": "2026-10-19",
@@ -2691,6 +2942,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmad Mujahid Hussain",
+      "ownersRaw": "Ahmad Mujahid Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Shelved",
       "goodPotential": false,
@@ -2712,9 +2972,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmad Mujahid Hussain"
-      ],
       "nameFamilyKey": "Rinse Lab",
       "familyKey": "Rinse Lab",
       "stageDate": null,
@@ -2752,6 +3009,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmad Mujahid Hussain",
+      "ownersRaw": "Ahmad Mujahid Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Shelved",
       "goodPotential": false,
@@ -2773,9 +3039,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmad Mujahid Hussain"
-      ],
       "nameFamilyKey": "Cannon Car Paint",
       "familyKey": "Cannon Car Paint",
       "stageDate": null,
@@ -2820,6 +3083,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ammar Ali",
+      "ownersRaw": "Ammar Ali",
+      "contributorsRaw": "",
+      "owners": [
+        "Ammar Ali"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ammar Ali"
+      ],
       "itchAccount": "ammarts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -2841,9 +3113,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ammar Ali"
-      ],
       "nameFamilyKey": "Sweet Rescue",
       "familyKey": "Sweet Rescue",
       "stageDate": "2026-11-04",
@@ -2881,6 +3150,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -2902,9 +3180,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "FlipSide",
       "familyKey": "FlipSide",
       "stageDate": "2026-11-18",
@@ -2942,6 +3217,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Fahad Shahbaz",
+      "ownersRaw": "Fahad Shahbaz",
+      "contributorsRaw": "",
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -2963,9 +3247,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Fahad Shahbaz"
-      ],
       "nameFamilyKey": "Timber Spillway",
       "familyKey": "Timber Spillway",
       "stageDate": "2026-12-06",
@@ -3010,6 +3291,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -3031,9 +3321,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Raft Up",
       "familyKey": "Raft Up",
       "stageDate": "2026-12-06",
@@ -3071,6 +3358,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sheryar Javed",
+      "ownersRaw": "Sheryar Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sheryar Javed"
+      ],
       "itchAccount": "003zeus",
       "status": "Shelved",
       "goodPotential": false,
@@ -3092,9 +3388,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sheryar Javed"
-      ],
       "nameFamilyKey": "Slice & Settle",
       "familyKey": "Slice & Settle",
       "stageDate": "2026-12-06",
@@ -3145,6 +3438,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmed",
+      "ownersRaw": "Ahmed",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmed"
+      ],
       "itchAccount": "ahmed-ts",
       "status": "Shelved",
       "goodPotential": false,
@@ -3169,9 +3471,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmed"
-      ],
       "nameFamilyKey": "Chameleon Escape",
       "familyKey": "Chameleon Escape",
       "stageDate": "2026-12-06",
@@ -3242,6 +3541,17 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
+      "ownersRaw": "Zaigham",
+      "contributorsRaw": "Suleman Javaid",
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [
+        "Suleman Javaid"
+      ],
+      "madeBy": [
+        "Zaigham"
+      ],
       "itchAccount": "",
       "status": "Green Lit",
       "goodPotential": false,
@@ -3267,9 +3577,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Zaigham"
-      ],
       "nameFamilyKey": "Cookie Shift V5 (APK)",
       "familyKey": "Cookie Shift V5 (APK)",
       "stageDate": "2026-12-06",
@@ -3345,6 +3652,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Hafiz Airash",
+      "ownersRaw": "Hafiz Airash",
+      "contributorsRaw": "",
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hafiz Airash"
+      ],
       "itchAccount": "hafiz-airash",
       "status": "Green Lit",
       "goodPotential": false,
@@ -3366,9 +3682,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hafiz Airash"
-      ],
       "nameFamilyKey": "Petal Turn",
       "familyKey": "Petal Turn",
       "stageDate": "2026-12-06",
@@ -3413,6 +3726,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Fahad Shahbaz",
+      "ownersRaw": "Fahad Shahbaz",
+      "contributorsRaw": "",
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
       "itchAccount": "fahadshahbaz",
       "status": "Green Lit",
       "goodPotential": false,
@@ -3434,9 +3756,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Fahad Shahbaz"
-      ],
       "nameFamilyKey": "Siren Rush",
       "familyKey": "Siren Rush",
       "stageDate": "2026-12-06",
@@ -3487,6 +3806,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Hafiz Airash",
+      "ownersRaw": "Hafiz Airash",
+      "contributorsRaw": "",
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hafiz Airash"
+      ],
       "itchAccount": "hafiz-airash",
       "status": "Green Lit",
       "goodPotential": false,
@@ -3508,9 +3836,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hafiz Airash"
-      ],
       "nameFamilyKey": "Popfinity",
       "familyKey": "Popfinity",
       "stageDate": "2026-12-06",
@@ -3555,6 +3880,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Muhammad Salman",
+      "ownersRaw": "Muhammad Salman",
+      "contributorsRaw": "",
+      "owners": [
+        "Muhammad Salman"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Muhammad Salman"
+      ],
       "itchAccount": "mohammadsalman",
       "status": "Iterate",
       "goodPotential": false,
@@ -3576,9 +3910,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Muhammad Salman"
-      ],
       "nameFamilyKey": "Snacky Zoo",
       "familyKey": "Snacky Zoo",
       "stageDate": "2026-12-06",
@@ -3623,6 +3954,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Haris Warraich",
+      "ownersRaw": "Haris Warraich",
+      "contributorsRaw": "",
+      "owners": [
+        "Haris Warraich"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Haris Warraich"
+      ],
       "itchAccount": "techaris",
       "status": "Shelved",
       "goodPotential": false,
@@ -3644,9 +3984,6 @@
       "mechanic": "Hop / movement",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Haris Warraich"
-      ],
       "nameFamilyKey": "Hop Hop",
       "familyKey": "Hop Hop",
       "stageDate": "2026-12-06",
@@ -3697,6 +4034,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Hafiz Airash",
+      "ownersRaw": "Hafiz Airash",
+      "contributorsRaw": "",
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hafiz Airash"
+      ],
       "itchAccount": "hafiz-airash",
       "status": "Shelved",
       "goodPotential": false,
@@ -3718,9 +4064,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hafiz Airash"
-      ],
       "nameFamilyKey": "Picture Turn Puzzle",
       "familyKey": "Picture Turn Puzzle",
       "stageDate": "2026-12-06",
@@ -3765,6 +4108,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ammar Ali",
+      "ownersRaw": "Ammar Ali",
+      "contributorsRaw": "",
+      "owners": [
+        "Ammar Ali"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ammar Ali"
+      ],
       "itchAccount": "ammarts",
       "status": "Shelved",
       "goodPotential": false,
@@ -3786,9 +4138,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ammar Ali"
-      ],
       "nameFamilyKey": "Hex Exit",
       "familyKey": "Hex Exit",
       "stageDate": "2026-12-06",
@@ -3839,6 +4188,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Shelved",
       "goodPotential": false,
@@ -3860,9 +4218,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Cookie Shift V3 (Salman itch)",
       "familyKey": "Cookie Shift V3 (Salman itch)",
       "stageDate": "2026-12-06",
@@ -3907,6 +4262,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Shelved",
       "goodPotential": false,
@@ -3928,9 +4292,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Cookie Shift",
       "familyKey": "Cookie Shift",
       "stageDate": "2026-12-06",
@@ -3981,6 +4342,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sheryar Javed",
+      "ownersRaw": "Sheryar Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sheryar Javed"
+      ],
       "itchAccount": "003zeus",
       "status": "Shelved",
       "goodPotential": false,
@@ -4002,9 +4372,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sheryar Javed"
-      ],
       "nameFamilyKey": "Sum Trail",
       "familyKey": "Sum Trail",
       "stageDate": "2026-12-06",
@@ -4049,6 +4416,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Mohsin Zulfiqar",
+      "ownersRaw": "Mohsin Zulfiqar",
+      "contributorsRaw": "",
+      "owners": [
+        "Mohsin Zulfiqar"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Mohsin Zulfiqar"
+      ],
       "itchAccount": "mohsin-zulfiqar",
       "status": "Shelved",
       "goodPotential": false,
@@ -4070,9 +4446,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Mohsin Zulfiqar"
-      ],
       "nameFamilyKey": "Sum Snap",
       "familyKey": "Sum Snap",
       "stageDate": "2026-12-06",
@@ -4117,6 +4490,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Mohsin Zulfiqar",
+      "ownersRaw": "Mohsin Zulfiqar",
+      "contributorsRaw": "",
+      "owners": [
+        "Mohsin Zulfiqar"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Mohsin Zulfiqar"
+      ],
       "itchAccount": "mohsin-zulfiqar",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -4138,9 +4520,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Mohsin Zulfiqar"
-      ],
       "nameFamilyKey": "Hachling Eggs",
       "familyKey": "Hachling Eggs",
       "stageDate": "2026-12-06",
@@ -4178,6 +4557,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Abdul Wahab",
+      "ownersRaw": "Abdul Wahab",
+      "contributorsRaw": "",
+      "owners": [
+        "Abdul Wahab"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Abdul Wahab"
+      ],
       "itchAccount": "abdul-whab",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -4199,9 +4587,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Abdul Wahab"
-      ],
       "nameFamilyKey": "Tangled Lights",
       "familyKey": "Tangled Lights",
       "stageDate": "2026-12-06",
@@ -4246,6 +4631,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -4267,9 +4661,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Sugar Drop",
       "familyKey": "Sugar Drop",
       "stageDate": "2026-12-06",
@@ -4307,6 +4698,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -4328,9 +4728,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Gummy Trail",
       "familyKey": "Gummy Trail",
       "stageDate": "2026-12-06",
@@ -4368,6 +4765,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Hafiz Airash",
+      "ownersRaw": "Hafiz Airash",
+      "contributorsRaw": "",
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hafiz Airash"
+      ],
       "itchAccount": "hafiz-airash",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -4389,9 +4795,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hafiz Airash"
-      ],
       "nameFamilyKey": "Stack Down",
       "familyKey": "Stack Down",
       "stageDate": "2026-12-06",
@@ -4436,6 +4839,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Mohsin Zulfiqar",
+      "ownersRaw": "Mohsin Zulfiqar",
+      "contributorsRaw": "",
+      "owners": [
+        "Mohsin Zulfiqar"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Mohsin Zulfiqar"
+      ],
       "itchAccount": "mohsin-zulfiqar",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -4457,9 +4869,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Mohsin Zulfiqar"
-      ],
       "nameFamilyKey": "Puzzle Fit",
       "familyKey": "Puzzle Fit",
       "stageDate": "2026-12-06",
@@ -4510,6 +4919,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sheryar Javed",
+      "ownersRaw": "Sheryar Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sheryar Javed"
+      ],
       "itchAccount": "003zeus",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -4531,9 +4949,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sheryar Javed"
-      ],
       "nameFamilyKey": "Bead Break",
       "familyKey": "Bead Break",
       "stageDate": "2026-12-06",
@@ -4578,6 +4993,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Unknown",
+      "ownersRaw": "Unknown",
+      "contributorsRaw": "",
+      "owners": [
+        "Unknown"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Unknown"
+      ],
       "itchAccount": "",
       "status": "To Validate",
       "goodPotential": false,
@@ -4599,9 +5023,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Unknown"
-      ],
       "nameFamilyKey": "Cookie Shift Classic",
       "familyKey": "Cookie Shift Classic",
       "stageDate": "2026-12-06",
@@ -4647,6 +5068,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Unknown",
+      "ownersRaw": "Unknown",
+      "contributorsRaw": "",
+      "owners": [
+        "Unknown"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Unknown"
+      ],
       "itchAccount": "",
       "status": "To Validate",
       "goodPotential": false,
@@ -4668,9 +5098,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Unknown"
-      ],
       "nameFamilyKey": "Cookie Shift Saturated",
       "familyKey": "Cookie Shift Saturated",
       "stageDate": "2026-12-06",
@@ -4716,6 +5143,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Unknown",
+      "ownersRaw": "Unknown",
+      "contributorsRaw": "",
+      "owners": [
+        "Unknown"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Unknown"
+      ],
       "itchAccount": "",
       "status": "To Validate",
       "goodPotential": false,
@@ -4737,9 +5173,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Unknown"
-      ],
       "nameFamilyKey": "Cookie Shift Super",
       "familyKey": "Cookie Shift Super",
       "stageDate": "2026-12-06",
@@ -4785,6 +5218,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Haris Warraich",
+      "ownersRaw": "Haris Warraich",
+      "contributorsRaw": "",
+      "owners": [
+        "Haris Warraich"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Haris Warraich"
+      ],
       "itchAccount": "techaris",
       "status": "Iterate",
       "goodPotential": false,
@@ -4808,9 +5250,6 @@
       "mechanic": "Hop / movement",
       "genreDerived": false,
       "mechanicDerived": true,
-      "madeBy": [
-        "Haris Warraich"
-      ],
       "nameFamilyKey": "Hop Hop",
       "familyKey": "Hop Hop",
       "stageDate": "2026-12-06",
@@ -4871,6 +5310,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Hafiz Airash",
+      "ownersRaw": "Hafiz Airash",
+      "contributorsRaw": "",
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hafiz Airash"
+      ],
       "itchAccount": "hafiz-airash",
       "status": "Iterate",
       "goodPotential": false,
@@ -4892,9 +5340,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hafiz Airash"
-      ],
       "nameFamilyKey": "Petal Turn",
       "familyKey": "Petal Turn",
       "stageDate": "2026-12-06",
@@ -4939,6 +5384,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Muhammad Salman",
+      "ownersRaw": "Muhammad Salman",
+      "contributorsRaw": "",
+      "owners": [
+        "Muhammad Salman"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Muhammad Salman"
+      ],
       "itchAccount": "mohammadsalman",
       "status": "Iterate",
       "goodPotential": false,
@@ -4960,9 +5414,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Muhammad Salman"
-      ],
       "nameFamilyKey": "Snacky Zoo",
       "familyKey": "Snacky Zoo",
       "stageDate": "2026-12-06",
@@ -5007,6 +5458,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5028,9 +5488,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Magnet Lab",
       "familyKey": "Magnet Lab",
       "stageDate": "2026-10-13",
@@ -5075,6 +5532,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Abdul Wahab",
+      "ownersRaw": "Abdul Wahab",
+      "contributorsRaw": "",
+      "owners": [
+        "Abdul Wahab"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Abdul Wahab"
+      ],
       "itchAccount": "abdul-whab",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5096,9 +5562,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Abdul Wahab"
-      ],
       "nameFamilyKey": "Starsling",
       "familyKey": "Starsling",
       "stageDate": "2026-10-13",
@@ -5143,6 +5606,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5164,9 +5636,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Morph and Fit",
       "familyKey": "Morph and Fit",
       "stageDate": "2026-10-14",
@@ -5211,6 +5680,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5232,9 +5710,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Pocket Bloom2",
       "familyKey": "Pocket Bloom2",
       "stageDate": "2026-10-14",
@@ -5279,6 +5754,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5300,9 +5784,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Pocket Bloom",
       "familyKey": "Pocket Bloom",
       "stageDate": "2026-10-14",
@@ -5347,6 +5828,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5368,9 +5858,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Frost and Fold",
       "familyKey": "Frost and Fold",
       "stageDate": "2026-10-14",
@@ -5415,6 +5902,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5436,9 +5932,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "THREAD & SHADOW",
       "familyKey": "THREAD & SHADOW",
       "stageDate": "2026-10-14",
@@ -5483,6 +5976,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5504,9 +6006,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Shadow Shift 2",
       "familyKey": "Shadow Shift 2",
       "stageDate": "2026-10-14",
@@ -5551,6 +6050,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5572,9 +6080,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Shadow Shift",
       "familyKey": "Shadow Shift",
       "stageDate": "2026-10-14",
@@ -5619,6 +6124,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5640,9 +6154,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Shapes",
       "familyKey": "Shapes",
       "stageDate": "2026-10-14",
@@ -5687,6 +6198,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sheryar Javed",
+      "ownersRaw": "Sheryar Javed",
+      "contributorsRaw": "",
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sheryar Javed"
+      ],
       "itchAccount": "003zeus",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5708,9 +6228,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sheryar Javed"
-      ],
       "nameFamilyKey": "ESCAPEMENT",
       "familyKey": "ESCAPEMENT",
       "stageDate": "2026-10-15",
@@ -5755,6 +6272,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Suleman Javaid",
+      "ownersRaw": "Suleman Javaid",
+      "contributorsRaw": "",
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Suleman Javaid"
+      ],
       "itchAccount": "salman-javaid15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5776,9 +6302,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Suleman Javaid"
-      ],
       "nameFamilyKey": "Ripple Rush",
       "familyKey": "Ripple Rush",
       "stageDate": "2026-10-15",
@@ -5823,6 +6346,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5844,9 +6376,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Atomix",
       "familyKey": "Atomix",
       "stageDate": "2026-10-15",
@@ -5891,6 +6420,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5912,9 +6450,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Jelly bounce bite",
       "familyKey": "Jelly bounce bite",
       "stageDate": "2026-10-15",
@@ -5959,6 +6494,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Abdus Sami",
+      "ownersRaw": "Abdus Sami",
+      "contributorsRaw": "",
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Abdus Sami"
+      ],
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -5980,9 +6524,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Abdus Sami"
-      ],
       "nameFamilyKey": "Glass Loop",
       "familyKey": "Glass Loop",
       "stageDate": "2026-10-16",
@@ -6027,6 +6568,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Nouman Amjad",
+      "ownersRaw": "Nouman Amjad",
+      "contributorsRaw": "",
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Nouman Amjad"
+      ],
       "itchAccount": "noumantec",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6048,9 +6598,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Nouman Amjad"
-      ],
       "nameFamilyKey": "Splash Chain Aqua",
       "familyKey": "Splash Chain Aqua",
       "stageDate": "2026-11-04",
@@ -6095,6 +6642,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Osama",
+      "ownersRaw": "Osama",
+      "contributorsRaw": "",
+      "owners": [
+        "Osama"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Osama"
+      ],
       "itchAccount": "osama-ts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6116,9 +6672,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Osama"
-      ],
       "nameFamilyKey": "Domino Gap",
       "familyKey": "Domino Gap",
       "stageDate": "2026-11-19",
@@ -6163,6 +6716,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Haris Warraich",
+      "ownersRaw": "Haris Warraich",
+      "contributorsRaw": "",
+      "owners": [
+        "Haris Warraich"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Haris Warraich"
+      ],
       "itchAccount": "techaris",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6184,9 +6746,6 @@
       "mechanic": "Packing",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Haris Warraich"
-      ],
       "nameFamilyKey": "Suitcase Story",
       "familyKey": "Suitcase Story",
       "stageDate": "2026-11-19",
@@ -6231,6 +6790,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Fahad Shahbaz",
+      "ownersRaw": "Fahad Shahbaz",
+      "contributorsRaw": "",
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6252,9 +6820,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Fahad Shahbaz"
-      ],
       "nameFamilyKey": "Switchback Post",
       "familyKey": "Switchback Post",
       "stageDate": "2026-11-25",
@@ -6299,6 +6864,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Fahad Shahbaz",
+      "ownersRaw": "Fahad Shahbaz",
+      "contributorsRaw": "",
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6320,9 +6894,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Fahad Shahbaz"
-      ],
       "nameFamilyKey": "Slide Fit",
       "familyKey": "Slide Fit",
       "stageDate": "2026-12-03",
@@ -6367,6 +6938,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Nouman Amjad",
+      "ownersRaw": "Nouman Amjad",
+      "contributorsRaw": "",
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Nouman Amjad"
+      ],
       "itchAccount": "noumantec",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6388,9 +6968,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Nouman Amjad"
-      ],
       "nameFamilyKey": "Fuse Fiesta",
       "familyKey": "Fuse Fiesta",
       "stageDate": null,
@@ -6428,6 +7005,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahtasham Abid",
+      "ownersRaw": "Ahtasham Abid",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahtasham Abid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahtasham Abid"
+      ],
       "itchAccount": "ahtasham",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6449,9 +7035,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahtasham Abid"
-      ],
       "nameFamilyKey": "TinyTrafficController",
       "familyKey": "TinyTrafficController",
       "stageDate": null,
@@ -6489,6 +7072,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Hafiz Airash",
+      "ownersRaw": "Hafiz Airash",
+      "contributorsRaw": "",
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Hafiz Airash"
+      ],
       "itchAccount": "hafiz-airash",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6510,9 +7102,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Hafiz Airash"
-      ],
       "nameFamilyKey": "magnet Shape puzzle",
       "familyKey": "magnet Shape puzzle",
       "stageDate": null,
@@ -6550,6 +7139,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmad Mujahid Hussain",
+      "ownersRaw": "Ahmad Mujahid Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6571,9 +7169,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmad Mujahid Hussain"
-      ],
       "nameFamilyKey": "Corner Thief",
       "familyKey": "Corner Thief",
       "stageDate": null,
@@ -6611,6 +7206,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Abdullah",
+      "ownersRaw": "Abdullah",
+      "contributorsRaw": "",
+      "owners": [
+        "Abdullah"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Abdullah"
+      ],
       "itchAccount": "abdullah-ts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6632,9 +7236,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Abdullah"
-      ],
       "nameFamilyKey": "Magnetic Zen Garden",
       "familyKey": "Magnetic Zen Garden",
       "stageDate": null,
@@ -6672,6 +7273,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahtasham Abid",
+      "ownersRaw": "Ahtasham Abid",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahtasham Abid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahtasham Abid"
+      ],
       "itchAccount": "ahtasham",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6693,9 +7303,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahtasham Abid"
-      ],
       "nameFamilyKey": "Petal Drop",
       "familyKey": "Petal Drop",
       "stageDate": null,
@@ -6733,6 +7340,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmed",
+      "ownersRaw": "Ahmed",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmed"
+      ],
       "itchAccount": "ahmed-ts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6754,9 +7370,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmed"
-      ],
       "nameFamilyKey": "Cover The Shape",
       "familyKey": "Cover The Shape",
       "stageDate": null,
@@ -6794,6 +7407,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahtasham Abid",
+      "ownersRaw": "Ahtasham Abid",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahtasham Abid"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahtasham Abid"
+      ],
       "itchAccount": "ahtasham",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6815,9 +7437,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahtasham Abid"
-      ],
       "nameFamilyKey": "POP POP PALS",
       "familyKey": "POP POP PALS",
       "stageDate": null,
@@ -6855,6 +7474,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6876,9 +7504,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "One-Stroke Draw",
       "familyKey": "One-Stroke Draw",
       "stageDate": null,
@@ -6916,6 +7541,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6937,9 +7571,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Maze Card Path",
       "familyKey": "Maze Card Path",
       "stageDate": null,
@@ -6977,6 +7608,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -6998,9 +7638,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Dots And Boxes",
       "familyKey": "Dots And Boxes",
       "stageDate": null,
@@ -7038,6 +7675,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Abdus Sami",
+      "ownersRaw": "Abdus Sami",
+      "contributorsRaw": "",
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Abdus Sami"
+      ],
       "itchAccount": "abdussami15",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7059,9 +7705,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Abdus Sami"
-      ],
       "nameFamilyKey": "Stamp Smash",
       "familyKey": "Stamp Smash",
       "stageDate": null,
@@ -7099,6 +7742,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7120,9 +7772,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Twin couriers",
       "familyKey": "Twin couriers",
       "stageDate": null,
@@ -7160,6 +7809,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmad Mujahid Hussain",
+      "ownersRaw": "Ahmad Mujahid Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7181,9 +7839,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmad Mujahid Hussain"
-      ],
       "nameFamilyKey": "Ghost Train",
       "familyKey": "Ghost Train",
       "stageDate": null,
@@ -7221,6 +7876,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Nouman Amjad",
+      "ownersRaw": "Nouman Amjad",
+      "contributorsRaw": "",
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Nouman Amjad"
+      ],
       "itchAccount": "noumantec",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7242,9 +7906,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Nouman Amjad"
-      ],
       "nameFamilyKey": "Splash Melt",
       "familyKey": "Splash Melt",
       "stageDate": null,
@@ -7282,6 +7943,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7303,9 +7973,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Neon Hoop Rush",
       "familyKey": "Neon Hoop Rush",
       "stageDate": null,
@@ -7343,6 +8010,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7364,9 +8040,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Lantern Lighter",
       "familyKey": "Lantern Lighter",
       "stageDate": null,
@@ -7404,6 +8077,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7425,9 +8107,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Herd Up",
       "familyKey": "Herd Up",
       "stageDate": null,
@@ -7465,6 +8144,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7486,9 +8174,6 @@
       "mechanic": "Packing",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Pack Rat",
       "familyKey": "Pack Rat",
       "stageDate": null,
@@ -7526,6 +8211,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7547,9 +8241,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Dam Breaker",
       "familyKey": "Dam Breaker",
       "stageDate": null,
@@ -7587,6 +8278,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7608,9 +8308,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Avalanche Ridge",
       "familyKey": "Avalanche Ridge",
       "stageDate": null,
@@ -7648,6 +8345,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmad Mujahid Hussain",
+      "ownersRaw": "Ahmad Mujahid Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmad Mujahid Hussain"
+      ],
       "itchAccount": "ahmad-mujahid-hussain",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7669,9 +8375,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmad Mujahid Hussain"
-      ],
       "nameFamilyKey": "Crack Down",
       "familyKey": "Crack Down",
       "stageDate": null,
@@ -7709,6 +8412,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Haris Warraich",
+      "ownersRaw": "Haris Warraich",
+      "contributorsRaw": "",
+      "owners": [
+        "Haris Warraich"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Haris Warraich"
+      ],
       "itchAccount": "techaris",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7730,9 +8442,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Haris Warraich"
-      ],
       "nameFamilyKey": "Sand Spin",
       "familyKey": "Sand Spin",
       "stageDate": null,
@@ -7770,6 +8479,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Fahad Shahbaz",
+      "ownersRaw": "Fahad Shahbaz",
+      "contributorsRaw": "",
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Fahad Shahbaz"
+      ],
       "itchAccount": "fahadshahbaz",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7791,9 +8509,6 @@
       "mechanic": "Grid shift / match",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Fahad Shahbaz"
-      ],
       "nameFamilyKey": "Cookie Shift (Fahad itch)",
       "familyKey": "Cookie Shift (Fahad itch)",
       "stageDate": null,
@@ -7831,6 +8546,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Sharjeel Hussain",
+      "ownersRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Sharjeel Hussain"
+      ],
       "itchAccount": "tecsharjeel",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7852,9 +8576,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Sharjeel Hussain"
-      ],
       "nameFamilyKey": "Blast and Deliver",
       "familyKey": "Blast and Deliver",
       "stageDate": null,
@@ -7892,6 +8613,15 @@
       "genreRaw": "",
       "mechanicRaw": "",
       "madeByRaw": "Ahmed",
+      "ownersRaw": "Ahmed",
+      "contributorsRaw": "",
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
+      "madeBy": [
+        "Ahmed"
+      ],
       "itchAccount": "ahmed-ts",
       "status": "Not Submitted",
       "goodPotential": false,
@@ -7913,9 +8643,6 @@
       "mechanic": "",
       "genreDerived": true,
       "mechanicDerived": true,
-      "madeBy": [
-        "Ahmed"
-      ],
       "nameFamilyKey": "number tile",
       "familyKey": "number tile",
       "stageDate": null,
@@ -10171,6 +10898,10 @@
       "status": "Shelved",
       "representativeId": "VD-014",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -10204,6 +10935,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-087",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -10237,6 +10972,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-115",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -10270,6 +11009,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-030",
       "versionCount": 1,
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
       "madeBy": [
         "Hafiz Airash"
       ],
@@ -10303,6 +11046,10 @@
       "status": "Shelved",
       "representativeId": "VD-037",
       "versionCount": 1,
+      "owners": [
+        "Hassaan Mustafa"
+      ],
+      "contributors": [],
       "madeBy": [
         "Hassaan Mustafa"
       ],
@@ -10336,6 +11083,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-068",
       "versionCount": 1,
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sheryar Javed"
       ],
@@ -10369,6 +11120,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-119",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -10402,6 +11157,10 @@
       "status": "Green Lit",
       "representativeId": "VD-018",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -10435,6 +11194,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-009",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -10468,6 +11231,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-033",
       "versionCount": 1,
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
       "madeBy": [
         "Abdus Sami"
       ],
@@ -10501,6 +11268,10 @@
       "status": "Shelved",
       "representativeId": "VD-043",
       "versionCount": 1,
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
@@ -10534,6 +11305,10 @@
       "status": "Iterate",
       "representativeId": "VD-017",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -10567,6 +11342,10 @@
       "status": "Shelved",
       "representativeId": "VD-049",
       "versionCount": 1,
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmed"
       ],
@@ -10600,6 +11379,10 @@
       "status": "New Proposal",
       "representativeId": "VD-023",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -10633,6 +11416,10 @@
       "status": "Shelved",
       "representativeId": "VD-031",
       "versionCount": 1,
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sheryar Javed"
       ],
@@ -10688,9 +11475,15 @@
       "status": "Green Lit",
       "representativeId": "VD-059",
       "versionCount": 3,
+      "owners": [
+        "Zaigham",
+        "Muhammad Salman",
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham",
-        "Mohammad Salman",
+        "Muhammad Salman",
         "Suleman Javaid"
       ],
       "goodPotential": false,
@@ -10723,6 +11516,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-118",
       "versionCount": 1,
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
       "madeBy": [
         "Fahad Shahbaz"
       ],
@@ -10756,6 +11553,10 @@
       "status": "To Validate",
       "representativeId": "VD-069",
       "versionCount": 1,
+      "owners": [
+        "Unknown"
+      ],
+      "contributors": [],
       "madeBy": [
         "Unknown"
       ],
@@ -10789,6 +11590,10 @@
       "status": "To Validate",
       "representativeId": "VD-070",
       "versionCount": 1,
+      "owners": [
+        "Unknown"
+      ],
+      "contributors": [],
       "madeBy": [
         "Unknown"
       ],
@@ -10822,6 +11627,10 @@
       "status": "To Validate",
       "representativeId": "VD-071",
       "versionCount": 1,
+      "owners": [
+        "Unknown"
+      ],
+      "contributors": [],
       "madeBy": [
         "Unknown"
       ],
@@ -10855,6 +11664,10 @@
       "status": "Shelved",
       "representativeId": "VD-058",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -10888,6 +11701,12 @@
       "status": "Green Lit",
       "representativeId": "VD-050",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [
+        "Suleman Javaid"
+      ],
       "madeBy": [
         "Zaigham"
       ],
@@ -10921,6 +11740,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-098",
       "versionCount": 1,
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
@@ -10954,6 +11777,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-101",
       "versionCount": 1,
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmed"
       ],
@@ -10987,6 +11814,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-116",
       "versionCount": 1,
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
@@ -11020,6 +11851,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-026",
       "versionCount": 1,
+      "owners": [
+        "Saad Aamir"
+      ],
+      "contributors": [],
       "madeBy": [
         "Saad Aamir"
       ],
@@ -11053,6 +11888,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-114",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -11097,6 +11936,10 @@
       "status": "Shelved",
       "representativeId": "VD-091",
       "versionCount": 2,
+      "owners": [
+        "Osama"
+      ],
+      "contributors": [],
       "madeBy": [
         "Osama"
       ],
@@ -11130,6 +11973,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-105",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -11163,6 +12010,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-085",
       "versionCount": 1,
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sheryar Javed"
       ],
@@ -11196,6 +12047,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-045",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -11229,6 +12084,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-080",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -11262,6 +12121,12 @@
       "status": "Iterate",
       "representativeId": "VD-015",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [
+        "Sharjeel Hussain"
+      ],
       "madeBy": [
         "Zaigham"
       ],
@@ -11295,6 +12160,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-095",
       "versionCount": 1,
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
       "madeBy": [
         "Nouman Amjad"
       ],
@@ -11328,6 +12197,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-108",
       "versionCount": 1,
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
@@ -11361,6 +12234,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-089",
       "versionCount": 1,
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
       "madeBy": [
         "Abdus Sami"
       ],
@@ -11394,6 +12271,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-065",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -11427,6 +12308,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-062",
       "versionCount": 1,
+      "owners": [
+        "Mohsin Zulfiqar"
+      ],
+      "contributors": [],
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
@@ -11460,6 +12345,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-112",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -11493,6 +12382,10 @@
       "status": "Shelved",
       "representativeId": "VD-057",
       "versionCount": 1,
+      "owners": [
+        "Ammar Ali"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ammar Ali"
       ],
@@ -11537,6 +12430,10 @@
       "status": "Iterate",
       "representativeId": "VD-055",
       "versionCount": 2,
+      "owners": [
+        "Haris Warraich"
+      ],
+      "contributors": [],
       "madeBy": [
         "Haris Warraich"
       ],
@@ -11570,6 +12467,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-005",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -11603,6 +12504,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-088",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -11636,6 +12541,10 @@
       "status": "New Proposal",
       "representativeId": "VD-022",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -11669,6 +12578,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-032",
       "versionCount": 1,
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sheryar Javed"
       ],
@@ -11702,6 +12615,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-008",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -11735,6 +12652,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-003",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -11768,6 +12689,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-111",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -11801,6 +12726,10 @@
       "status": "Iterate",
       "representativeId": "VD-016",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -11834,6 +12763,10 @@
       "status": "Shelved",
       "representativeId": "VD-035",
       "versionCount": 1,
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
       "madeBy": [
         "Fahad Shahbaz"
       ],
@@ -11867,6 +12800,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-075",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -11900,6 +12837,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-097",
       "versionCount": 1,
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
       "madeBy": [
         "Hafiz Airash"
       ],
@@ -11933,6 +12874,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-099",
       "versionCount": 1,
+      "owners": [
+        "Abdullah"
+      ],
+      "contributors": [],
       "madeBy": [
         "Abdullah"
       ],
@@ -11966,6 +12911,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-104",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -11999,6 +12948,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-077",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -12032,6 +12985,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-110",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -12065,6 +13022,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-120",
       "versionCount": 1,
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmed"
       ],
@@ -12098,6 +13059,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-103",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -12131,6 +13096,10 @@
       "status": "New Proposal",
       "representativeId": "VD-019",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -12164,6 +13133,10 @@
       "status": "New Proposal",
       "representativeId": "VD-020",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -12197,6 +13170,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-007",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -12230,6 +13207,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-113",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -12263,6 +13244,10 @@
       "status": "Shelved",
       "representativeId": "VD-039",
       "versionCount": 1,
+      "owners": [
+        "Raheel Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Raheel Javed"
       ],
@@ -12296,6 +13281,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-028",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -12329,6 +13318,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-100",
       "versionCount": 1,
+      "owners": [
+        "Ahtasham Abid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahtasham Abid"
       ],
@@ -12373,6 +13366,10 @@
       "status": "Green Lit",
       "representativeId": "VD-051",
       "versionCount": 2,
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
       "madeBy": [
         "Hafiz Airash"
       ],
@@ -12406,6 +13403,10 @@
       "status": "Shelved",
       "representativeId": "VD-056",
       "versionCount": 1,
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
       "madeBy": [
         "Hafiz Airash"
       ],
@@ -12439,6 +13440,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-079",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -12472,6 +13477,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-078",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -12505,6 +13514,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-102",
       "versionCount": 1,
+      "owners": [
+        "Ahtasham Abid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahtasham Abid"
       ],
@@ -12538,6 +13551,10 @@
       "status": "Green Lit",
       "representativeId": "VD-053",
       "versionCount": 1,
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
       "madeBy": [
         "Hafiz Airash"
       ],
@@ -12571,6 +13588,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-006",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -12604,6 +13625,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-029",
       "versionCount": 1,
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
@@ -12637,6 +13662,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-067",
       "versionCount": 1,
+      "owners": [
+        "Mohsin Zulfiqar"
+      ],
+      "contributors": [],
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
@@ -12670,6 +13699,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-047",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -12703,6 +13736,10 @@
       "status": "Shelved",
       "representativeId": "VD-042",
       "versionCount": 1,
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
@@ -12736,6 +13773,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-086",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -12769,6 +13810,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-117",
       "versionCount": 1,
+      "owners": [
+        "Haris Warraich"
+      ],
+      "contributors": [],
       "madeBy": [
         "Haris Warraich"
       ],
@@ -12802,6 +13847,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-025",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -12835,6 +13884,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-027",
       "versionCount": 1,
+      "owners": [
+        "Ahmed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmed"
       ],
@@ -12868,6 +13921,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-083",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -12901,6 +13958,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-082",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -12934,6 +13995,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-084",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -12967,6 +14032,10 @@
       "status": "Green Lit",
       "representativeId": "VD-052",
       "versionCount": 1,
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
       "madeBy": [
         "Fahad Shahbaz"
       ],
@@ -13000,6 +14069,10 @@
       "status": "Shelved",
       "representativeId": "VD-048",
       "versionCount": 1,
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sheryar Javed"
       ],
@@ -13033,6 +14106,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-094",
       "versionCount": 1,
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
       "madeBy": [
         "Fahad Shahbaz"
       ],
@@ -13077,6 +14154,10 @@
       "status": "Iterate",
       "representativeId": "VD-054",
       "versionCount": 2,
+      "owners": [
+        "Muhammad Salman"
+      ],
+      "contributors": [],
       "madeBy": [
         "Muhammad Salman"
       ],
@@ -13110,6 +14191,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-001",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -13143,6 +14228,10 @@
       "status": "Shelved",
       "representativeId": "VD-038",
       "versionCount": 1,
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
       "madeBy": [
         "Nouman Amjad"
       ],
@@ -13176,6 +14265,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-090",
       "versionCount": 1,
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
       "madeBy": [
         "Nouman Amjad"
       ],
@@ -13209,6 +14302,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-109",
       "versionCount": 1,
+      "owners": [
+        "Nouman Amjad"
+      ],
+      "contributors": [],
       "madeBy": [
         "Nouman Amjad"
       ],
@@ -13242,6 +14339,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-066",
       "versionCount": 1,
+      "owners": [
+        "Hafiz Airash"
+      ],
+      "contributors": [],
       "madeBy": [
         "Hafiz Airash"
       ],
@@ -13275,6 +14376,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-106",
       "versionCount": 1,
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
       "madeBy": [
         "Abdus Sami"
       ],
@@ -13308,6 +14413,10 @@
       "status": "New Proposal",
       "representativeId": "VD-021",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -13341,6 +14450,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-076",
       "versionCount": 1,
+      "owners": [
+        "Abdul Wahab"
+      ],
+      "contributors": [],
       "madeBy": [
         "Abdul Wahab"
       ],
@@ -13374,6 +14487,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-041",
       "versionCount": 1,
+      "owners": [
+        "Raheel Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Raheel Javed"
       ],
@@ -13407,6 +14524,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-064",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -13451,6 +14572,10 @@
       "status": "Iterate",
       "representativeId": "VD-011",
       "versionCount": 2,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -13484,6 +14609,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-092",
       "versionCount": 1,
+      "owners": [
+        "Haris Warraich"
+      ],
+      "contributors": [],
       "madeBy": [
         "Haris Warraich"
       ],
@@ -13517,6 +14646,10 @@
       "status": "Shelved",
       "representativeId": "VD-061",
       "versionCount": 1,
+      "owners": [
+        "Mohsin Zulfiqar"
+      ],
+      "contributors": [],
       "madeBy": [
         "Mohsin Zulfiqar"
       ],
@@ -13550,6 +14683,10 @@
       "status": "Shelved",
       "representativeId": "VD-060",
       "versionCount": 1,
+      "owners": [
+        "Sheryar Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sheryar Javed"
       ],
@@ -13583,6 +14720,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-044",
       "versionCount": 1,
+      "owners": [
+        "Ammar Ali"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ammar Ali"
       ],
@@ -13616,6 +14757,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-093",
       "versionCount": 1,
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
       "madeBy": [
         "Fahad Shahbaz"
       ],
@@ -13649,6 +14794,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-034",
       "versionCount": 1,
+      "owners": [
+        "Abdus Sami"
+      ],
+      "contributors": [],
       "madeBy": [
         "Abdus Sami"
       ],
@@ -13682,6 +14831,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-063",
       "versionCount": 1,
+      "owners": [
+        "Abdul Wahab"
+      ],
+      "contributors": [],
       "madeBy": [
         "Abdul Wahab"
       ],
@@ -13715,6 +14868,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-081",
       "versionCount": 1,
+      "owners": [
+        "Suleman Javaid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Suleman Javaid"
       ],
@@ -13748,6 +14905,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-046",
       "versionCount": 1,
+      "owners": [
+        "Fahad Shahbaz"
+      ],
+      "contributors": [],
       "madeBy": [
         "Fahad Shahbaz"
       ],
@@ -13781,6 +14942,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-096",
       "versionCount": 1,
+      "owners": [
+        "Ahtasham Abid"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahtasham Abid"
       ],
@@ -13814,6 +14979,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-004",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -13847,6 +15016,10 @@
       "status": "Shelved",
       "representativeId": "VD-040",
       "versionCount": 1,
+      "owners": [
+        "Raheel Javed"
+      ],
+      "contributors": [],
       "madeBy": [
         "Raheel Javed"
       ],
@@ -13880,6 +15053,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-107",
       "versionCount": 1,
+      "owners": [
+        "Sharjeel Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Sharjeel Hussain"
       ],
@@ -13913,6 +15090,10 @@
       "status": "Shelved",
       "representativeId": "VD-036",
       "versionCount": 1,
+      "owners": [
+        "Ahmad Mujahid Hussain"
+      ],
+      "contributors": [],
       "madeBy": [
         "Ahmad Mujahid Hussain"
       ],
@@ -13946,6 +15127,10 @@
       "status": "Not Submitted",
       "representativeId": "VD-002",
       "versionCount": 1,
+      "owners": [
+        "Zaigham"
+      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -13967,6 +15152,16 @@
         "VD-063",
         "VD-076"
       ],
+      "ownedFamilyKeys": [
+        "Starsling",
+        "Tangled Lights"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-063",
+        "VD-076"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -13992,6 +15187,14 @@
       "gameIds": [
         "VD-099"
       ],
+      "ownedFamilyKeys": [
+        "Magnetic Zen Garden"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-099"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14023,6 +15226,20 @@
         "VD-089",
         "VD-106"
       ],
+      "ownedFamilyKeys": [
+        "Busted",
+        "Glass Loop",
+        "Stamp Smash",
+        "Table Trouble"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-033",
+        "VD-034",
+        "VD-089",
+        "VD-106"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14060,6 +15277,26 @@
         "VD-108",
         "VD-116"
       ],
+      "ownedFamilyKeys": [
+        "Cannon Car Paint",
+        "Corner Thief",
+        "Crack Down",
+        "Ghost Train",
+        "Pufflink",
+        "Rinse Lab",
+        "Vibe Drop"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-029",
+        "VD-036",
+        "VD-042",
+        "VD-043",
+        "VD-098",
+        "VD-108",
+        "VD-116"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14091,6 +15328,20 @@
         "VD-101",
         "VD-120"
       ],
+      "ownedFamilyKeys": [
+        "Chameleon Escape",
+        "Cover The Shape",
+        "Shadow Fit 3D",
+        "number tile"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-027",
+        "VD-049",
+        "VD-101",
+        "VD-120"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14120,6 +15371,18 @@
         "VD-100",
         "VD-102"
       ],
+      "ownedFamilyKeys": [
+        "POP POP PALS",
+        "Petal Drop",
+        "TinyTrafficController"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-096",
+        "VD-100",
+        "VD-102"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14147,6 +15410,16 @@
         "VD-044",
         "VD-057"
       ],
+      "ownedFamilyKeys": [
+        "Hex Exit",
+        "Sweet Rescue"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-044",
+        "VD-057"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14182,6 +15455,24 @@
         "VD-094",
         "VD-118"
       ],
+      "ownedFamilyKeys": [
+        "Cookie Shift (Fahad itch)",
+        "Loop Cat",
+        "Siren Rush",
+        "Slide Fit",
+        "Switchback Post",
+        "Timber Spillway"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-035",
+        "VD-046",
+        "VD-052",
+        "VD-093",
+        "VD-094",
+        "VD-118"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14218,6 +15509,25 @@
         "VD-073",
         "VD-097"
       ],
+      "ownedFamilyKeys": [
+        "Balloon Garden",
+        "Petal Turn",
+        "Picture Turn Puzzle",
+        "Popfinity",
+        "Stack Down",
+        "magnet Shape puzzle"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-030",
+        "VD-051",
+        "VD-053",
+        "VD-056",
+        "VD-066",
+        "VD-073",
+        "VD-097"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14248,6 +15558,19 @@
         "VD-092",
         "VD-117"
       ],
+      "ownedFamilyKeys": [
+        "Hop Hop",
+        "Sand Spin",
+        "Suitcase Story"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-055",
+        "VD-072",
+        "VD-092",
+        "VD-117"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14273,6 +15596,14 @@
       "gameIds": [
         "VD-037"
       ],
+      "ownedFamilyKeys": [
+        "Balloon Pop"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-037"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14291,33 +15622,6 @@
       "hitRate": 0
     },
     {
-      "name": "Mohammad Salman",
-      "familyKeys": [
-        "Cookie Shift"
-      ],
-      "gameIds": [
-        "VD-012",
-        "VD-013",
-        "VD-059"
-      ],
-      "statusCounts": {
-        "New Proposal": 0,
-        "To Validate": 0,
-        "Green Lit": 1,
-        "Iterate": 0,
-        "In development": 0,
-        "Prototype ready": 0,
-        "In QA": 0,
-        "On hold": 0,
-        "Shelved": 0,
-        "Killed": 0,
-        "Not Submitted": 0
-      },
-      "submitted": 1,
-      "greenLit": 1,
-      "hitRate": 100
-    },
-    {
       "name": "Mohsin Zulfiqar",
       "familyKeys": [
         "Hachling Eggs",
@@ -14329,6 +15633,18 @@
         "VD-062",
         "VD-067"
       ],
+      "ownedFamilyKeys": [
+        "Hachling Eggs",
+        "Puzzle Fit",
+        "Sum Snap"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-061",
+        "VD-062",
+        "VD-067"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14349,16 +15665,33 @@
     {
       "name": "Muhammad Salman",
       "familyKeys": [
+        "Cookie Shift",
         "Snacky Zoo"
       ],
       "gameIds": [
+        "VD-012",
+        "VD-013",
         "VD-054",
+        "VD-059",
         "VD-074"
       ],
+      "ownedFamilyKeys": [
+        "Cookie Shift",
+        "Snacky Zoo"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-012",
+        "VD-013",
+        "VD-054",
+        "VD-059",
+        "VD-074"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
-        "Green Lit": 0,
+        "Green Lit": 1,
         "Iterate": 1,
         "In development": 0,
         "Prototype ready": 0,
@@ -14368,9 +15701,9 @@
         "Killed": 0,
         "Not Submitted": 0
       },
-      "submitted": 1,
-      "greenLit": 0,
-      "hitRate": 0
+      "submitted": 2,
+      "greenLit": 1,
+      "hitRate": 50
     },
     {
       "name": "Nouman Amjad",
@@ -14386,6 +15719,20 @@
         "VD-095",
         "VD-109"
       ],
+      "ownedFamilyKeys": [
+        "Fuse Fiesta",
+        "Splash Chain",
+        "Splash Chain Aqua",
+        "Splash Melt"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-038",
+        "VD-090",
+        "VD-095",
+        "VD-109"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14412,6 +15759,15 @@
         "VD-024",
         "VD-091"
       ],
+      "ownedFamilyKeys": [
+        "Domino Gap"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-024",
+        "VD-091"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14441,6 +15797,18 @@
         "VD-040",
         "VD-041"
       ],
+      "ownedFamilyKeys": [
+        "Paint Spill",
+        "Stitch Story",
+        "Tuft It"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-039",
+        "VD-040",
+        "VD-041"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14466,6 +15834,14 @@
       "gameIds": [
         "VD-026"
       ],
+      "ownedFamilyKeys": [
+        "Crowd Fold"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-026"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14491,6 +15867,7 @@
         "Blast and Deliver",
         "Dam Breaker",
         "Dots And Boxes",
+        "Frostworks",
         "Herd Up",
         "Jelly bounce bite",
         "Lantern Lighter",
@@ -14505,6 +15882,7 @@
         "Twin couriers"
       ],
       "gameIds": [
+        "VD-015",
         "VD-025",
         "VD-028",
         "VD-047",
@@ -14522,6 +15900,50 @@
         "VD-114",
         "VD-115",
         "VD-119"
+      ],
+      "ownedFamilyKeys": [
+        "Atomix",
+        "Avalanche Ridge",
+        "Blast and Deliver",
+        "Dam Breaker",
+        "Dots And Boxes",
+        "Herd Up",
+        "Jelly bounce bite",
+        "Lantern Lighter",
+        "Magnet Lab",
+        "Maze Card Path",
+        "Neon Hoop Rush",
+        "One-Stroke Draw",
+        "Pack Rat",
+        "Perspective Puzzle",
+        "Raft Up",
+        "Shadow Fit",
+        "Twin couriers"
+      ],
+      "contributedFamilyKeys": [
+        "Frostworks"
+      ],
+      "ownedGameIds": [
+        "VD-025",
+        "VD-028",
+        "VD-047",
+        "VD-075",
+        "VD-087",
+        "VD-088",
+        "VD-103",
+        "VD-104",
+        "VD-105",
+        "VD-107",
+        "VD-110",
+        "VD-111",
+        "VD-112",
+        "VD-113",
+        "VD-114",
+        "VD-115",
+        "VD-119"
+      ],
+      "contributedGameIds": [
+        "VD-015"
       ],
       "statusCounts": {
         "New Proposal": 0,
@@ -14558,6 +15980,24 @@
         "VD-068",
         "VD-085"
       ],
+      "ownedFamilyKeys": [
+        "Bead Break",
+        "Cogtune",
+        "ESCAPEMENT",
+        "Kibimon",
+        "Slice & Settle",
+        "Sum Trail"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-031",
+        "VD-032",
+        "VD-048",
+        "VD-060",
+        "VD-068",
+        "VD-085"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -14580,6 +16020,7 @@
       "familyKeys": [
         "Cookie Shift",
         "Cookie Shift V3 (Salman itch)",
+        "Cookie Shift V5 (APK)",
         "FlipSide",
         "Frost and Fold",
         "Gummy Trail",
@@ -14597,6 +16038,7 @@
         "VD-012",
         "VD-013",
         "VD-045",
+        "VD-050",
         "VD-058",
         "VD-059",
         "VD-064",
@@ -14610,6 +16052,46 @@
         "VD-083",
         "VD-084",
         "VD-086"
+      ],
+      "ownedFamilyKeys": [
+        "Cookie Shift",
+        "Cookie Shift V3 (Salman itch)",
+        "FlipSide",
+        "Frost and Fold",
+        "Gummy Trail",
+        "Morph and Fit",
+        "Pocket Bloom",
+        "Pocket Bloom2",
+        "Ripple Rush",
+        "Shadow Shift",
+        "Shadow Shift 2",
+        "Shapes",
+        "Sugar Drop",
+        "THREAD & SHADOW"
+      ],
+      "contributedFamilyKeys": [
+        "Cookie Shift V5 (APK)"
+      ],
+      "ownedGameIds": [
+        "VD-012",
+        "VD-013",
+        "VD-045",
+        "VD-058",
+        "VD-059",
+        "VD-064",
+        "VD-065",
+        "VD-077",
+        "VD-078",
+        "VD-079",
+        "VD-080",
+        "VD-081",
+        "VD-082",
+        "VD-083",
+        "VD-084",
+        "VD-086"
+      ],
+      "contributedGameIds": [
+        "VD-050"
       ],
       "statusCounts": {
         "New Proposal": 0,
@@ -14640,6 +16122,18 @@
         "VD-070",
         "VD-071"
       ],
+      "ownedFamilyKeys": [
+        "Cookie Shift Classic",
+        "Cookie Shift Saturated",
+        "Cookie Shift Super"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-069",
+        "VD-070",
+        "VD-071"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 3,
@@ -14710,6 +16204,59 @@
         "VD-050",
         "VD-059"
       ],
+      "ownedFamilyKeys": [
+        "Army Breaker",
+        "Bloom Guard",
+        "Breeze Pop",
+        "Cargo Tetris 3D",
+        "Clockwork Lock",
+        "Cookie Shift",
+        "Cookie Shift V5 (APK)",
+        "Frostworks",
+        "Ice Crush Harbor",
+        "Kaleido Fit",
+        "Lane Lock",
+        "Lantern Cut",
+        "Lily Hop",
+        "Orbit Escape",
+        "Orbit Order",
+        "Pack & Ship",
+        "Porch Lights",
+        "Spatula Stack",
+        "Star Trail",
+        "Suitcase Close",
+        "Trick-or-Treat Run",
+        "Wax Pop"
+      ],
+      "contributedFamilyKeys": [],
+      "ownedGameIds": [
+        "VD-001",
+        "VD-002",
+        "VD-003",
+        "VD-004",
+        "VD-005",
+        "VD-006",
+        "VD-007",
+        "VD-008",
+        "VD-009",
+        "VD-010",
+        "VD-011",
+        "VD-012",
+        "VD-013",
+        "VD-014",
+        "VD-015",
+        "VD-016",
+        "VD-017",
+        "VD-018",
+        "VD-019",
+        "VD-020",
+        "VD-021",
+        "VD-022",
+        "VD-023",
+        "VD-050",
+        "VD-059"
+      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 5,
         "To Validate": 0,
@@ -14728,6 +16275,7 @@
       "hitRate": 37.5
     }
   ],
+  "peopleParseWarnings": [],
   "timelineEvents": [
     {
       "date": "2026-12-06",

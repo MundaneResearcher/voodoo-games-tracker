@@ -548,7 +548,7 @@
       let bulkMode = false;
       const SECTION_MAP = {
         Basics: ['ID', 'Game name', 'One-line pitch', 'Description', 'Genre', 'Core mechanic'],
-        People: ['Made by', 'Developer / itch account', 'Teams posted by'],
+        People: ['Made by', 'Owners', 'Contributors', 'Developer / itch account', 'Teams posted by'],
         Status: ['Status', 'Good potential', 'Status updated', 'Stage date or last update'],
         Links: ['itch.io / build link', 'Other links', 'Repo or folder'],
         Notes: ['Test result or KPI notes', 'Next step', 'Notes/source'],
@@ -793,7 +793,7 @@
       function fieldType(header) {
         if (header === 'ID') return 'readonly';
         if (header === 'Status') return 'status';
-        if (header === 'Made by') return 'people-multi';
+        if (header === 'Made by' || header === 'Owners' || header === 'Contributors') return 'people-multi';
         if (header === 'Teams posted by' || header === 'Posted by') return 'people';
         if (header === 'On official list?') return 'hidden';
         if (header === 'Good potential') return 'checkbox';
