@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:40:53.020Z",
+  "generatedAt": "2026-12-30T09:46:37.638Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -974,13 +974,11 @@
       "mechanicRaw": "V1 swipe-to-match lines, plus: rainbow cookie (counts as any colour for a 3+ tile line) introduced at L8; locked cookies (free when an adjacent line clears) at L13; one-directional row/column at L18. Elements are introduced there and sprinkled later, not required in every later level. Blocked swipes shake and cost no move.",
       "madeByRaw": "Zaigham",
       "ownersRaw": "Zaigham",
-      "contributorsRaw": "Suleman Javaid",
+      "contributorsRaw": "",
       "owners": [
         "Zaigham"
       ],
-      "contributors": [
-        "Suleman Javaid"
-      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -1136,13 +1134,11 @@
       "mechanicRaw": "Freeze flowing water into stepping stones; fluid simulation requested for all water; 20-level campaign.",
       "madeByRaw": "Zaigham",
       "ownersRaw": "Zaigham",
-      "contributorsRaw": "Sharjeel Hussain",
+      "contributorsRaw": "",
       "owners": [
         "Zaigham"
       ],
-      "contributors": [
-        "Sharjeel Hussain"
-      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -3542,13 +3538,11 @@
       "mechanicRaw": "",
       "madeByRaw": "Zaigham",
       "ownersRaw": "Zaigham",
-      "contributorsRaw": "Suleman Javaid",
+      "contributorsRaw": "",
       "owners": [
         "Zaigham"
       ],
-      "contributors": [
-        "Suleman Javaid"
-      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -11704,9 +11698,7 @@
       "owners": [
         "Zaigham"
       ],
-      "contributors": [
-        "Suleman Javaid"
-      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -12124,9 +12116,7 @@
       "owners": [
         "Zaigham"
       ],
-      "contributors": [
-        "Sharjeel Hussain"
-      ],
+      "contributors": [],
       "madeBy": [
         "Zaigham"
       ],
@@ -15867,7 +15857,6 @@
         "Blast and Deliver",
         "Dam Breaker",
         "Dots And Boxes",
-        "Frostworks",
         "Herd Up",
         "Jelly bounce bite",
         "Lantern Lighter",
@@ -15882,7 +15871,6 @@
         "Twin couriers"
       ],
       "gameIds": [
-        "VD-015",
         "VD-025",
         "VD-028",
         "VD-047",
@@ -15920,9 +15908,7 @@
         "Shadow Fit",
         "Twin couriers"
       ],
-      "contributedFamilyKeys": [
-        "Frostworks"
-      ],
+      "contributedFamilyKeys": [],
       "ownedGameIds": [
         "VD-025",
         "VD-028",
@@ -15942,9 +15928,7 @@
         "VD-115",
         "VD-119"
       ],
-      "contributedGameIds": [
-        "VD-015"
-      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
@@ -16020,7 +16004,6 @@
       "familyKeys": [
         "Cookie Shift",
         "Cookie Shift V3 (Salman itch)",
-        "Cookie Shift V5 (APK)",
         "FlipSide",
         "Frost and Fold",
         "Gummy Trail",
@@ -16038,7 +16021,6 @@
         "VD-012",
         "VD-013",
         "VD-045",
-        "VD-050",
         "VD-058",
         "VD-059",
         "VD-064",
@@ -16069,9 +16051,7 @@
         "Sugar Drop",
         "THREAD & SHADOW"
       ],
-      "contributedFamilyKeys": [
-        "Cookie Shift V5 (APK)"
-      ],
+      "contributedFamilyKeys": [],
       "ownedGameIds": [
         "VD-012",
         "VD-013",
@@ -16090,9 +16070,7 @@
         "VD-084",
         "VD-086"
       ],
-      "contributedGameIds": [
-        "VD-050"
-      ],
+      "contributedGameIds": [],
       "statusCounts": {
         "New Proposal": 0,
         "To Validate": 0,
