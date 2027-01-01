@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:31:03.615Z",
+  "generatedAt": "2027-01-01T10:30:51.508Z",
   "sourceSheet": "https://docs.google.com/spreadsheets/d/1wAPd4Bon1aUtaM9ickGiWfUQWc80K2aiepnhr4ruVAM/edit",
   "statuses": [
     "New Proposal",
@@ -10700,8 +10700,8 @@
           ]
         },
         {
-          "game": "Poffinity 2.0 (single-side ladder; not on the tracker sheet)",
-          "gameId": null,
+          "game": "Poffinity 2.0 (single-side ladder)",
+          "gameId": "VD-144",
           "oldStatus": null,
           "newStatus": "No status decision stated",
           "reason": "Razzaq presented Poffinity 2.0, where the ladder is on one side only; the internal test group preferred it to the earlier version with stairs on both sides. Xuléman said the controls are still not optimized for mobile and the current input is frustrating. He asked for a guide line that always shows where the held tile will land, and for simpler controls: slide up and down to move the character and release to drop the tile, or, to avoid accidental drops, drag up and down to move and a light tap to release. He will test the remaining levels after the controls are updated.",
@@ -10715,8 +10715,8 @@
           ]
         },
         {
-          "game": "Poffinity final v2 (notes: profinity final v2; not on the tracker sheet)",
-          "gameId": null,
+          "game": "Poffinity final v2 (notes: profinity final v2)",
+          "gameId": "VD-136",
           "oldStatus": null,
           "newStatus": "Shelved",
           "reason": "Razzaq: 'for profinity final v2, this one we are going to shelf because we will be going with a single ladder.' Xuléman agreed.",
@@ -10726,8 +10726,8 @@
           ]
         },
         {
-          "game": "Fluffy Jam (not on the tracker sheet)",
-          "gameId": null,
+          "game": "Fluffy Jam",
+          "gameId": "VD-145",
           "oldStatus": null,
           "newStatus": "Green Lit",
           "reason": "A block-moving concept Razzaq adapted from a popular Sensor Tower game, with jellies and some different mechanics. Xuléman: 'it's a nice concept... a nice game for the female audience. So this is also I'm going to mark it as green light as well.' Because the concept is close to existing games, he will check with the Voodoo team next week whether similar block-moving games were already tested with poor results; added satisfaction from the jellies can still change the outcome. Razzaq will remove the existing power-ups before moving forward.",
@@ -10872,7 +10872,7 @@
         "Chameleon Escape",
         "Bead Break",
         "Stack Down",
-        "Poffinity 2.0 (single-side ladder; not on the tracker sheet)",
+        "Poffinity 2.0 (single-side ladder)",
         "Snacky Zoo V4 (notes: Snackies Zoo / snack)"
       ]
     },
@@ -10884,7 +10884,7 @@
         "Hex Exit",
         "Hop Hop V2",
         "Puzzle Fit",
-        "Fluffy Jam (not on the tracker sheet)"
+        "Fluffy Jam"
       ]
     },
     {

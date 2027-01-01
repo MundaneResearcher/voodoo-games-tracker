@@ -958,8 +958,8 @@
         ]
       },
       {
-        "game": "Poffinity 2.0 (single-side ladder; not on the tracker sheet)",
-        "game_id": null,
+        "game": "Poffinity 2.0 (single-side ladder)",
+        "game_id": "VD-144",
         "new_status": "No status decision stated",
         "reason": "Razzaq presented Poffinity 2.0, where the ladder is on one side only; the internal test group preferred it to the earlier version with stairs on both sides. Xuléman said the controls are still not optimized for mobile and the current input is frustrating. He asked for a guide line that always shows where the held tile will land, and for simpler controls: slide up and down to move the character and release to drop the tile, or, to avoid accidental drops, drag up and down to move and a light tap to release. He will test the remaining levels after the controls are updated.",
         "required_changes": [
@@ -972,8 +972,8 @@
         ]
       },
       {
-        "game": "Poffinity final v2 (notes: profinity final v2; not on the tracker sheet)",
-        "game_id": null,
+        "game": "Poffinity final v2 (notes: profinity final v2)",
+        "game_id": "VD-136",
         "new_status": "Shelved",
         "reason": "Razzaq: 'for profinity final v2, this one we are going to shelf because we will be going with a single ladder.' Xuléman agreed.",
         "required_changes": [],
@@ -982,8 +982,8 @@
         ]
       },
       {
-        "game": "Fluffy Jam (not on the tracker sheet)",
-        "game_id": null,
+        "game": "Fluffy Jam",
+        "game_id": "VD-145",
         "new_status": "Green Lit",
         "reason": "A block-moving concept Razzaq adapted from a popular Sensor Tower game, with jellies and some different mechanics. Xuléman: 'it's a nice concept... a nice game for the female audience. So this is also I'm going to mark it as green light as well.' Because the concept is close to existing games, he will check with the Voodoo team next week whether similar block-moving games were already tested with poor results; added satisfaction from the jellies can still change the outcome. Razzaq will remove the existing power-ups before moving forward.",
         "required_changes": [
