@@ -210,6 +210,7 @@ export interface AppState {
   group: 'day' | 'week';
   q: string;
   meetingReplay: number | null;
+  meeting: string | null;
   replayStep: number | null;
   goodPotentialOnly: boolean;
 }
