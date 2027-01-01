@@ -1,4 +1,4 @@
-import type { AppState, Family, Game, HistoryEvent, PersonStats, SiteData, TimelineEvent, ViewId } from './types';
+import type { AppState, Family, Game, HistoryEvent, Meeting, MeetingDecision, PersonStats, SiteData, TimelineEvent, ViewId } from './types';
 import { loadState, navigate, syncState } from './router';
 import { statusColor } from './statusColors';
 import {
@@ -83,16 +83,6 @@ function sortableTh(view: string, key: GameSortKey, label: string): string {
   const active = cur.key === key;
   const arrow = active ? (cur.dir > 0 ? ' ↑' : ' ↓') : '';
   return `<th scope="col"><button type="button" class="th-sort${active ? ' active' : ''}" data-sort-view="${esc(view)}" data-sort-key="${key}">${esc(label)}${arrow}</button></th>`;
-}
-
-function sortRowsByGame<T extends { gameId: string }>(rows: T[], view: string): T[] {
-  const order = new Map(
-    sortedGames(
-      site.games.filter((g) => rows.some((r) => r.gameId === g.id)),
-      view,
-    ).map((g, i) => [g.id, i]),
-  );
-  return [...rows].sort((a, b) => (order.get(a.gameId) ?? 999) - (order.get(b.gameId) ?? 999));
 }
 
 function versionLinkList(ids: string[] | undefined, label: string): string {
@@ -545,53 +535,235 @@ function renderPipeline(): string {
   </section>`;
 }
 
-function renderMeetings(): string {
-  const mi = state.meetingReplay ?? 0;
-  const si = state.replayStep ?? 0;
-  const meeting = site.meetings[mi];
-  const dec = meeting?.decisions[si];
-  const replay = meeting
-    ? `<div class="meeting-replay panel-inner">
-      <h3>Meeting replay</h3>
-      <p class="muted">${esc(meeting.title)} · ${esc(meeting.date)}</p>
-      <div class="replay-stage">
-        <span class="replay-chip pill" data-from="${esc(dec?.oldStatus || '')}" data-to="${esc(dec?.newStatus || '')}">
-          ${dec?.oldStatus ? statusPill(dec.oldStatus) + ' → ' : ''}${dec ? statusPill(dec.newStatus) : ''}
-        </span>
-        <p class="reason">${dec ? esc(dec.reason) : 'No decisions'}</p>
-      </div>
-      <div class="toolbar">
-        <button type="button" class="btn" id="replay-prev">Prev</button>
-        <button type="button" class="btn primary" id="replay-next">Next</button>
-        <select id="replay-meeting">${site.meetings.map((m, i) => `<option value="${i}" ${i === mi ? 'selected' : ''}>${esc(m.date)}</option>`).join('')}</select>
-      </div>
-    </div>`
+let selectedMeetingDate: string | null = null;
+let meetingSummaryOpen = false;
+
+function meetingsNewestFirst(): Meeting[] {
+  return [...site.meetings].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+function formatMeetingDate(date: string, opts: Intl.DateTimeFormatOptions): string {
+  const d = new Date(date + 'T12:00:00');
+  if (Number.isNaN(d.getTime())) return date;
+  return d.toLocaleDateString('en-GB', opts);
+}
+
+function cleanMeetingGameName(name: string): string {
+  return name.replace(/\s*\(notes:.*\)\s*$/i, '').trim() || name;
+}
+
+function meetingGameAlias(name: string): string {
+  const m = name.match(/\(notes:\s*(.*)\)\s*$/i);
+  return m ? m[1].trim() : '';
+}
+
+function noStatusDecision(status: string): boolean {
+  return /^No status decision/i.test(status);
+}
+
+function decisionGroup(status: string): string {
+  return noStatusDecision(status) ? 'No status decision' : status;
+}
+
+function decisionLabel(status: string): string {
+  if (!noStatusDecision(status)) return status;
+  return /deferred/i.test(status) ? 'Review deferred' : 'No status decision';
+}
+
+function meetingDecisionPill(status: string, text?: string): string {
+  const c = statusColor(status, themeDark);
+  return '<span class="pill" style="--pill:' + c + '">' + esc(text ?? decisionLabel(status)) + '</span>';
+}
+
+function meetingOwnerNames(gameId: string): string[] {
+  const g = gameById[gameId];
+  if (!g) return [];
+  return gameOwners(g).filter((n) => n && n !== 'Unknown');
+}
+
+function meetingGameButton(d: MeetingDecision): string {
+  const name = esc(cleanMeetingGameName(d.game));
+  if (!gameById[d.gameId]) return '<strong class="meetings-game-name">' + name + '</strong>';
+  return '<button type="button" class="linkish meetings-game-name" data-game="' + esc(d.gameId) + '">' + name + '</button>';
+}
+
+function meetingListMeta(m: Meeting): string {
+  const names: string[] = [];
+  for (const d of m.decisions) {
+    const label = gameById[d.gameId]?.familyKey || cleanMeetingGameName(d.game);
+    if (!names.includes(label)) names.push(label);
+  }
+  const shown = names.slice(0, 3).join(', ');
+  const extra = names.length > 3 ? '…' : '';
+  const count = m.decisions.length + ' game' + (m.decisions.length === 1 ? '' : 's');
+  return shown ? count + ' · ' + shown + extra : count;
+}
+
+function renderMeetingDecision(d: MeetingDecision): string {
+  const g = gameById[d.gameId];
+  const owners = meetingOwnerNames(d.gameId);
+  const showCurrent = Boolean(g && g.status && g.status !== d.newStatus);
+  const current = showCurrent ? '<div class="meetings-current">Current status: ' + esc(g!.status) + '</div>' : '';
+  const changes = d.requiredChanges || [];
+  const n = changes.length;
+  const expandLabel = n === 0 ? 'Full feedback' : 'Full feedback and ' + n + ' required change' + (n === 1 ? '' : 's');
+  const alias = meetingGameAlias(d.game);
+  const recorded = noStatusDecision(d.newStatus)
+    ? '<div class="meetings-alias">Recorded outcome: ' + esc(d.newStatus) + '</div>'
     : '';
-  return `<section class="panel">
-    <h2>Meeting log</h2>
-    ${sortToolbarHtml('meetings')}
-    ${replay}
-    ${site.meetings
-      .map(
-        (m) => `<article class="meeting">
-      <header><h3>${esc(m.title)}</h3><time>${esc(m.date)}</time></header>
-      <p>${linkifyPrivateText(m.summary)}</p>
-      ${m.docUrl && isPublicHttpUrl(m.docUrl) ? `<p>${publicLinkAnchor(m.docUrl, 'Meeting notes (Google Doc)')}</p>` : ''}
-      <table class="data-table"><thead><tr>${sortableTh('meetings', 'name', 'Game')}${sortableTh('meetings', 'status', 'Decision')}<th>Reason</th></tr></thead><tbody>
-      ${sortRowsByGame(m.decisions, 'meetings')
-        .map(
-          (d) => `<tr>
-        <td><button type="button" class="linkish" data-game="${d.gameId}">${esc(d.game)}</button></td>
-        <td>${d.oldStatus ? statusPill(d.oldStatus) + ' → ' : ''}${statusPill(d.newStatus)}</td>
-        <td class="reason">${linkifyPrivateText(d.reason)}${d.requiredChanges.length ? '<ul>' + d.requiredChanges.map((r) => `<li>${linkifyPrivateText(r)}</li>`).join('') + '</ul>' : ''}</td>
-      </tr>`,
-        )
-        .join('')}
-      </tbody></table>
-    </article>`,
-      )
-      .join('')}
-  </section>`;
+  const aliasHtml = alias ? '<div class="meetings-alias">Also called in notes: ' + esc(alias) + '</div>' : '';
+  const changesHtml = n
+    ? '<h4 class="meetings-changes-title">Required changes</h4><ul class="meetings-changes">' +
+      changes.map((c) => '<li>' + linkifyPrivateText(c) + '</li>').join('') +
+      '</ul>'
+    : '';
+  return (
+    '<article class="meetings-decision">' +
+    '<div class="meetings-decision-main"><div>' +
+    meetingGameButton(d) +
+    current +
+    (owners.length ? '<div class="meetings-owner">' + esc(owners.join(', ')) + '</div>' : '') +
+    '</div><div class="meetings-decision-status">' +
+    meetingDecisionPill(d.newStatus) +
+    '</div></div>' +
+    '<div class="meetings-decision-body">' +
+    '<p class="meetings-feedback clamped">' +
+    linkifyPrivateText(d.reason) +
+    '</p>' +
+    '<details class="meetings-more"><summary>' +
+    esc(expandLabel) +
+    '</summary><div class="meetings-detail-body">' +
+    linkifyPrivateText(d.reason) +
+    recorded +
+    aliasHtml +
+    changesHtml +
+    '</div></details></div></article>'
+  );
+}
+
+function renderMeetings(): string {
+  const meetings = meetingsNewestFirst();
+  if (!meetings.length) {
+    return (
+      '<section class="meetings-page">' +
+      '<header class="meetings-pagehead"><h2>Meetings</h2>' +
+      '<p class="muted">See what Voodoo decided and what each game needs next.</p></header>' +
+      '<div class="panel meetings-empty"><h3>No meetings yet</h3>' +
+      '<p class="muted">Review meetings will appear here once they are added.</p></div></section>'
+    );
+  }
+
+  const newest = meetings[0].date;
+  if (!selectedMeetingDate || !meetings.some((m) => m.date === selectedMeetingDate)) {
+    selectedMeetingDate = newest;
+  }
+  const meeting = meetings.find((m) => m.date === selectedMeetingDate) || meetings[0];
+  const isLatest = meeting.date === newest;
+
+  let month = '';
+  const list = meetings
+    .map((m, i) => {
+      const mo = formatMeetingDate(m.date, { month: 'long', year: 'numeric' });
+      let head = '';
+      if (mo !== month) {
+        head = '<div class="meetings-month">' + esc(mo) + '</div>';
+        month = mo;
+      }
+      const active = m.date === meeting.date;
+      return (
+        head +
+        '<button type="button" class="meetings-item' +
+        (active ? ' active' : '') +
+        '" data-meeting-date="' +
+        esc(m.date) +
+        '"' +
+        (active ? ' aria-current="true"' : '') +
+        '><span class="meetings-item-date">' +
+        esc(formatMeetingDate(m.date, { weekday: 'short', day: 'numeric', month: 'short' })) +
+        (i === 0 ? '<span class="meetings-latest">Latest</span>' : '') +
+        '</span><span class="meetings-item-meta">' +
+        esc(meetingListMeta(m)) +
+        '</span></button>'
+      );
+    })
+    .join('');
+
+  const options = meetings
+    .map(
+      (m, i) =>
+        '<option value="' +
+        esc(m.date) +
+        '"' +
+        (m.date === meeting.date ? ' selected' : '') +
+        '>' +
+        esc(formatMeetingDate(m.date, { day: 'numeric', month: 'long', year: 'numeric' })) +
+        (i === 0 ? ' — Latest' : '') +
+        '</option>',
+    )
+    .join('');
+
+  const counts = new Map<string, number>();
+  for (const d of meeting.decisions) {
+    const k = decisionGroup(d.newStatus);
+    counts.set(k, (counts.get(k) || 0) + 1);
+  }
+  const countHtml = [...counts.entries()].map(([k, v]) => meetingDecisionPill(k, v + ' ' + k)).join('');
+
+  const notes =
+    meeting.docUrl && isPublicHttpUrl(meeting.docUrl)
+      ? '<a class="meetings-notes" href="' +
+        esc(meeting.docUrl) +
+        '" target="_blank" rel="noopener noreferrer">Original meeting notes ↗</a>'
+      : '';
+
+  const summary = meeting.summary || '';
+  const longSummary = summary.length > 180;
+  const summaryHtml = summary
+    ? '<p class="meetings-summary' +
+      (longSummary && !meetingSummaryOpen ? ' clamped' : '') +
+      '">' +
+      linkifyPrivateText(summary) +
+      '</p>' +
+      (longSummary
+        ? '<button type="button" class="linkish meetings-summary-toggle" id="meetings-summary-toggle">' +
+          (meetingSummaryOpen ? 'Show less' : 'Read full summary') +
+          '</button>'
+        : '')
+    : '';
+
+  const decisionsHtml = meeting.decisions.length
+    ? meeting.decisions.map(renderMeetingDecision).join('')
+    : '<div class="meetings-empty-inline"><h3>No game decisions</h3><p class="muted">No game decisions were recorded for this meeting.</p></div>';
+
+  return (
+    '<section class="meetings-page">' +
+    '<header class="meetings-pagehead"><h2>Meetings</h2>' +
+    '<p class="muted">See what Voodoo decided and what each game needs next.</p></header>' +
+    '<div class="meetings-layout">' +
+    '<aside class="panel meetings-archive" aria-label="Meeting history">' +
+    '<h3>Meeting history</h3><p class="meetings-order muted">Newest first</p>' +
+    list +
+    '</aside>' +
+    '<article class="panel meetings-detail">' +
+    '<div class="meetings-mobile-select"><label for="meetings-select">Meeting</label>' +
+    '<select id="meetings-select">' +
+    options +
+    '</select></div>' +
+    '<header class="meetings-detail-head"><div>' +
+    '<div class="meetings-eyebrow">Voodoo review' +
+    (isLatest ? ' · Latest meeting' : '') +
+    '</div>' +
+    '<h3 class="meetings-detail-title">' +
+    esc(formatMeetingDate(meeting.date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })) +
+    '</h3></div>' +
+    notes +
+    '</header>' +
+    summaryHtml +
+    (countHtml ? '<div class="meetings-counts">' + countHtml + '</div>' : '') +
+    '<div class="meetings-decisions">' +
+    decisionsHtml +
+    '</div></article></div></section>'
+  );
 }
 
 function renderFamilies(): string {
@@ -1176,24 +1348,29 @@ function bindInteractive(root: ParentNode = document): void {
 
 function bindEvents(): void {
   bindInteractive(document);
-  document.getElementById('replay-next')?.addEventListener('click', () => {
-    const mi = state.meetingReplay ?? 0;
-    const m = site.meetings[mi];
-    const max = (m?.decisions.length ?? 1) - 1;
-    const step = Math.min(max, (state.replayStep ?? 0) + 1);
-    state = navigate({ meetingReplay: mi, replayStep: step, view: 'meetings' }, state);
+  document.querySelectorAll<HTMLElement>('[data-meeting-date]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      selectedMeetingDate = btn.dataset.meetingDate || null;
+      meetingSummaryOpen = false;
+      render();
+    });
+  });
+  document.getElementById('meetings-select')?.addEventListener('change', (e) => {
+    selectedMeetingDate = (e.target as HTMLSelectElement).value || null;
+    meetingSummaryOpen = false;
     render();
   });
-  document.getElementById('replay-prev')?.addEventListener('click', () => {
-    const mi = state.meetingReplay ?? 0;
-    const step = Math.max(0, (state.replayStep ?? 0) - 1);
-    state = navigate({ meetingReplay: mi, replayStep: step, view: 'meetings' }, state);
+  document.getElementById('meetings-summary-toggle')?.addEventListener('click', () => {
+    meetingSummaryOpen = !meetingSummaryOpen;
     render();
   });
-  document.getElementById('replay-meeting')?.addEventListener('change', (e) => {
-    const mi = Number((e.target as HTMLSelectElement).value);
-    state = navigate({ meetingReplay: mi, replayStep: 0, view: 'meetings' }, state);
-    render();
+  document.querySelectorAll<HTMLDetailsElement>('.meetings-more').forEach((el) => {
+    const sync = () => {
+      const feedback = el.parentElement?.querySelector<HTMLElement>('.meetings-feedback');
+      if (feedback) feedback.style.display = el.open ? 'none' : '';
+    };
+    el.addEventListener('toggle', sync);
+    sync();
   });
   document.getElementById('drawer-close')?.addEventListener('click', () => {
     state = navigate({ gameId: null }, state);
