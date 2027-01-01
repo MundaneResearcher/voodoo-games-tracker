@@ -2598,26 +2598,38 @@
   {
     "game_id": "VD-127",
     "game": "Cookie Shift Final V1",
-    "current_status": "In Review",
+    "current_status": "Green Lit",
     "history": [
       {
         "date": "2026-12-24",
         "status": "In Review",
         "reason": "SDK build (Tiny, Facebook, GameAnalytics + keep screen awake) reviewed; rebalance to 80/20 win/loss, move hard levels to every 8th level (8-node progress bar), send 4 gameplay videos (4:5, 1080×1350, no CTA/overlay) on Slack before platform test.",
         "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      },
+      {
+        "date": "2026-12-31",
+        "status": "Green Lit",
+        "reason": "Ready for testing after 40+ levels ('the game is fine'); shown as V2, green light. Top priority: SDK, app store and Voodoo platform testing within a day; clearer 2-3 second hook in ad creatives; analytics for boards left with single unmatched items in the first 20 levels.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-31"
       }
     ]
   },
   {
     "game_id": "VD-130",
     "game": "Petal Turn Final V1",
-    "current_status": "In Review",
+    "current_status": "Green Lit",
     "history": [
       {
         "date": "2026-12-24",
         "status": "In Review",
         "reason": "Prioritized for next test; perspective camera degraded clarity vs. orthogonal itch build—add test-only camera toggle for QA, clarify immovable stone petals, fix tutorial hand/overlay, remove star ratings.",
         "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      },
+      {
+        "date": "2026-12-31",
+        "status": "Green Lit",
+        "reason": "Called Petal Turn V2 in the notes. Fine through level 10; integrate the SDK and add first-20-level advanced analytics; remove the stone visuals for a cleaner UI.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-31"
       }
     ]
   },
@@ -2637,13 +2649,19 @@
   {
     "game_id": "VD-128",
     "game": "Hop Hop V5",
-    "current_status": "In Review",
+    "current_status": "Green Lit",
     "history": [
       {
         "date": "2026-12-24",
         "status": "In Review",
         "reason": "Overall fine, but fix unresponsive touch controls (allow tapping directly on blocks), slow down teleporting monkey, remove ambiguous ladders, re-pace hard level to L8+ (new mechanic L9), remove star ratings.",
         "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      },
+      {
+        "date": "2026-12-31",
+        "status": "Green Lit",
+        "reason": "Called Hop Pop in the notes. 'The game is fine'; make the objectives larger and clearer and improve onboarding and UI.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-31"
       }
     ]
   },
@@ -2670,6 +2688,12 @@
         "status": "In Review",
         "reason": "Review deferred until levels are rebalanced to 80/20 win/loss and level-8 hard-level cadence.",
         "source": "Gameology × GA/Voodoo meeting 2026-12-24"
+      },
+      {
+        "date": "2026-12-31",
+        "status": null,
+        "reason": "Called Snackies Zoo in the notes. Remove the main menu and auto-advance levels; bombs go off when an item is dropped on or beside them; one control scheme (tap rotate, release to drop) with a quick swipe up to cancel the drop, to be validated with the test group. No status decision stated.",
+        "source": "Gameology × GA/Voodoo meeting 2026-12-31"
       }
     ]
   },

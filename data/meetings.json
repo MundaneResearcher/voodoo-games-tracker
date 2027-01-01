@@ -917,5 +917,221 @@
       "Tutorial overlays must render the hand pointer above a darker circular spotlight overlay with soft cutout edges.",
       "Introduce fresh environmental/gameplay mechanics continuously (every 8 to 9 levels) so 3D sorting/packing loops do not become repetitive."
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Gameology × GA/Voodoo - 2026/12/31",
+    "doc_url": "https://docs.google.com/document/d/1sdJifBn5nI1xV5aftTZonSIVtvyXOWmexvULLrKRm58/edit?usp=sharing",
+    "summary": "Cookie Shift is ready for testing and is the top priority: integrate the SDK, submit to the app store and put it on the Voodoo platform within a day. Ad creatives must hook the viewer with clear, satisfying gameplay in the first 2 to 3 seconds, and advanced analytics should track boards left with single unmatched items in the first 20 levels. Petal Turn V2 was approved through level 10, with the stone visuals to be removed. Poffinity 2.0 (single-side ladder) needs mobile-friendly controls, and Poffinity final v2 is shelved in its favor. Fluffy Jam and Hop Pop were green-lit, with power-ups to be removed from Fluffy Jam and larger, clearer objectives in Hop Pop. Snacky Zoo gets a new control scheme: tap to rotate, release to drop, quick swipe up to cancel. Saki Zoom (called that in the notes) stays green-lit and needs control iteration. Test the first game first, then keep bringing the rest of the pipeline.",
+    "decisions": [
+      {
+        "game": "Cookie Shift Final V1",
+        "game_id": "VD-127",
+        "new_status": "Green Lit",
+        "reason": "Xuléman played more than 40 levels: 'the game is fine. It's ready for testing.' The build is Cookie Shift Final V1, which he confirmed is shown as V2 and in green light on the tracking board. Getting it into testing on the Voodoo platform is the highest priority, targeted within one day. App Store approval can take 24 to 48 hours. The four ad videos are fine, but the first 2 to 3 seconds must be a clear, satisfying hook; the first video opens on a full board being shuffled, which does not show that the goal is clearing rows and columns. Videos must use gameplay only, with no outside characters, and should always show successful matches rather than leftover single blocks. Boards left with single unmatched items may confuse new players, so collect data before changing the design. Voodoo's team is away until 4 January, so hold the videos until then and make more creatives in the meantime.",
+        "required_changes": [
+          "Integrate the Voodoo SDK, submit the game to the app store, and put it into testing on the Voodoo platform right after the call, aiming for the next day.",
+          "Add advanced analytics for the first 20 levels: fire an event whenever the board is left with single unmatched items, and track whether players drop off afterwards.",
+          "Make more ad creatives that follow the September puzzle guidelines (CPI best practices) and hook the viewer in the first 2 to 3 seconds with clear, satisfying row and column clears.",
+          "Keep ads to gameplay only: no outside characters, and no boards left with unmatched single blocks.",
+          "Hold the ad videos until Xuléman can review them with the Voodoo team after 4 January."
+        ],
+        "reason_themes": [
+          "SDK / publishing",
+          "ads / creatives",
+          "clarity"
+        ]
+      },
+      {
+        "game": "Petal Turn Final V1 (notes: Petal Turn V2)",
+        "game_id": "VD-130",
+        "new_status": "Green Lit",
+        "reason": "Xuléman played up to level 10: 'overall I think this should be fine as well.' The design does not need changes right now. He checked the camera toggle in the settings panel (camera one is fine) and agreed to SDK integration and the same first-20-levels advanced analytics as Cookie Shift. He asked to remove the in-game stone visuals, because the icon at the top is clearer and the stones clutter the look.",
+        "required_changes": [
+          "Integrate the SDK and add advanced analytics for the first 20 levels.",
+          "Remove the unnecessary stone visuals and rely on the clearer icons at the top for a cleaner UI."
+        ],
+        "reason_themes": [
+          "UI clutter",
+          "SDK / publishing",
+          "camera / visuals"
+        ]
+      },
+      {
+        "game": "Poffinity 2.0 (single-side ladder; not on the tracker sheet)",
+        "game_id": null,
+        "new_status": "No status decision stated",
+        "reason": "Razzaq presented Poffinity 2.0, where the ladder is on one side only; the internal test group preferred it to the earlier version with stairs on both sides. Xuléman said the controls are still not optimized for mobile and the current input is frustrating. He asked for a guide line that always shows where the held tile will land, and for simpler controls: slide up and down to move the character and release to drop the tile, or, to avoid accidental drops, drag up and down to move and a light tap to release. He will test the remaining levels after the controls are updated.",
+        "required_changes": [
+          "Make dragging up and down move the character, and a tap release the tile.",
+          "Always show a guide line from the held tile to where it will land."
+        ],
+        "reason_themes": [
+          "controls / UX",
+          "frustration"
+        ]
+      },
+      {
+        "game": "Poffinity final v2 (notes: profinity final v2; not on the tracker sheet)",
+        "game_id": null,
+        "new_status": "Shelved",
+        "reason": "Razzaq: 'for profinity final v2, this one we are going to shelf because we will be going with a single ladder.' Xuléman agreed.",
+        "required_changes": [],
+        "reason_themes": [
+          "controls / UX"
+        ]
+      },
+      {
+        "game": "Fluffy Jam (not on the tracker sheet)",
+        "game_id": null,
+        "new_status": "Green Lit",
+        "reason": "A block-moving concept Razzaq adapted from a popular Sensor Tower game, with jellies and some different mechanics. Xuléman: 'it's a nice concept... a nice game for the female audience. So this is also I'm going to mark it as green light as well.' Because the concept is close to existing games, he will check with the Voodoo team next week whether similar block-moving games were already tested with poor results; added satisfaction from the jellies can still change the outcome. Razzaq will remove the existing power-ups before moving forward.",
+        "required_changes": [
+          "Remove the power-ups before moving forward with testing the concept."
+        ],
+        "reason_themes": [
+          "market saturated",
+          "engagement"
+        ]
+      },
+      {
+        "game": "Hop Hop V5 (notes: Hop Pop)",
+        "game_id": "VD-128",
+        "new_status": "Green Lit",
+        "reason": "Xuléman: 'This is fine. The game is fine.' The jelly and the rest are fine. The objectives are a little too small, and the objectives and how to achieve them should be laid out clearly in onboarding. He suggested improving the UI.",
+        "required_changes": [
+          "Make the objective displays larger and clearer.",
+          "Make onboarding clearly explain the objectives and how to achieve them."
+        ],
+        "reason_themes": [
+          "tutorial / onboarding",
+          "clarity"
+        ]
+      },
+      {
+        "game": "Snacky Zoo V4 (notes: Snackies Zoo / snack)",
+        "game_id": "VD-129",
+        "new_status": "No status decision stated",
+        "reason": "Xuléman asked to remove the main menu screen and advance to the next level automatically. Standard drag-and-drop cannot be cancelled once dragging starts, which is frustrating, and swiping down for every drop is frustrating too. Tapping the bomb adds a second control scheme; bombs should instead go off when an item is dropped on or next to them, with a highlight while dragging over them. Auto-dropping only on successful moves was rejected because the game cannot know the player's intent. Agreed controls: tap rotates the held item, sliding left or right moves it, releasing the thumb drops it, and a quick swipe up before lifting the thumb cancels the drop. The swipe-up cancel needs playtesting for sensitivity and may need teaching.",
+        "required_changes": [
+          "Remove the main menu screen and proceed to the next level automatically.",
+          "Trigger bombs automatically when an item is dropped on or next to them, and highlight the bomb while the held item is over or beside it.",
+          "Use one control scheme: tap to rotate, slide left or right to move, release to drop.",
+          "Add a quick swipe up before lifting the thumb to cancel the drop, and validate it with the internal test group."
+        ],
+        "reason_themes": [
+          "controls / UX",
+          "frustration"
+        ]
+      },
+      {
+        "game": "Saki Zoom (as named in the notes; not on the tracker sheet)",
+        "game_id": null,
+        "new_status": "Green Lit",
+        "reason": "Xuléman asked 'What is Saki Zoom?' and then said: 'I marked this as green lit as well, but the game was green lit to begin with. You just need to iterate on this.' The notes' action item ties it to the tile release and swipe-up cancellation controls discussed for Snacky Zoo.",
+        "required_changes": [
+          "Iterate on the tile release and swipe-up cancellation controls, keeping release easy and making sure swipe-up cancellation is not triggered by accident."
+        ],
+        "reason_themes": [
+          "controls / UX"
+        ]
+      }
+    ],
+    "action_items": [
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Prepare Cookie Shift for testing: integrate the SDK, put the game on the app store, and upload it to the Voodoo platform right after the call, aiming for testing the next day.",
+        "game": "Cookie Shift Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Add advanced analytics to the first 20 levels of Cookie Shift: fire an event and track drop rates whenever the board is left with single unmatched items.",
+        "game": "Cookie Shift Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Make more Cookie Shift ad creatives following the September puzzle guidelines, with a clear, satisfying hook in the first 2 to 3 seconds, without relying on AI.",
+        "game": "Cookie Shift Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Prepare Petal Turn V2 for testing: integrate the SDK, add advanced analytics for the first 20 levels, and remove the unnecessary stone visuals for a cleaner UI.",
+        "game": "Petal Turn Final V1"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Update Poffinity 2.0 mobile controls: dragging up and down moves the character, tapping releases the tile, and a guide line always shows where the held tile will land.",
+        "game": "Poffinity 2.0"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Remove the power-ups from Fluffy Jam before moving forward with testing the concept.",
+        "game": "Fluffy Jam"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Make the Hop Pop objective displays larger and clearer during onboarding.",
+        "game": "Hop Hop V5"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Update Snacky Zoo game flow and bombs: remove the main menu, advance to the next level automatically, and trigger bombs when an item is dropped on or next to them, with a highlight cue.",
+        "game": "Snacky Zoo V4"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Implement swipe-up drop cancellation in Snacky Zoo, so a quick swipe up while dragging cancels the drop, and validate it with the internal test group.",
+        "game": "Snacky Zoo V4"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Iterate on tile release and swipe-up cancellation for Saki Zoom, keeping the frequent release action easy and preventing accidental swipe-up cancels.",
+        "game": "Saki Zoom"
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Prioritize getting the first game tested, then keep bringing the rest of the games continuously during the program.",
+        "game": null
+      },
+      {
+        "owner": "Razzaq Tecshield",
+        "task": "Share progress updates on Slack with Xuléman, especially on Cookie Shift, before next week's check-in.",
+        "game": null
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Share the Cookie Shift creatives with the Voodoo team and gather feedback once they return from the holiday on Monday, 4 January.",
+        "game": "Cookie Shift Final V1"
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Test the remaining levels of Poffinity 2.0 after the mobile touch and release controls are updated.",
+        "game": "Poffinity 2.0"
+      },
+      {
+        "owner": "Xuléman",
+        "task": "Check Voodoo's earlier test results for concepts like Fluffy Jam with the Voodoo team next week, to see whether similar block-moving games were already tested.",
+        "game": "Fluffy Jam"
+      }
+    ],
+    "general_guidance": [
+      "Ad creatives: the first 2 to 3 seconds must hook the viewer with gameplay that is clear, satisfying and easy to digest; if a new player cannot tell what is happening in that time, the opening is too much.",
+      "Ad creatives must show the actual gameplay only. Do not open with outside characters or other non-gameplay elements, because Voodoo wants players who come for the game itself.",
+      "Ad creatives should always show successful matches and never boards left with unmatched single blocks, so the core mechanic is reinforced.",
+      "Follow the CPI and marketing best practices in the September puzzle guidelines, such as showing the hand.",
+      "Make ad creatives yourself and do not rely too much on AI.",
+      "App Store approval can take 24 to 48 hours, so submit early when a test date is planned.",
+      "Add analytics that record confusing board states, such as leftover single unmatched items, and whether players drop off afterwards; this matters most in the early levels.",
+      "Keep the UI clean: do not add visuals such as stones when a clearer icon already exists.",
+      "Optimize controls for the mobile screen; controls that work on desktop can feel frustrating on touch.",
+      "Never use two different control schemes in one game; keep a single way to control it.",
+      "Do not make players give extra inputs that feel unnecessary, such as swiping down for every drop. Voodoo testing data shows this frustrates players and they leave.",
+      "Design controls around the most frequent player action, usually rotating and then releasing the piece where it was placed, rather than around edge cases such as cancelling.",
+      "A swipe-up cancel must be tuned so it is easy on purpose but not triggered by accident while dragging left or right, and it needs playtesting.",
+      "The game usually cannot know the player's intent, so do not auto-drop based on a guessed successful move.",
+      "Objectives must be clearly laid out and large enough to read, and onboarding must clearly show how to achieve them.",
+      "Added satisfaction, such as jellies, can change the outcome even for a concept similar to games already on the market.",
+      "Test the first game first, then keep bringing the nearly finished games; the more games tested during the program, the higher the chance of finding a hit."
+    ]
   }
 ]
