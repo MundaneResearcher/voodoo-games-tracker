@@ -20,7 +20,6 @@ export function runPostRenderAnimations(view: string, site: SiteData, state: Rec
     setupFamilyDagFit();
   }
   if (view === 'people') setupPeopleFlips();
-  if (view === 'meetings') setupMeetingReplay(site, state);
   animateDrawerSpring();
 }
 
@@ -134,22 +133,6 @@ function setupPeopleFlips(): void {
   document.querySelectorAll<HTMLElement>('.person-flip').forEach((card) => {
     card.addEventListener('click', () => card.classList.toggle('flipped'));
   });
-}
-
-function setupMeetingReplay(site: SiteData, state: Record<string, unknown>): void {
-  const idx = Number(state.meetingReplay ?? 0);
-  const meeting = site.meetings[idx];
-  if (!meeting) return;
-  const step = Number(state.replayStep ?? 0);
-  const dec = meeting.decisions[step];
-  const chip = document.querySelector<HTMLElement>('.replay-chip');
-  if (chip && dec) {
-    chip.dataset.from = dec.oldStatus || '';
-    chip.dataset.to = dec.newStatus || '';
-    chip.classList.remove('flip');
-    void chip.offsetWidth;
-    chip.classList.add('flip');
-  }
 }
 
 function animateDrawerSpring(): void {
