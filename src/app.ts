@@ -298,11 +298,11 @@ function familyInvolvesPerson(f: Family, person: string): boolean {
   return familyOwners(f).includes(person) || familyContributors(f).includes(person);
 }
 
-/** Compact owner / contributor chips for cards and the game drawer. */
+/** Owner chips, with participants on their own muted line. */
 function personChipsHtml(
   owners: string[],
   contributors: string[],
-  opts: { interactive?: boolean; compact?: boolean } = {},
+  opts: { interactive?: boolean; compact?: boolean; acrossVersions?: boolean } = {},
 ): string {
   const interactive = opts.interactive !== false;
   const ownerChips = owners.map((name) => {
@@ -311,23 +311,30 @@ function personChipsHtml(
     if (!interactive) return `<span class="${cls}" title="Owner">${label}</span>`;
     return `<button type="button" class="${cls}" title="Owner · view ${label}" data-nav='${JSON.stringify({ person: name, view: 'people' })}'>${label}</button>`;
   });
-  const contribChips = contributors.map((name) => {
+  const participantChips = contributors.map((name) => {
     const label = esc(name);
     const cls = 'person-chip contributor';
-    if (!interactive) return `<span class="${cls}" title="Contributor">${label}</span>`;
-    return `<button type="button" class="${cls}" title="Contributor · view ${label}" data-nav='${JSON.stringify({ person: name, view: 'people' })}'>${label}</button>`;
+    if (!interactive) return `<span class="${cls}" title="Participant">${label}</span>`;
+    return `<button type="button" class="${cls}" title="Participant · view ${label}" data-nav='${JSON.stringify({ person: name, view: 'people' })}'>${label}</button>`;
   });
-  if (!ownerChips.length && !contribChips.length) return '';
-  if (opts.compact) {
-    return `<span class="person-chip-row">${ownerChips.join('')}${contribChips.join('')}</span>`;
-  }
+  const scope = opts.acrossVersions ? '<span class="people-scope">Across all versions</span>' : '';
+  const ownerLabel = opts.compact ? 'Owner' : 'Owners';
   const ownerBlock = ownerChips.length
-    ? `<span class="person-chip-group"><span class="person-chip-label">Owners</span>${ownerChips.join('')}</span>`
+    ? `<span class="person-chip-group"><span class="person-chip-label">${ownerLabel}</span>${ownerChips.join('')}</span>`
     : '';
-  const contribBlock = contribChips.length
-    ? `<span class="person-chip-group"><span class="person-chip-label">Contributors</span>${contribChips.join('')}</span>`
-    : '';
-  return `<div class="person-chip-row">${ownerBlock}${contribBlock}</div>`;
+
+  if (opts.compact) {
+    if (!ownerBlock && !contributors.length && !scope) return '';
+    const participants = contributors.length
+      ? `<span class="participants-line"><span class="participants-label">Participants</span> ${contributors.map((n) => esc(n)).join(', ')}</span>`
+      : '';
+    return `<span class="people-stack">${scope}${ownerBlock ? `<span class="person-chip-row">${ownerBlock}</span>` : ''}${participants}</span>`;
+  }
+
+  const participantBody = participantChips.length
+    ? participantChips.join('')
+    : '<span class="muted small">No participants listed</span>';
+  return `<div class="people-stack drawer-people">${scope}${ownerBlock ? `<div class="person-chip-row">${ownerBlock}</div>` : ''}<div class="participants-line drawer-participants"><span class="person-chip-label">Participants</span>${participantBody}</div></div>`;
 }
 
 function gameCard(g: Game, extraClass = ''): string {
@@ -362,7 +369,7 @@ function familyCard(f: Family): string {
     </div>
     <strong>${esc(f.familyKey)}</strong>
     <p class="muted small">${esc(f.pitch || rep?.pitch || rep?.genre || '')}</p>
-    ${personChipsHtml(familyOwners(f), familyContributors(f), { interactive: false, compact: true })}${days}
+    ${personChipsHtml(familyOwners(f), familyContributors(f), { interactive: false, compact: true, acrossVersions: f.versionCount > 1 })}${days}
   </div>`;
 }
 
@@ -871,7 +878,7 @@ function renderPeople(): string {
   const people = [...site.people].sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
   return `<section class="panel">
     <h2>Teammates</h2>
-    <p class="muted small">Ring = owned families by status. Contributor credits are listed separately under each person.</p>
+    <p class="muted small">Ring = owned families by status. Participation is listed separately under each person.</p>
     ${activeFiltersHtml('people')}
     <div class="people-grid">
       ${people
@@ -889,12 +896,12 @@ function renderPeople(): string {
               </span>
               <strong>${esc(p.name)}</strong>
               <span class="muted small">${p.greenLit} of ${p.submitted} submitted</span>
-              <span class="person-role-counts"><span class="person-chip owner static" title="Owned families">${owned} owned</span>${contributed ? `<span class="person-chip contributor static" title="Contributed families">${contributed} contrib</span>` : ''}</span>
+              <span class="person-role-counts"><span class="person-chip owner static" title="Owned families">${owned} owned</span>${contributed ? `<span class="person-chip contributor static" title="Participated families">${contributed} participated</span>` : ''}</span>
               <span class="person-legend">${parts.map(([s, c]) => `<span class="legend-item"><i style="background:${statusColor(s, themeDark)}"></i>${esc(s)} ${c}</span>`).join('')}</span>
             </button>
             <div class="person-face back">
               <strong>${esc(p.name)}</strong>
-              <span class="small">${owned} owned · ${contributed} contributed · ${p.greenLit} green</span>
+              <span class="small">${owned} owned · ${contributed} participated · ${p.greenLit} green</span>
               <button type="button" class="linkish" data-nav='${JSON.stringify({ person: p.name, view: 'people' })}'>View games</button>
             </div>
           </div>
@@ -920,8 +927,8 @@ function renderPeople(): string {
     ${sortToolbarHtml('people')}
     <h4 class="people-section-title">Owned <span class="muted">(${ownedFamilies.length})</span></h4>
     <div class="card-grid">${ownedFamilies.length ? ownedFamilies.map((f) => familyCard(f)).join('') : '<p class="muted small">No owned families.</p>'}</div>
-    <h4 class="people-section-title">Contributed <span class="muted">(${contributedFamilies.length})</span></h4>
-    <div class="card-grid">${contributedFamilies.length ? contributedFamilies.map((f) => familyCard(f)).join('') : '<p class="muted small">No contributor credits.</p>'}</div>`;
+    <h4 class="people-section-title">Participated <span class="muted">(${contributedFamilies.length})</span></h4>
+    <div class="card-grid">${contributedFamilies.length ? contributedFamilies.map((f) => familyCard(f)).join('') : '<p class="muted small">No participated families.</p>'}</div>`;
           })()
         : ''
     }

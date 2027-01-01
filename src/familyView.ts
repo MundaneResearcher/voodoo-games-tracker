@@ -93,7 +93,7 @@ export function renderPeopleAvatars(
   return `<span class="maker-avatars">${list
     .map(
       (p) =>
-        `<span class="maker-avatar ${p.role}" title="${ctx.esc(p.role === 'owner' ? 'Owner' : 'Contributor')}: ${ctx.esc(p.name)}">${ctx.esc(makerInitials(p.name))}</span>`,
+        `<span class="maker-avatar ${p.role}" title="${ctx.esc(p.role === 'owner' ? 'Owner' : 'Participant')}: ${ctx.esc(p.name)}">${ctx.esc(makerInitials(p.name))}</span>`,
     )
     .join('')}${extra}</span>`;
 }
@@ -197,7 +197,6 @@ function renderNodeCard(
   const vLabel = displayVersionLabel(g.name, g.familyKey, g.versionLabel, g.versionDepth);
   const owners = g.owners?.length ? g.owners : g.madeBy || [];
   const contributors = g.contributors || [];
-  const makers = [...owners, ...contributors].join(', ');
   const posStyle = pos
     ? ` style="--node-accent:${accent};left:${pos.x}px;top:${pos.y}px;width:${pos.w}px;min-height:${pos.h}px"`
     : ` style="--node-accent:${accent}"`;
@@ -207,7 +206,21 @@ function renderNodeCard(
     <span class="family-node-name" title="${ctx.esc(g.name)}">${ctx.esc(g.name)}</span>
     <span class="family-node-id mono small muted">${ctx.esc(id)}</span>
     <span class="family-node-status">${ctx.statusPill(g.status)}</span>
-    ${makers ? `<span class="family-node-maker small muted" title="${ctx.esc(makers)}">${ctx.esc(makers)}</span>` : ''}
+    ${
+      owners.length || contributors.length
+        ? `<span class="family-node-people">${
+            owners.length
+              ? `<span class="person-chip-row"><span class="person-chip-label">Owner</span>${owners
+                  .map((name) => `<span class="person-chip owner" title="Owner">${ctx.esc(name)}</span>`)
+                  .join('')}</span>`
+              : ''
+          }${
+            contributors.length
+              ? `<span class="participants-line" title="${contributors.map((name) => ctx.esc(name)).join(', ')}">${contributors.length} participant${contributors.length === 1 ? '' : 's'}</span>`
+              : ''
+          }</span>`
+        : ''
+    }
     ${date ? `<span class="family-node-date small muted">${ctx.esc(date)}</span>` : ''}
   </button>`;
 }
@@ -332,7 +345,7 @@ export function renderFamilyOverviewCard(
         <span>${ctx.esc(familyDateSpanLabel(f, gameById))}</span>
       </p>
       ${multi ? renderVersionStrip(order, gameById, ctx) : ''}
-      <div class="family-overview-foot">${renderPeopleAvatars(f.owners?.length ? f.owners : f.madeBy || [], f.contributors || [], ctx)}</div>
+      <div class="family-overview-foot">${f.versionCount > 1 ? '<span class="people-scope">Across all versions</span>' : ''}${renderPeopleAvatars(f.owners?.length ? f.owners : f.madeBy || [], f.contributors || [], ctx)}${(f.contributors || []).length ? `<span class="participants-line"><span class="participants-label">Participants</span> ${(f.contributors || []).map((name) => ctx.esc(name)).join(', ')}</span>` : ''}</div>
     </button>
   </article>`;
 }
