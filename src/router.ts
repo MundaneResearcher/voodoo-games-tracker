@@ -16,6 +16,7 @@ const DEFAULT: AppState = {
   group: 'day',
   q: '',
   meetingReplay: null,
+  meeting: null,
   replayStep: null,
   goodPotentialOnly: false,
 };
@@ -55,6 +56,7 @@ function parseHash(): Partial<AppState> {
     'from',
     'to',
     'q',
+    'meeting',
     'meetingReplay',
     'replayStep',
   ] as const) {
@@ -96,6 +98,7 @@ export function syncState(state: AppState): void {
   if (state.to) params.set('to', state.to);
   if (state.group !== 'day') params.set('group', state.group);
   if (state.q) params.set('q', state.q);
+  if (state.meeting) params.set('meeting', state.meeting);
   if (state.meetingReplay != null) params.set('meetingReplay', String(state.meetingReplay));
   if (state.replayStep != null) params.set('replayStep', String(state.replayStep));
   if (state.goodPotentialOnly) params.set('goodPotential', '1');

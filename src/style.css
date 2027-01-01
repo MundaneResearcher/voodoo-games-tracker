@@ -1857,3 +1857,131 @@ button.person-chip:hover {
     font-size: 0.84rem;
   }
 }
+
+/* Meetings search and filters */
+.meetings-filters {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.5fr) repeat(3, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  align-items: end;
+}
+
+.meetings-filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-width: 0;
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.meetings-filters input,
+.meetings-filters select {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 0.7rem;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+.meetings-filter-toggle {
+  display: none;
+}
+
+.meetings-filter-context {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.55rem;
+  background: var(--accent-soft);
+}
+
+.meetings-result-date {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  padding-top: 1rem;
+}
+
+.meetings-result-date h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.meetings-results .meetings-detail-head {
+  align-items: baseline;
+}
+
+@media (max-width: 768px) {
+  .meetings-filters {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.5rem;
+    align-items: center;
+    margin-bottom: 0.75rem;
+  }
+
+  .meetings-search-label {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 0;
+    gap: 0;
+  }
+
+  .meetings-search-label input {
+    font-size: 1rem;
+    height: 44px;
+  }
+
+  .meetings-filter-toggle {
+    display: inline-flex;
+    grid-column: 2;
+    grid-row: 1;
+    height: 44px;
+    align-items: center;
+  }
+
+  .meetings-filters label:not(.meetings-search-label) {
+    display: none;
+    grid-column: 1 / -1;
+  }
+
+  .meetings-filters.open label:not(.meetings-search-label) {
+    display: flex;
+  }
+
+  .meetings-filters select {
+    height: 44px;
+    font-size: 1rem;
+  }
+
+  .meetings-filter-context {
+    font-size: 0.82rem;
+    padding: 0.6rem 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .meetings-filter-context .linkish {
+    white-space: nowrap;
+  }
+
+  .meetings-results .meetings-eyebrow,
+  .meetings-results .meetings-detail-title {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+  }
+
+  .meetings-results .meetings-detail-head {
+    justify-content: space-between;
+  }
+}
